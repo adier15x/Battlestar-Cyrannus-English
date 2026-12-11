@@ -199,6 +199,19 @@ def git(repo, *args):
     return subprocess.check_output(["git", "-C", str(repo), *args])
 
 
+def verify_log_headings(source, path, memory, known_headings):
+    for line_number, line in enumerate(source.splitlines(), 1):
+        tokens = tuple(map(token_value, tokenize(line)))
+        if len(tokens) < 3 or tokens[0] != "log" or tokens[1] == "scene":
+            continue
+        category, heading = tokens[1:3]
+        translation = memory.get(heading, (heading, "retained"))[0]
+        key = (category, translation)
+        previous = known_headings.setdefault(key, heading)
+        if previous != heading:
+            raise ValueError(f"{path}:{line_number}: competing logbook headings for {key}")
+
+
 def verify_assets(repo, base, expected):
     changes = git(repo, "diff", "--name-status", "-z", "--no-renames", base, "--").decode().split("\0")
     for state, path in zip(changes[::2], changes[1::2]):
@@ -227,6 +240,7 @@ def run(repo, source, docs, mode, base=None):
     rows = []
     expected = set()
     counts = Counter()
+    known_headings = {}
     for file in files:
         path = file.relative_to(source).as_posix()
         original = file.read_bytes().decode("utf-8")
@@ -238,6 +252,7 @@ def run(repo, source, docs, mode, base=None):
             rows.append((path, slot.line, slot.context, slot.field, state, slot.source, target))
         if mode == "inventory":
             continue
+        verify_log_headings(original, path, memory, known_headings)
         wanted = changes(original, path, text_slots, memory)
         expected.add(path)
         if mode == "apply":

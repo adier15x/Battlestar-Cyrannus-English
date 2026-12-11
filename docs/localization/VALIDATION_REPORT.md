@@ -6,7 +6,7 @@
 
 109 playable data files and the plug-in metadata were translated. The English README is maintained separately. The inventory contains **14,543** slots. **11,858** have a translated source string and **21** are native display-name overrides. **2,661** are unchanged English, names, or deliberately retained labels. Three are empty. There are no unassigned slots in the inventory. The status column distinguishes manually reviewed entries, targeted technical edits, and passages awaiting editorial review.
 
-Dynamic replacements are checked for exact spelling and multiplicity. This includes `<...>`, `${...}`, and `&[format@condition]`. Press dates and command-control summaries retain their original condition expressions. Credit numbers were reviewed separately from the statistical export. No numerical game attribute, mission payment, requirement, reference, or logical node was edited. The projected localized files matched the translation memory and pinned source exactly.
+Dynamic replacements are checked for exact spelling and multiplicity. This includes `<...>`, `${...}`, and `&[format@condition]`. Press dates and command-control summaries retain their original condition expressions. Credit numbers were reviewed separately from the statistical export. No numerical game attribute, mission payment, requirement, reference, or logical node was edited. The renderer also checks that two distinct log headings never translate to the same key within a category. The projected localized files matched the translation memory and pinned source exactly.
 
 ## Executed checks
 
@@ -18,6 +18,9 @@ Dynamic replacements are checked for exact spelling and multiplicity. This inclu
 | Colonial and Cylon starts | Both bought a first ship and accepted the first assignment with the expected conditions |
 | Electronic Warfare 02 outfitter | Bought, installed, sold, and replaced DRADIS units. The native capacity restriction prevented the incompatible purchase |
 | The Dark Forest and Jano dependencies | Both preludes, Jano's before-and-after gate, occupation, containment and reload, and return after sealing passed |
+| Beyond the Frontier | Frost discovery, Cylon closure, and save reload passed |
+| Janus Uprising | Cylon recovery and the closure save passed. Colonial Settlement timed out during departure from Lantern Anchorage at the same step in English and the pinned Spanish edition |
+| Press archive | Replayed the archived dispatch imports and verified their original saved conditions |
 | Original resources and archives | No tracked asset, sound, license, credit, or historical archive changes |
 
 ## Reproduce

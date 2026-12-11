@@ -1,7 +1,7 @@
 """Regression tests for the sprite-safe text projection and save replacements."""
 import unittest
 
-from localize import changes, slots
+from localize import changes, slots, verify_log_headings
 
 
 class TextProjectionTests(unittest.TestCase):
@@ -54,6 +54,12 @@ class TextProjectionTests(unittest.TestCase):
         text = {"Informe": ("Report", "reviewed"), "Fin.": ("Finished.", "reviewed")}
         self.assertEqual(changes(original, "data/one.txt", records, text),
                          original.replace('"Informe"', '"Report"').replace('"Fin."', '"Finished."'))
+
+
+    def test_log_keys_cannot_merge_after_translation(self):
+        source = '\tlog "Service" "Registro" "Uno."\n\tlog "Service" "Record" "Two."\n'
+        with self.assertRaisesRegex(ValueError, "competing logbook headings"):
+            verify_log_headings(source, "data/one.txt", {"Registro": ("Record", "reviewed")}, {})
 
 
 if __name__ == "__main__":
