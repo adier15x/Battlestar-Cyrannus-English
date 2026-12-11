@@ -17,10 +17,12 @@ Dynamic replacements are checked for exact spelling and multiplicity. This inclu
 | Native ship and outfit export comparison | Identical to the Spanish edition, with 1,139 ship rows and 1,174 outfit rows including base-game content |
 | Colonial and Cylon starts | Both bought a first ship and accepted the first assignment with the expected conditions |
 | Electronic Warfare 02 outfitter | Bought, installed, sold, and replaced DRADIS units. The native capacity restriction prevented the incompatible purchase |
+| Military rank awards | In a directed Colonial save, landing at Caprica at 18 marks did not trigger Ensign in either edition. Later promotions and full service progression remain unverified |
 | The Dark Forest and Jano dependencies | Both preludes, Jano's before-and-after gate, occupation, containment and reload, and return after sealing passed |
 | Beyond the Frontier | Frost discovery, Cylon closure, and save reload passed |
 | Janus Uprising | Cylon recovery and the closure save passed. Colonial Settlement timed out during departure from Lantern Anchorage at the same step in English and the pinned Spanish edition |
 | Press archive | Replayed the archived dispatch imports and verified their original saved conditions |
+| Localization regression suite | Five tests passed, including replacement markers and collision prevention for logbook headings |
 | Original resources and archives | No tracked asset, sound, license, credit, or historical archive changes |
 
 ## Reproduce
