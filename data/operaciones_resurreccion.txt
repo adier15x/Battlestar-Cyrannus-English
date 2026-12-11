@@ -1,6 +1,6 @@
 mission "BC Revived Colonial Silent Wake"
-	name "La estela silenciosa"
-	description "Escanea la carga de la nave de resurreccion Umbral en Armisticio. Lleva el registro al fondeadero Wayfarer. Pago acordado: <payment>."
+	name "The silent trail"
+	description "Scan the load of the Threshold Resurrection Ship in Armistice. Keep the record to the Wayfarer anchorer. Payment agreed: <payment>."
 	job
 	source "Caprica (BSG)"
 	destination "Wayfarer Anchorage"
@@ -12,15 +12,15 @@ mission "BC Revived Colonial Silent Wake"
 		government "BSG Cylon"
 		system "Armisticio"
 		personality staying uninterested timid target
-		ship "Cylon Resurrection Ship" "Umbral"
-		dialog "El barrido devuelve hileras de camaras bajo tension. No son depositos de combustible. Ya tienes la firma que buscaba Inteligencia."
+		ship "Cylon Resurrection Ship" "Threshold"
+		dialog "The scan shows rows of chambers under power. They aren't fuel tanks. You have the signature Intelligence was looking for."
 	on complete
 		payment 165000
-		"dialog" "En el muelle de Wayfarer una tecnica superpone tu registro al de un convoy perdido. La misma nave paso por ambos puntos. Por fin puede trazar su ruta."
+		"dialog" "At Wayfarer's pier, a technique overlaps your record with that of a lost convoy, the same ship passing through both points, and finally you can trace your route."
 
 mission "BC Revived Cylon Continuity"
-	name "Ventana de transferencia"
-	description "Recoge a Vigilia en el Nexo Cylon y escolta la nave de resurreccion hasta Cylon Bastion. Debe llegar contigo para sincronizar sus camaras. Pago acordado: <payment>."
+	name "Transfer Window"
+	description "Pick up the Vigil at the Cylon Nexus and escort the ship of resurrection to Cylon Bastion. You must arrive with you to synchronize your cameras. Payment agreed: <payment>."
 	job
 	source "Nexus Logistics Ring"
 	destination "Cylon Bastion"
@@ -33,4 +33,4 @@ mission "BC Revived Cylon Continuity"
 		ship "Cylon Resurrection Ship" "Vigilia"
 	on complete
 		payment 165000
-		dialog "Las camaras de Vigilia responden una tras otra. Una de las voces repite la ultima orden que oyo antes de perder su cuerpo. El Nexo le transmite la hora actual y espera a que recupere la orientacion."
+		dialog "The Watch Cameras respond one after another. One of the voices repeats the last order I heard before losing his body. The Nexus transmits the current time and waits for him to recover the orientation."

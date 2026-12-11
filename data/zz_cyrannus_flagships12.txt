@@ -658,7 +658,7 @@
 			"Registro naval"
 	"message"
 		"word"
-			"Neris: La Vigilant ha reservado un turno de servicio en Caprica. Peregrine puede entregar sus informes en el puerto."
+			"Neris: The Vigilant has booked a shift of service in Caprica. Peregrine can deliver his reports at the port."
 
 "news" "BSG12 Colonial Dispatch Picon (BSG)"
 	"location"
@@ -681,7 +681,7 @@
 			"Registro naval"
 	"message"
 		"word"
-			"Neris: La Vigilant ha reservado un turno de servicio en Picon. Peregrine puede entregar sus informes en el puerto."
+			"Neris: The Vigilant has booked a service shift in Picon. Peregrine can deliver his reports at the port."
 
 "news" "BSG12 Cylon Dispatch Ferrum Relay"
 	"location"
@@ -694,7 +694,7 @@
 			"Registro naval"
 	"message"
 		"word"
-			"Vigil-6: Axiom ha abierto un registro de servicio en Ferrum Relay. Mnemosyne conserva las memorias bajo su propia firma."
+			"Vigil-6: Axiom has opened a service record at Ferrum Relay. Mnemosyne retains the memories under his own signature."
 
 "news" "BSG12 Cylon Dispatch Obsidian Works"
 	"location"
@@ -707,7 +707,7 @@
 			"Registro naval"
 	"message"
 		"word"
-			"Vigil-6: Axiom ha abierto un registro de servicio en Obsidian Works. Mnemosyne conserva las memorias bajo su propia firma."
+			"Vigil-6: Axiom has opened a service record at Obsidian Works. Mnemosyne retains the memories under his own signature."
 
 "news" "BSG12 Cylon Dispatch Sector Cylon"
 	"location"
@@ -729,5 +729,5 @@
 			"Registro naval"
 	"message"
 		"word"
-			"Vigil-6: Axiom ha abierto un registro de servicio en Sector Cylon. Mnemosyne conserva las memorias bajo su propia firma."
+			"Vigil-6: Axiom has opened a service record in Cylon Sector. Mnemosyne retains the memories under its own signature."
 

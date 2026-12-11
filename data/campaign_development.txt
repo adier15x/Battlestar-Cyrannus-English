@@ -55,8 +55,8 @@
 		"Large Heat Shunt" "3"
 		"Hyperdrive" "1"
 		"Large Battery Module" "1"
-	"description" "Nave de linea experimental con escudos reforzados y baterias de canones pesados de precision."
-	"description" "Prototipo de nave de linea colonial."
+	"description" "Experimental line ship with reinforced shields and heavy precision cannon batteries."
+	"description" "Prototype of colonial line ship."
 	"explode" "tiny explosion" "10"
 	"explode" "small explosion" "14"
 	"explode" "medium explosion" "14"
@@ -73,8 +73,8 @@
 		"Colonial Viper"
 
 "mission" "BSG Colonial Development 04"
-	"name" "Colonial IV - El torno de Virgon"
-	"description" "Escolta al Engineering Transport desde Caprica hasta Virgon Transit Hub. Entra en el puerto con el carguero en el sistema. Regresen juntos a Caprica."
+	"name" "Colonial IV - Virgon's Lathe"
+	"description" "Escort the Engineering Transport from Caprica to Virgon Transit Hub. Enter the port with the freighter in the system. Return together to Caprica."
 	"landing"
 	"non-blocking"
 	"repeat"
@@ -90,18 +90,18 @@
 	"on" "offer"
 		"conversation"
 			"scene" "scene/living_ports/scene_lv_colonial_command"
-			"La maestra de torno sube al transporte con una llave mas vieja que tu Viper. En Virgon nadie puede vaciar el muelle hasta que ella suelte el collar de atraque. Lleva tres relevos sin dormir."
-			"Voss: La guardia se ocupa de los contactos. Tu puesto esta con Engineering Transport. Entren en Virgon Transit Hub. Luego trae al equipo de vuelta a Caprica."
-			"Glass: Conozco ese torno. De aprendiz parti dos llaves y el jefe me cobro solo una. Si el carguero queda atras esperalo."
+			"The lathe teacher goes up to the transport with a key older than your Viper. In Virgon no one can empty the dock until she releases the berth necklace. She has three relays without sleeping."
+			"Voss: The guard handles contacts. Your position is with Engineering Transport. Enter Virgon Transit Hub. Then bring the team back to Caprica."
+			"Glass: I know that lathe. I learn to split two keys and the boss charges me only one. If the freighter stays behind wait for him."
 				"to" "display"
 					"has" "bsg wing colonial assigned"
 					"not" "bsg wing colonial glass dead"
 					"not" "bsg wing colonial glass missing"
 					"not" "bsg wing colonial glass recovering"
 			"choice"
-				"Acepta la tarea."
+				"Take the task."
 					"accept"
-				"Ahora no."
+				"Not now."
 					"decline"
 	"npc" "save" "accompany"
 		"system" "Caprica (BSG)"
@@ -116,11 +116,11 @@
 	"on" "complete"
 		"bsg colonial military marks" "+=" "3"
 		"payment" "90000"
-		"dialog" "La maestra te devuelve el casco que le prestaste. Dentro hay una llave rota con la fecha grabada. El hangar de Caprica ha reservado un turno para tu nave."
-		"log" "Cyrannus" "Colonial Development" "Protegi el transporte de ingenieria. El hangar ha autorizado un reacondicionamiento avanzado para mi proxima asignacion."
+		"dialog" "The teacher returns the hull you lent her. Inside there is a broken key with the date engraved. Caprica's hangar has reserved a shift for your ship."
+		"log" "Cyrannus" "Colonial Development" "I protected the transportation of engineering. The hangar has authorized an advanced reconditioning for my next assignment."
 		"clear" "bsg wing colonial deployed"
 		"message"
-			"text" "El equipo de ingenieria confirma su llegada. Haberes: <payment>."
+			"text" "The engineering team confirms your arrival. Haberes: <payment>."
 		"set" "bsg32 colonial light recommended"
 	"to" "accept"
 		"not" "bsg wing colonial deployed"
@@ -144,10 +144,10 @@
 		"on" "destroy"
 			"set" "bsg wing colonial kestrel dead"
 			"clear" "bsg wing colonial kestrel damaged"
-			"log" `Vuelo de reconocimiento Peregrine: la teniente Nora "Kestrel" Venn murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Reconnaissance flight Peregrine: Lieutenant Nora "Kestrel" Venn died in action. The flight log will remain open until the report.`
 		"on" "capture"
 			"set" "bsg wing colonial kestrel missing"
-			"log" `Vuelo de reconocimiento Peregrine: la teniente Nora "Kestrel" Venn esta desaparecida/capturada. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Reconnaissance flight Peregrine: Lieutenant Nora "Kestrel" Venn is missing/captured. The squadron is waiting for news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing colonial kestrel recovering"
 			"event" "BSG Colonial Wing kestrel Recovery" "5"
@@ -168,10 +168,10 @@
 		"on" "destroy"
 			"set" "bsg wing colonial kestrel dead"
 			"clear" "bsg wing colonial kestrel damaged"
-			"log" `Vuelo de reconocimiento Peregrine: la teniente Nora "Kestrel" Venn murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Reconnaissance flight Peregrine: Lieutenant Nora "Kestrel" Venn died in action. The flight log will remain open until the report.`
 		"on" "capture"
 			"set" "bsg wing colonial kestrel missing"
-			"log" `Vuelo de reconocimiento Peregrine: la teniente Nora "Kestrel" Venn esta desaparecida/capturada. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Reconnaissance flight Peregrine: Lieutenant Nora "Kestrel" Venn is missing/captured. The squadron is waiting for news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing colonial kestrel recovering"
 			"event" "BSG Colonial Wing kestrel Recovery" "5"
@@ -191,10 +191,10 @@
 		"on" "destroy"
 			"set" "bsg wing colonial kestrel dead"
 			"clear" "bsg wing colonial kestrel damaged"
-			"log" `Vuelo de reconocimiento Peregrine: la teniente Nora "Kestrel" Venn murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Reconnaissance flight Peregrine: Lieutenant Nora "Kestrel" Venn died in action. The flight log will remain open until the report.`
 		"on" "capture"
 			"set" "bsg wing colonial kestrel missing"
-			"log" `Vuelo de reconocimiento Peregrine: la teniente Nora "Kestrel" Venn esta desaparecida/capturada. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Reconnaissance flight Peregrine: Lieutenant Nora "Kestrel" Venn is missing/captured. The squadron is waiting for news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing colonial kestrel recovering"
 			"event" "BSG Colonial Wing kestrel Recovery" "5"
@@ -214,10 +214,10 @@
 		"on" "destroy"
 			"set" "bsg wing colonial patch dead"
 			"clear" "bsg wing colonial patch damaged"
-			"log" `Vuelo de reconocimiento Peregrine: el alferez Tomas "Patch" Renn murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight recon Peregrine: Ensign Tomas "Patch" Renn died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing colonial patch missing"
-			"log" `Vuelo de reconocimiento Peregrine: el alferez Tomas "Patch" Renn esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Peregrine reconnaissance flight: Ensign Tomas "Patch" Renn is missing/captured. The squad is waiting for news before closing his file.`
 		"on" "disable"
 			"set" "bsg wing colonial patch recovering"
 			"event" "BSG Colonial Wing patch Recovery" "5"
@@ -237,10 +237,10 @@
 		"on" "destroy"
 			"set" "bsg wing colonial patch dead"
 			"clear" "bsg wing colonial patch damaged"
-			"log" `Vuelo de reconocimiento Peregrine: el alferez Tomas "Patch" Renn murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight recon Peregrine: Ensign Tomas "Patch" Renn died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing colonial patch missing"
-			"log" `Vuelo de reconocimiento Peregrine: el alferez Tomas "Patch" Renn esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Peregrine reconnaissance flight: Ensign Tomas "Patch" Renn is missing/captured. The squad is waiting for news before closing his file.`
 		"on" "disable"
 			"set" "bsg wing colonial patch recovering"
 			"event" "BSG Colonial Wing patch Recovery" "5"
@@ -259,10 +259,10 @@
 		"on" "destroy"
 			"set" "bsg wing colonial glass dead"
 			"clear" "bsg wing colonial glass damaged"
-			"log" `Vuelo de reconocimiento Peregrine: la teniente Leena "Glass" Sorel murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Peregrine reconnaissance flight: Lieutenant Leena "Glass" Sorel died in action. The flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing colonial glass missing"
-			"log" `Vuelo de reconocimiento Peregrine: la teniente Leena "Glass" Sorel esta desaparecida/capturada. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Peregrine reconnaissance flight: Lieutenant Leena "Glass" Sorel is missing/captured. The squadron is waiting for news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing colonial glass recovering"
 			"event" "BSG Colonial Wing glass Recovery" "5"
@@ -282,10 +282,10 @@
 		"on" "destroy"
 			"set" "bsg wing colonial match dead"
 			"clear" "bsg wing colonial match damaged"
-			"log" `Vuelo de reconocimiento Peregrine: el alferez Dax "Match" Arlen murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Peregrine Reconnaissance Flight: Ensign Dax "Match" Arlen died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing colonial match missing"
-			"log" `Vuelo de reconocimiento Peregrine: el alferez Dax "Match" Arlen esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Peregrine reconnaissance flight: Ensign Dax "Match" Arlen is missing/captured. The squadron awaits news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing colonial match recovering"
 			"event" "BSG Colonial Wing match Recovery" "5"
@@ -305,10 +305,10 @@
 		"on" "destroy"
 			"set" "bsg wing colonial match dead"
 			"clear" "bsg wing colonial match damaged"
-			"log" `Vuelo de reconocimiento Peregrine: el alferez Dax "Match" Arlen murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Peregrine Reconnaissance Flight: Ensign Dax "Match" Arlen died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing colonial match missing"
-			"log" `Vuelo de reconocimiento Peregrine: el alferez Dax "Match" Arlen esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Peregrine reconnaissance flight: Ensign Dax "Match" Arlen is missing/captured. The squadron awaits news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing colonial match recovering"
 			"event" "BSG Colonial Wing match Recovery" "5"
@@ -316,16 +316,16 @@
 		"on" "assist"
 			"clear" "bsg wing colonial match damaged"
 	"on" "visit"
-		"dialog" "La maestra sigue de servicio. Necesito el parte de Virgon Transit Hub y su transporte en Caprica."
+		"dialog" "The teacher is still on duty, I need Virgon Transit Hub and his transport to Caprica."
 	"stopover" "Virgon Transit Hub"
 	"clearance"
 		"planet" "Virgon Transit Hub"
 	"on" "stopover"
-		"dialog" "Virgon deja entrar al equipo por una esclusa lateral. La maestra vuelve con una llave partida y grasa hasta las cejas. Por la ventanilla ves salir al primer remolcador del turno."
+		"dialog" "Virgon lets the team enter through a side airlock. The teacher returns with a broken key and grease to the eyebrows. Through the window you see the first tug of the shift."
 
 "mission" "BSG Colonial Development 05"
-	"name" "Colonial V - La caja negra del ensayo"
-	"description" "En Armisticio presta asistencia a Canto Roto. Destruye o captura a Yunque y Cendra. Vuelve a Caprica con el parte."
+	"name" "Colonial V - The black test box"
+	"description" "At Armistice he assists Canto Roto. Destroys or captures Yunque and Cendra. Returns to Caprica with the part."
 	"landing"
 	"non-blocking"
 	"repeat"
@@ -341,23 +341,23 @@
 	"on" "offer"
 		"conversation"
 			"scene" "scene/living_ports/scene_b31_picon"
-			"La guardia del taller ha traido una silla al taller para la persona que vuelva en Canto Roto. El parte del astillero daba el War Raider por chatarra. Su baliza medica sigue contestando."
-			"En Armisticio presta asistencia a Canto Roto. Destruye o captura a Yunque y Cendra. Vuelve a Caprica con el parte."
+			"The guard of the workshop has brought a chair to the workshop for the person returning to Canto Roto. The part of the shipyard gave the War Raider for scrap. Its medical beacon continues to answer."
+			"At Armistice he assists Canto Roto. Destroys or captures Yunque and Cendra. Returns to Caprica with the part."
 			"choice"
-				"Aceptar la orden."
+				"Accept the order."
 					"accept"
-				"Prepararme antes de salir."
+				"Get ready before you leave."
 					"defer"
 	"on" "complete"
 		"bsg colonial military marks" "+=" "3"
 		"payment" "135000"
-		"dialog" "El taller de Caprica recibe al equipo de vuelta. Sorel pide a los del Aesir que escuchen como respondio el casco averiado antes de sacar el prototipo a Ragnar."
-		"log" "Cyrannus" "Colonial Development" "Recuperamos datos de un Cylon War Raider enemigo y los entregamos a ingenieria. Serviran para preparar una prueba protegida del Colonial Aesir."
+		"dialog" "Caprica's workshop welcomes the team back. Sorel asks Aesir to listen as he responded to the damaged hull before taking Ragnar's prototype."
+		"log" "Cyrannus" "Colonial Development" "We retrieve data from an enemy Cylon War Raider and deliver them to engineering. They will serve to prepare a protected test of Colonial Aesir."
 		"message"
-			"text" "Intendencia: Pago registrado. <payment>."
+			"text" "Intendency: Payment registered. <payment>."
 		"clear" "bsg32 sortie active"
 	"on" "visit"
-		"dialog" "Control necesita el registro del prototipo y la confirmacion de que ambos guardianes han sido neutralizados. Presta asistencia al casco inmovilizado para descargar sus datos."
+		"dialog" "Control needs registration of the prototype and confirmation that both guards have been neutralized. Assists the immobilized hull to download your data."
 	"on" "accept"
 		"set" "bsg32 colonial salvage revised"
 		"set" "bsg32 sortie active"
@@ -368,7 +368,7 @@
 		"ship" "Cylon War Raider (Advanced)" "Canto Roto"
 		"on" "assist"
 			"message"
-				"text" "Telemetria recuperada. Comprueba que los dos guardianes esten neutralizados y vuelve a la base."
+				"text" "Telemetria recovered. Checks that the two guards are neutralized and returns to base."
 	"npc" "kill"
 		"government" "BSG Cylon"
 		"system" "Armisticio"
@@ -377,24 +377,24 @@
 		"ship" "Cylon Raider" "Cendra"
 		"on" "encounter"
 			"message"
-				"text" "Control: A la vista Yunque y Cendra. El contacto inmovilizado necesita asistencia."
+				"text" "Control: Anvil and Cendra sight. The immobilized contact needs assistance."
 		"on" "kill"
 			"message"
-				"text" "Control: Han cesado las emisiones de la patrulla. Confirma el estado de Canto Roto."
+				"text" "Control: The patrol's broadcasts have ceased. Confirms the state of Canto Roto."
 	"npc"
 		"government" "BSG Colonial"
 		"system" "Armisticio"
 		"personality" "staying" "heroic"
-		"ship" "Colonial Viper (Recon Flight)" "Ala de apoyo Colonial 1"
-		"ship" "BSG33 Colonial Command Flight" "Ala de apoyo Colonial 2"
+		"ship" "Colonial Viper (Recon Flight)" "Colonial Support Wing 1"
+		"ship" "BSG33 Colonial Command Flight" "Colonial Support Wing 2"
 	"on" "abort"
 		"clear" "bsg32 sortie active"
 	"on" "fail"
 		"clear" "bsg32 sortie active"
 
 "mission" "BSG Colonial Development 06"
-	"name" "Colonial VI - Pruebas de fuego vivo"
-	"description" "Protege al prototipo Aesir en Ragnar Belt. Destruye o captura a Trial Interceptor y a Interceptor Wingmate. Regresa a Caprica."
+	"name" "Colonial VI - Live Fire Testing"
+	"description" "Protect the Aesir prototype in Ragnar Belt. Destroy or capture Trial Interceptor and Interceptor Wingmate. Return to Caprica."
 	"landing"
 	"non-blocking"
 	"repeat"
@@ -410,18 +410,18 @@
 	"on" "offer"
 		"conversation"
 			"scene" "scene/living_ports/scene_lv_colonial_command"
-			"Sorel: Los ascensores del Aesir siguen esperando su inspeccion. Los ajustadores estan a bordo. Si la guardia pierde el casco tambien perdemos a quienes saben terminarlo."
-			"Match: Ayer la tripulacion del Aesir nos invito a comer. Hoy distingo sus puestos por las voces. Va a costarme seguir contando el tiempo entre salvas."
+			"Sorel: The Aesir elevators are still waiting for their inspection. The adjusters are on board. If the guard loses the hull we also lose those who know how to finish it."
+			"Match: Yesterday the Aesir crew invited us to eat. Today I distinguish their places by the voices. It will cost me to continue counting the time between saved."
 				"to" "display"
 					"has" "bsg wing colonial assigned"
 					"not" "bsg wing colonial match dead"
 					"not" "bsg wing colonial match missing"
 					"not" "bsg wing colonial match recovering"
-			"Protege al prototipo Aesir en Ragnar Belt. Destruye o captura a Trial Interceptor y a Interceptor Wingmate. Regresa a Caprica."
+			"Protect the Aesir prototype in Ragnar Belt. Destroy or capture Trial Interceptor and Interceptor Wingmate. Return to Caprica."
 			"choice"
-				"Acepta la tarea."
+				"Take the task."
 					"accept"
-				"Ahora no."
+				"Not now."
 					"decline"
 	"npc" "save"
 		"government" "BSG Colonial"
@@ -436,18 +436,18 @@
 		"ship" "Cylon Raider" "Interceptor Wingmate"
 		"on" "encounter"
 			"message"
-				"text" "Control: Primer contacto con la patrulla. Indicativos previstos: Trial Interceptor / Interceptor Wingmate."
+				"text" "Control: First contact with patrol. Planned indications: Trial Interceptor/Wingmate Interceptor."
 		"on" "kill"
 			"message"
-				"text" "Control: La patrulla ha dejado de responder. Nuestro punto de reunion sigue en Caprica."
+				"text" "Control: The patrol has stopped responding. Our meeting point is still in Caprica."
 	"on" "complete"
 		"bsg colonial military marks" "+=" "3"
 		"payment" "160000"
-		"dialog" "El prototipo paso su primera prueba de combate. Una operacion final decidira si puede entrar en servicio de primera linea."
-		"log" "Cyrannus" "Colonial Development" "El prototipo paso su primera prueba de combate. Una operacion final decidira si puede entrar en servicio de primera linea."
+		"dialog" "The prototype passed its first combat test. A final operation will decide if it can enter first-line service."
+		"log" "Cyrannus" "Colonial Development" "The prototype passed its first combat test. A final operation will decide if it can enter first-line service."
 		"clear" "bsg wing colonial deployed"
 		"message"
-			"text" "Intendencia: Pago registrado. <payment>."
+			"text" "Intendency: Payment registered. <payment>."
 	"to" "accept"
 		"not" "bsg wing colonial deployed"
 	"on" "accept"
@@ -470,10 +470,10 @@
 		"on" "destroy"
 			"set" "bsg wing colonial kestrel dead"
 			"clear" "bsg wing colonial kestrel damaged"
-			"log" `Vuelo de reconocimiento Peregrine: la teniente Nora "Kestrel" Venn murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Reconnaissance flight Peregrine: Lieutenant Nora "Kestrel" Venn died in action. The flight log will remain open until the report.`
 		"on" "capture"
 			"set" "bsg wing colonial kestrel missing"
-			"log" `Vuelo de reconocimiento Peregrine: la teniente Nora "Kestrel" Venn esta desaparecida/capturada. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Reconnaissance flight Peregrine: Lieutenant Nora "Kestrel" Venn is missing/captured. The squadron is waiting for news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing colonial kestrel recovering"
 			"event" "BSG Colonial Wing kestrel Recovery" "5"
@@ -494,10 +494,10 @@
 		"on" "destroy"
 			"set" "bsg wing colonial kestrel dead"
 			"clear" "bsg wing colonial kestrel damaged"
-			"log" `Vuelo de reconocimiento Peregrine: la teniente Nora "Kestrel" Venn murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Reconnaissance flight Peregrine: Lieutenant Nora "Kestrel" Venn died in action. The flight log will remain open until the report.`
 		"on" "capture"
 			"set" "bsg wing colonial kestrel missing"
-			"log" `Vuelo de reconocimiento Peregrine: la teniente Nora "Kestrel" Venn esta desaparecida/capturada. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Reconnaissance flight Peregrine: Lieutenant Nora "Kestrel" Venn is missing/captured. The squadron is waiting for news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing colonial kestrel recovering"
 			"event" "BSG Colonial Wing kestrel Recovery" "5"
@@ -517,10 +517,10 @@
 		"on" "destroy"
 			"set" "bsg wing colonial kestrel dead"
 			"clear" "bsg wing colonial kestrel damaged"
-			"log" `Vuelo de reconocimiento Peregrine: la teniente Nora "Kestrel" Venn murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Reconnaissance flight Peregrine: Lieutenant Nora "Kestrel" Venn died in action. The flight log will remain open until the report.`
 		"on" "capture"
 			"set" "bsg wing colonial kestrel missing"
-			"log" `Vuelo de reconocimiento Peregrine: la teniente Nora "Kestrel" Venn esta desaparecida/capturada. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Reconnaissance flight Peregrine: Lieutenant Nora "Kestrel" Venn is missing/captured. The squadron is waiting for news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing colonial kestrel recovering"
 			"event" "BSG Colonial Wing kestrel Recovery" "5"
@@ -540,10 +540,10 @@
 		"on" "destroy"
 			"set" "bsg wing colonial patch dead"
 			"clear" "bsg wing colonial patch damaged"
-			"log" `Vuelo de reconocimiento Peregrine: el alferez Tomas "Patch" Renn murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight recon Peregrine: Ensign Tomas "Patch" Renn died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing colonial patch missing"
-			"log" `Vuelo de reconocimiento Peregrine: el alferez Tomas "Patch" Renn esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Peregrine reconnaissance flight: Ensign Tomas "Patch" Renn is missing/captured. The squad is waiting for news before closing his file.`
 		"on" "disable"
 			"set" "bsg wing colonial patch recovering"
 			"event" "BSG Colonial Wing patch Recovery" "5"
@@ -563,10 +563,10 @@
 		"on" "destroy"
 			"set" "bsg wing colonial patch dead"
 			"clear" "bsg wing colonial patch damaged"
-			"log" `Vuelo de reconocimiento Peregrine: el alferez Tomas "Patch" Renn murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight recon Peregrine: Ensign Tomas "Patch" Renn died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing colonial patch missing"
-			"log" `Vuelo de reconocimiento Peregrine: el alferez Tomas "Patch" Renn esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Peregrine reconnaissance flight: Ensign Tomas "Patch" Renn is missing/captured. The squad is waiting for news before closing his file.`
 		"on" "disable"
 			"set" "bsg wing colonial patch recovering"
 			"event" "BSG Colonial Wing patch Recovery" "5"
@@ -585,10 +585,10 @@
 		"on" "destroy"
 			"set" "bsg wing colonial glass dead"
 			"clear" "bsg wing colonial glass damaged"
-			"log" `Vuelo de reconocimiento Peregrine: la teniente Leena "Glass" Sorel murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Peregrine reconnaissance flight: Lieutenant Leena "Glass" Sorel died in action. The flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing colonial glass missing"
-			"log" `Vuelo de reconocimiento Peregrine: la teniente Leena "Glass" Sorel esta desaparecida/capturada. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Peregrine reconnaissance flight: Lieutenant Leena "Glass" Sorel is missing/captured. The squadron is waiting for news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing colonial glass recovering"
 			"event" "BSG Colonial Wing glass Recovery" "5"
@@ -608,10 +608,10 @@
 		"on" "destroy"
 			"set" "bsg wing colonial match dead"
 			"clear" "bsg wing colonial match damaged"
-			"log" `Vuelo de reconocimiento Peregrine: el alferez Dax "Match" Arlen murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Peregrine Reconnaissance Flight: Ensign Dax "Match" Arlen died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing colonial match missing"
-			"log" `Vuelo de reconocimiento Peregrine: el alferez Dax "Match" Arlen esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Peregrine reconnaissance flight: Ensign Dax "Match" Arlen is missing/captured. The squadron awaits news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing colonial match recovering"
 			"event" "BSG Colonial Wing match Recovery" "5"
@@ -631,10 +631,10 @@
 		"on" "destroy"
 			"set" "bsg wing colonial match dead"
 			"clear" "bsg wing colonial match damaged"
-			"log" `Vuelo de reconocimiento Peregrine: el alferez Dax "Match" Arlen murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Peregrine Reconnaissance Flight: Ensign Dax "Match" Arlen died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing colonial match missing"
-			"log" `Vuelo de reconocimiento Peregrine: el alferez Dax "Match" Arlen esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Peregrine reconnaissance flight: Ensign Dax "Match" Arlen is missing/captured. The squadron awaits news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing colonial match recovering"
 			"event" "BSG Colonial Wing match Recovery" "5"
@@ -642,11 +642,11 @@
 		"on" "assist"
 			"clear" "bsg wing colonial match damaged"
 	"on" "visit"
-		"dialog" "Colonial VI - Pruebas de fuego vivo: Mantenga vivo nuestro prototipo en Ragnar Belt y neutralice los interceptores de prueba atacantes. Regrese a la base para presentar su informe. Paga: 160.000 creditos."
+		"dialog" "Colonial VI - Live Fire Tests: Keep our prototype alive at Ragnar Belt and neutralize attacker test interceptors. Return to base to file your report. Pay: 160,000 credits."
 
 "mission" "BSG Colonial Development 07"
-	"name" "Colonial VII - Listo para el despliegue"
-	"description" "Protege nuestro prototipo durante su prueba final en Ragnar Belt. Neutraliza la nave capital enemiga y sus cazas y luego presentate en la base. Pago: 245.000 creditos."
+	"name" "Colonial VII - Ready for deployment"
+	"description" "It protects our prototype during its final test in Ragnar Belt. It neutralizes the enemy capital ship and its fighters and then presents you at the base. Payment: 245,000 credits."
 	"landing"
 	"non-blocking"
 	"repeat"
@@ -664,18 +664,18 @@
 	"on" "offer"
 		"conversation"
 			"scene" "scene/living_ports/scene_lv_colonial_command"
-			"Cuando recibas la nueva asignacion el intendente te ofrecera devolver el casco de servicio. Desmonta primero cualquier equipo que quieras conservar."
-			"Protege nuestro prototipo durante su prueba final en Ragnar Belt. Neutraliza la nave capital enemiga y sus cazas y luego presentate en la base."
-			"Kestrel: La primera guardia del Aesir quiso saber donde estaba el remolcador. La segunda pregunto a quien dejariamos atras si ordenaban saltar. Ya les importa algo mas que la pintura."
+			"When you receive the new assignment, the mayor will offer to return the service hull. Disassemble first any equipment you want to keep."
+			"Protects our prototype during its final test at Ragnar Belt. Neutralizes the enemy capital ship and its fighters and then presents yourself at the base."
+			"Kestrel: Aesir's first guard wanted to know where the tugboat was. The second one asked who we would leave behind if they ordered to jump. They already care about something more than painting."
 				"to" "display"
 					"has" "bsg wing colonial assigned"
 					"not" "bsg wing colonial kestrel dead"
 					"not" "bsg wing colonial kestrel missing"
 					"not" "bsg wing colonial kestrel recovering"
 			"choice"
-				"Acepta la tarea."
+				"Take the task."
 					"accept"
-				"Ahora no."
+				"Not now."
 					"decline"
 	"npc" "save"
 		"government" "BSG Colonial"
@@ -697,16 +697,16 @@
 		"ship" "Cylon Raider" "Capital Escort Two"
 		"on" "encounter"
 			"message"
-				"text" "Control: Primer contacto con la patrulla. Indicativos previstos: Rival Capital Ship / Capital Escort One / Capital Escort Two."
+				"text" "Control: First contact with patrol. Planned indications: Rival Capital Ship / Capital Escort One / Capital Escorn Two."
 		"on" "kill"
 			"message"
-				"text" "Control: La patrulla ha dejado de responder. Nuestro punto de reunion sigue en Caprica."
+				"text" "Control: The patrol has stopped responding. Our meeting point is still in Caprica."
 	"on" "complete"
 		"bsg colonial military marks" "+=" "3"
 		"payment" "245000"
 		"set" "bsg colonial rank commander"
-		"dialog" "El mando confirma tu ascenso. Presentate en el hangar para elegir tu primera nave de linea."
-		"log" "Cyrannus" "Colonial Development" "El mando confirma tu ascenso. Presentate en el hangar para elegir tu primera nave de linea."
+		"dialog" "The controller confirms your promotion, show up in the hangar to choose your first line ship."
+		"log" "Cyrannus" "Colonial Development" "The controller confirms your promotion, show up in the hangar to choose your first line ship."
 		"clear" "bsg wing colonial deployed"
 		"set" "bsg press record ade1d7b80fef seen"
 		"clear" "bsg press record ade1d7b80fef imported"
@@ -716,7 +716,7 @@
 		"bsg press record ade1d7b80fef epoch" "=" "days since epoch"
 		"bsg press record ade1d7b80fef until" "=" "days since epoch" "+" "14"
 		"message"
-			"text" "Intendencia: Pago registrado. <payment>."
+			"text" "Intendency: Payment registered. <payment>."
 	"to" "accept"
 		"not" "bsg wing colonial deployed"
 	"on" "accept"
@@ -739,10 +739,10 @@
 		"on" "destroy"
 			"set" "bsg wing colonial kestrel dead"
 			"clear" "bsg wing colonial kestrel damaged"
-			"log" `Vuelo de reconocimiento Peregrine: la teniente Nora "Kestrel" Venn murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Reconnaissance flight Peregrine: Lieutenant Nora "Kestrel" Venn died in action. The flight log will remain open until the report.`
 		"on" "capture"
 			"set" "bsg wing colonial kestrel missing"
-			"log" `Vuelo de reconocimiento Peregrine: la teniente Nora "Kestrel" Venn esta desaparecida/capturada. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Reconnaissance flight Peregrine: Lieutenant Nora "Kestrel" Venn is missing/captured. The squadron is waiting for news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing colonial kestrel recovering"
 			"event" "BSG Colonial Wing kestrel Recovery" "5"
@@ -763,10 +763,10 @@
 		"on" "destroy"
 			"set" "bsg wing colonial kestrel dead"
 			"clear" "bsg wing colonial kestrel damaged"
-			"log" `Vuelo de reconocimiento Peregrine: la teniente Nora "Kestrel" Venn murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Reconnaissance flight Peregrine: Lieutenant Nora "Kestrel" Venn died in action. The flight log will remain open until the report.`
 		"on" "capture"
 			"set" "bsg wing colonial kestrel missing"
-			"log" `Vuelo de reconocimiento Peregrine: la teniente Nora "Kestrel" Venn esta desaparecida/capturada. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Reconnaissance flight Peregrine: Lieutenant Nora "Kestrel" Venn is missing/captured. The squadron is waiting for news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing colonial kestrel recovering"
 			"event" "BSG Colonial Wing kestrel Recovery" "5"
@@ -786,10 +786,10 @@
 		"on" "destroy"
 			"set" "bsg wing colonial kestrel dead"
 			"clear" "bsg wing colonial kestrel damaged"
-			"log" `Vuelo de reconocimiento Peregrine: la teniente Nora "Kestrel" Venn murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Reconnaissance flight Peregrine: Lieutenant Nora "Kestrel" Venn died in action. The flight log will remain open until the report.`
 		"on" "capture"
 			"set" "bsg wing colonial kestrel missing"
-			"log" `Vuelo de reconocimiento Peregrine: la teniente Nora "Kestrel" Venn esta desaparecida/capturada. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Reconnaissance flight Peregrine: Lieutenant Nora "Kestrel" Venn is missing/captured. The squadron is waiting for news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing colonial kestrel recovering"
 			"event" "BSG Colonial Wing kestrel Recovery" "5"
@@ -809,10 +809,10 @@
 		"on" "destroy"
 			"set" "bsg wing colonial patch dead"
 			"clear" "bsg wing colonial patch damaged"
-			"log" `Vuelo de reconocimiento Peregrine: el alferez Tomas "Patch" Renn murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight recon Peregrine: Ensign Tomas "Patch" Renn died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing colonial patch missing"
-			"log" `Vuelo de reconocimiento Peregrine: el alferez Tomas "Patch" Renn esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Peregrine reconnaissance flight: Ensign Tomas "Patch" Renn is missing/captured. The squad is waiting for news before closing his file.`
 		"on" "disable"
 			"set" "bsg wing colonial patch recovering"
 			"event" "BSG Colonial Wing patch Recovery" "5"
@@ -832,10 +832,10 @@
 		"on" "destroy"
 			"set" "bsg wing colonial patch dead"
 			"clear" "bsg wing colonial patch damaged"
-			"log" `Vuelo de reconocimiento Peregrine: el alferez Tomas "Patch" Renn murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight recon Peregrine: Ensign Tomas "Patch" Renn died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing colonial patch missing"
-			"log" `Vuelo de reconocimiento Peregrine: el alferez Tomas "Patch" Renn esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Peregrine reconnaissance flight: Ensign Tomas "Patch" Renn is missing/captured. The squad is waiting for news before closing his file.`
 		"on" "disable"
 			"set" "bsg wing colonial patch recovering"
 			"event" "BSG Colonial Wing patch Recovery" "5"
@@ -854,10 +854,10 @@
 		"on" "destroy"
 			"set" "bsg wing colonial glass dead"
 			"clear" "bsg wing colonial glass damaged"
-			"log" `Vuelo de reconocimiento Peregrine: la teniente Leena "Glass" Sorel murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Peregrine reconnaissance flight: Lieutenant Leena "Glass" Sorel died in action. The flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing colonial glass missing"
-			"log" `Vuelo de reconocimiento Peregrine: la teniente Leena "Glass" Sorel esta desaparecida/capturada. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Peregrine reconnaissance flight: Lieutenant Leena "Glass" Sorel is missing/captured. The squadron is waiting for news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing colonial glass recovering"
 			"event" "BSG Colonial Wing glass Recovery" "5"
@@ -877,10 +877,10 @@
 		"on" "destroy"
 			"set" "bsg wing colonial match dead"
 			"clear" "bsg wing colonial match damaged"
-			"log" `Vuelo de reconocimiento Peregrine: el alferez Dax "Match" Arlen murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Peregrine Reconnaissance Flight: Ensign Dax "Match" Arlen died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing colonial match missing"
-			"log" `Vuelo de reconocimiento Peregrine: el alferez Dax "Match" Arlen esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Peregrine reconnaissance flight: Ensign Dax "Match" Arlen is missing/captured. The squadron awaits news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing colonial match recovering"
 			"event" "BSG Colonial Wing match Recovery" "5"
@@ -900,10 +900,10 @@
 		"on" "destroy"
 			"set" "bsg wing colonial match dead"
 			"clear" "bsg wing colonial match damaged"
-			"log" `Vuelo de reconocimiento Peregrine: el alferez Dax "Match" Arlen murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Peregrine Reconnaissance Flight: Ensign Dax "Match" Arlen died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing colonial match missing"
-			"log" `Vuelo de reconocimiento Peregrine: el alferez Dax "Match" Arlen esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Peregrine reconnaissance flight: Ensign Dax "Match" Arlen is missing/captured. The squadron awaits news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing colonial match recovering"
 			"event" "BSG Colonial Wing match Recovery" "5"
@@ -911,7 +911,7 @@
 		"on" "assist"
 			"clear" "bsg wing colonial match damaged"
 	"on" "visit"
-		"dialog" "Colonial VII - Listo para el despliegue: Protege nuestro prototipo durante su prueba final en Ragnar Belt. Neutraliza la nave capital enemiga y sus cazas y luego presentate en la base."
+		"dialog" "Colonial VII - Ready for deployment: Protect our prototype during your final test at Ragnar Belt. Neutralize the enemy capital ship and its fighters and then present yourself at the base."
 
 "ship" "Cylon Fenrir Prototype"
 	"sprite" "ship/arquitenscruiser"
@@ -969,8 +969,8 @@
 		"Large Heat Shunt" "3"
 		"Hyperdrive" "1"
 		"Large Battery Module" "1"
-	"description" "Nave de linea experimental con escudos reforzados y baterias de canones pesados de precision."
-	"description" "Obra/modelo de Alexander Ivanov"
+	"description" "Experimental line ship with reinforced shields and heavy precision cannon batteries."
+	"description" "Work/model by Alexander Ivanov"
 	"explode" "tiny explosion" "10"
 	"explode" "small explosion" "14"
 	"explode" "medium explosion" "14"
@@ -987,8 +987,8 @@
 		"Cylon Raider"
 
 "mission" "BSG Cylon Development 04"
-	"name" "Cylon IV - Una voz en la grua"
-	"description" "Lleva a una especialista de Bastion al Umbral de Hera. Auxilia al Engineering Transport inmovilizado. Vuelve al Bastion con la especialista."
+	"name" "Cylon IV - A voice in the crane"
+	"description" "Take a Bastion specialist to the Hera Threshold. Help the Engineering Transport immobilized. Return to the Bastion with the specialist."
 	"landing"
 	"non-blocking"
 	"repeat"
@@ -1004,18 +1004,18 @@
 	"on" "offer"
 		"conversation"
 			"scene" "scene/living_ports/scene_lv_cylon_foundry"
-			"Una especialista de Foundry pasa de largo ante los asientos de mando. Desde Ragnar sospecha que las gruas de Hera contestan en una frecuencia que sus propios operadores ya no oyen. Ha pedido la litera junto a tu radio."
-			"Vigil-6: Engineering Transport ha quedado inmovilizado en el Umbral de Hera. Acercate y presta asistencia. La especialista debe volver al Bastion para cambiar las guardias de escucha."
-			"Facet: Su diagnostico contradice el mio. Quiero oirlo entero cuando vuelva."
+			"A Foundry specialist passes by the command seats. Ragnar suspects that the Hera cranes respond at a frequency that their own operators no longer hear. He has ordered the bunk next to your radio."
+			"Vigil-6: Engineering Transport has been immobilized in the Hera Threshold. Come and assist. The specialist must return to the Bastion to change the listening guards."
+			"Facet: Your diagnosis contradicts mine. I want to hear it all when I get back."
 				"to" "display"
 					"has" "bsg wing cylon assigned"
 					"not" "bsg wing cylon facet dead"
 					"not" "bsg wing cylon facet missing"
 					"not" "bsg wing cylon facet recovering"
 			"choice"
-				"Acepta la tarea."
+				"Take the task."
 					"accept"
-				"Ahora no."
+				"Not now."
 					"decline"
 	"npc" "assist" "save"
 		"system" "Umbral de Hera"
@@ -1024,7 +1024,7 @@
 		"personality" "derelict" "staying"
 		"on" "assist"
 			"message"
-				"text" "Engineering Transport: Oigo las gruas. Llevaban toda la guardia contestando. Era yo quien no podia oirlas."
+				"text" "Engineering Transport: I hear the cranes. They had all the guards answering. I couldn't hear them."
 	"npc"
 		"government" "BSG Colonial"
 		"system" "Umbral de Hera"
@@ -1033,11 +1033,11 @@
 	"on" "complete"
 		"bsg cylon military marks" "+=" "3"
 		"payment" "90000"
-		"dialog" "La especialista abre la puerta del taller en plena sesion del consejo. Su reproduccion de ocho gruas hablando a la vez basta para que se vote un nuevo turno de escucha. Tu unidad queda citada en el hangar."
-		"log" "Cyrannus" "Cylon Development" "Lleve a la especialista a Hera. Engineering Transport recupero su enlace y Bastion autorizo la revision de nuestra nave."
+		"dialog" "The specialist opens the door of the workshop in full session of the council. Her reproduction of eight cranes speaking at the same time enough for a new turn of listening to be voted. Your unit is quoted in the hangar."
+		"log" "Cyrannus" "Cylon Development" "Take the specialist to Hera. Engineering Transport recovered her link and Bastion authorized the revision of our ship."
 		"clear" "bsg wing cylon deployed"
 		"message"
-			"text" "Foundry: El parte de la especialista esta firmado. Haberes de vuelo: <payment>."
+			"text" "Foundry: The part of the specialist is signed. Flight Haberes: <payment>."
 		"set" "bsg32 cylon light recommended"
 	"to" "accept"
 		"not" "bsg wing cylon deployed"
@@ -1061,10 +1061,10 @@
 		"on" "destroy"
 			"set" "bsg wing cylon vector dead"
 			"clear" "bsg wing cylon vector damaged"
-			"log" `Vuelo Mnemosyne: K-17 "Vector" murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight Mnemosyne: K-17 "Vector" died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing cylon vector missing"
-			"log" `Vuelo Mnemosyne: K-17 "Vector" esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Flight Mnemosyne: K-17 "Vector" is missing/captured. The squad is waiting for news before closing his file.`
 		"on" "disable"
 			"set" "bsg wing cylon vector recovering"
 			"event" "BSG Cylon Wing vector Recovery" "5"
@@ -1085,10 +1085,10 @@
 		"on" "destroy"
 			"set" "bsg wing cylon vector dead"
 			"clear" "bsg wing cylon vector damaged"
-			"log" `Vuelo Mnemosyne: K-17 "Vector" murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight Mnemosyne: K-17 "Vector" died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing cylon vector missing"
-			"log" `Vuelo Mnemosyne: K-17 "Vector" esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Flight Mnemosyne: K-17 "Vector" is missing/captured. The squad is waiting for news before closing his file.`
 		"on" "disable"
 			"set" "bsg wing cylon vector recovering"
 			"event" "BSG Cylon Wing vector Recovery" "5"
@@ -1108,10 +1108,10 @@
 		"on" "destroy"
 			"set" "bsg wing cylon vector dead"
 			"clear" "bsg wing cylon vector damaged"
-			"log" `Vuelo Mnemosyne: K-17 "Vector" murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight Mnemosyne: K-17 "Vector" died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing cylon vector missing"
-			"log" `Vuelo Mnemosyne: K-17 "Vector" esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Flight Mnemosyne: K-17 "Vector" is missing/captured. The squad is waiting for news before closing his file.`
 		"on" "disable"
 			"set" "bsg wing cylon vector recovering"
 			"event" "BSG Cylon Wing vector Recovery" "5"
@@ -1131,10 +1131,10 @@
 		"on" "destroy"
 			"set" "bsg wing cylon murmur dead"
 			"clear" "bsg wing cylon murmur damaged"
-			"log" `Vuelo Mnemosyne: R-04 "Murmur" murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight Mnemosyne: R-04 "Murmur" died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing cylon murmur missing"
-			"log" `Vuelo Mnemosyne: R-04 "Murmur" esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Flight Mnemosyne: R-04 "Murmur" is missing/captured. The squadron is waiting for news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing cylon murmur recovering"
 			"event" "BSG Cylon Wing murmur Recovery" "5"
@@ -1154,10 +1154,10 @@
 		"on" "destroy"
 			"set" "bsg wing cylon murmur dead"
 			"clear" "bsg wing cylon murmur damaged"
-			"log" `Vuelo Mnemosyne: R-04 "Murmur" murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight Mnemosyne: R-04 "Murmur" died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing cylon murmur missing"
-			"log" `Vuelo Mnemosyne: R-04 "Murmur" esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Flight Mnemosyne: R-04 "Murmur" is missing/captured. The squadron is waiting for news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing cylon murmur recovering"
 			"event" "BSG Cylon Wing murmur Recovery" "5"
@@ -1176,10 +1176,10 @@
 		"on" "destroy"
 			"set" "bsg wing cylon facet dead"
 			"clear" "bsg wing cylon facet damaged"
-			"log" `Vuelo Mnemosyne: S-09 "Facet" murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight Mnemosyne: S-09 "Facet" died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing cylon facet missing"
-			"log" `Vuelo Mnemosyne: S-09 "Facet" falta/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Flight Mnemosyne: S-09 "Facet" missing/captured. Squadron awaits news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing cylon facet recovering"
 			"event" "BSG Cylon Wing facet Recovery" "5"
@@ -1199,10 +1199,10 @@
 		"on" "destroy"
 			"set" "bsg wing cylon ember dead"
 			"clear" "bsg wing cylon ember damaged"
-			"log" `Vuelo Mnemosyne: T-12 "Ember" murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight Mnemosyne: T-12 "Ember" died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing cylon ember missing"
-			"log" `Vuelo Mnemosyne: T-12 "Ember" desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Flight Mnemosyne: T-12 "Ember" missing/captured. The squadron awaits news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing cylon ember recovering"
 			"event" "BSG Cylon Wing ember Recovery" "5"
@@ -1222,10 +1222,10 @@
 		"on" "destroy"
 			"set" "bsg wing cylon ember dead"
 			"clear" "bsg wing cylon ember damaged"
-			"log" `Vuelo Mnemosyne: T-12 "Ember" murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight Mnemosyne: T-12 "Ember" died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing cylon ember missing"
-			"log" `Vuelo Mnemosyne: T-12 "Ember" desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Flight Mnemosyne: T-12 "Ember" missing/captured. The squadron awaits news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing cylon ember recovering"
 			"event" "BSG Cylon Wing ember Recovery" "5"
@@ -1233,13 +1233,13 @@
 		"on" "assist"
 			"clear" "bsg wing cylon ember damaged"
 	"on" "visit"
-		"dialog" "La litera sigue asignada. Engineering Transport espera asistencia en el Umbral de Hera."
+		"dialog" "The bunk is still assigned. Engineering Transport expects assistance at the Hera Threshold."
 	"passengers" "1"
-	"blocked" "La especialista necesita una litera libre."
+	"blocked" "The specialist needs a free bunk."
 
 "mission" "BSG Cylon Development 05"
-	"name" "Cylon V - La caja negra del ensayo"
-	"description" "En Armisticio presta asistencia a Aguja Quince. Destruye o captura a Cobre y Greda. Vuelve a Bastion con el parte."
+	"name" "Cylon V - The black test box"
+	"description" "At Armistice, he assists Needle Fifteen. Destroys or captures Copper and Greda. Returns to Bastion with the part."
 	"landing"
 	"non-blocking"
 	"repeat"
@@ -1255,23 +1255,23 @@
 	"on" "offer"
 		"conversation"
 			"scene" "scene/living_ports/scene_b31_foundry"
-			"En la camara de Foundry nadie reconoce el distintivo civil Aguja Quince. Su piloto colonial conserva el canal de emergencia abierto. Eir firma el permiso para prestarle auxilio."
-			"En Armisticio presta asistencia a Aguja Quince. Destruye o captura a Cobre y Greda. Vuelve a Bastion con el parte."
+			"In Foundry's camera no one recognizes the civil badge Needle Fifteen. Its colonial pilot keeps the emergency channel open. Eir signs the permit to assist him."
+			"At Armistice, he assists Needle Fifteen. Destroys or captures Copper and Greda. Returns to Bastion with the part."
 			"choice"
-				"Aceptar la orden."
+				"Accept the order."
 					"accept"
-				"Prepararme antes de salir."
+				"Get ready before you leave."
 					"defer"
 	"on" "complete"
 		"bsg cylon military marks" "+=" "3"
 		"payment" "135000"
-		"dialog" "Foundry abre el archivo de la averia a los tecnicos del Fenrir. La piloto de Aguja Quince conserva su propia copia."
-		"log" "Cyrannus" "Cylon Development" "Recuperamos datos de un Colonial Viper Mk VII enemigo y los entregamos a ingenieria. Serviran para preparar una prueba protegida del Cylon Fenrir."
+		"dialog" "Foundry opens the file of the joint to the Fenrir technicians. The 15th Needle pilot retains her own copy."
+		"log" "Cyrannus" "Cylon Development" "We retrieve data from an enemy Colonial Viper Mk VII and deliver them to engineering. They will be used to prepare a protected test of the Cylon Fnerir."
 		"message"
-			"text" "Intendencia: Pago registrado. <payment>."
+			"text" "Intendency: Payment registered. <payment>."
 		"clear" "bsg32 sortie active"
 	"on" "visit"
-		"dialog" "Control necesita el registro del prototipo y la confirmacion de que ambos guardianes han sido neutralizados. Presta asistencia al casco inmovilizado para descargar sus datos."
+		"dialog" "Control needs registration of the prototype and confirmation that both guards have been neutralized. Assists the immobilized hull to download your data."
 	"on" "accept"
 		"set" "bsg32 cylon salvage revised"
 		"set" "bsg32 sortie active"
@@ -1282,7 +1282,7 @@
 		"ship" "Colonial Viper Mk VII (Advanced)" "Aguja Quince"
 		"on" "assist"
 			"message"
-				"text" "Telemetria recuperada. Comprueba que los dos guardianes esten neutralizados y vuelve a la base."
+				"text" "Telemetria recovered. Checks that the two guards are neutralized and returns to base."
 	"npc" "kill"
 		"government" "BSG Colonial"
 		"system" "Armisticio"
@@ -1291,24 +1291,24 @@
 		"ship" "Colonial Viper" "Greda"
 		"on" "encounter"
 			"message"
-				"text" "Control: A la vista Cobre y Greda. El contacto inmovilizado necesita asistencia."
+				"text" "Control: Copper and Greda view. Fixed contact needs assistance."
 		"on" "kill"
 			"message"
-				"text" "Control: Han cesado las emisiones de la patrulla. Confirma el estado de Aguja Quince."
+				"text" "Control: The patrol's broadcasts have ceased. Confirms the state of Needle Fifteen."
 	"npc"
 		"government" "BSG Cylon"
 		"system" "Armisticio"
 		"personality" "staying" "heroic"
-		"ship" "Cylon Raider (Recon Flight)" "Ala de apoyo Cylon 1"
-		"ship" "BSG33 Cylon Command Flight" "Ala de apoyo Cylon 2"
+		"ship" "Cylon Raider (Recon Flight)" "Cylon Support Wing 1"
+		"ship" "BSG33 Cylon Command Flight" "Cylon Support Wing 2"
 	"on" "abort"
 		"clear" "bsg32 sortie active"
 	"on" "fail"
 		"clear" "bsg32 sortie active"
 
 "mission" "BSG Cylon Development 06"
-	"name" "Cylon VI - Pruebas de fuego real"
-	"description" "Protege al prototipo Fenrir en Ragnar Belt. Destruye o captura a Trial Interceptor y a Interceptor Wingmate. Regresa a Bastion."
+	"name" "Cylon VI - Royal Fire Tests"
+	"description" "Protect the Fenrir prototype in Ragnar Belt. Destroy or capture Trial Interceptor and Interceptor Wingmate. Return to Bastion."
 	"landing"
 	"non-blocking"
 	"repeat"
@@ -1324,18 +1324,18 @@
 	"on" "offer"
 		"conversation"
 			"scene" "scene/living_ports/scene_lv_cylon_foundry"
-			"La oficina de Foundry ha declarado al Fenrir apto para el servicio. La cuadrilla que vive junto al reactor discrepa. Van a encenderlo en Ragnar con su propia gente a bordo."
-			"Ember: El Fenrir tiene un puesto para un observador. He pedido que viaje quien reparo su primera grua y no quien firmo el recibo."
+			"Foundry's office has declared the Fenrir fit for service. The crew living next to the reactor disagrees. They're going to light it in Ragnar with their own people on board."
+			"Ember: The Fenrir has a position for an observer. I have asked that the person who repairs his first crane and not the person who signs the receipt travel."
 				"to" "display"
 					"has" "bsg wing cylon assigned"
 					"not" "bsg wing cylon ember dead"
 					"not" "bsg wing cylon ember missing"
 					"not" "bsg wing cylon ember recovering"
-			"Protege al prototipo Fenrir en Ragnar Belt. Destruye o captura a Trial Interceptor y a Interceptor Wingmate. Regresa a Bastion."
+			"Protect the Fenrir prototype in Ragnar Belt. Destroy or capture Trial Interceptor and Interceptor Wingmate. Return to Bastion."
 			"choice"
-				"Acepta la tarea."
+				"Take the task."
 					"accept"
-				"Ahora no."
+				"Not now."
 					"decline"
 	"npc" "save"
 		"government" "BSG Cylon"
@@ -1350,18 +1350,18 @@
 		"ship" "Colonial Viper" "Interceptor Wingmate"
 		"on" "encounter"
 			"message"
-				"text" "Control: Primer contacto con la patrulla. Indicativos previstos: Trial Interceptor / Interceptor Wingmate."
+				"text" "Control: First contact with patrol. Planned indications: Trial Interceptor/Wingmate Interceptor."
 		"on" "kill"
 			"message"
-				"text" "Control: La patrulla ha dejado de responder. Nuestro punto de reunion sigue en Cylon Bastion."
+				"text" "Control: The patrol has stopped responding. Our meeting point is still in Cylon Bastion."
 	"on" "complete"
 		"bsg cylon military marks" "+=" "3"
 		"payment" "160000"
-		"dialog" "El prototipo paso su primera prueba de combate. Una operacion final decidira si puede entrar en servicio de primera linea."
-		"log" "Cyrannus" "Cylon Development" "El prototipo paso su primera prueba de combate. Una operacion final decidira si puede entrar en servicio de primera linea."
+		"dialog" "The prototype passed its first combat test. A final operation will decide if it can enter first-line service."
+		"log" "Cyrannus" "Cylon Development" "The prototype passed its first combat test. A final operation will decide if it can enter first-line service."
 		"clear" "bsg wing cylon deployed"
 		"message"
-			"text" "Intendencia: Pago registrado. <payment>."
+			"text" "Intendency: Payment registered. <payment>."
 	"to" "accept"
 		"not" "bsg wing cylon deployed"
 	"on" "accept"
@@ -1384,10 +1384,10 @@
 		"on" "destroy"
 			"set" "bsg wing cylon vector dead"
 			"clear" "bsg wing cylon vector damaged"
-			"log" `Vuelo Mnemosyne: K-17 "Vector" murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight Mnemosyne: K-17 "Vector" died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing cylon vector missing"
-			"log" `Vuelo Mnemosyne: K-17 "Vector" esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Flight Mnemosyne: K-17 "Vector" is missing/captured. The squad is waiting for news before closing his file.`
 		"on" "disable"
 			"set" "bsg wing cylon vector recovering"
 			"event" "BSG Cylon Wing vector Recovery" "5"
@@ -1408,10 +1408,10 @@
 		"on" "destroy"
 			"set" "bsg wing cylon vector dead"
 			"clear" "bsg wing cylon vector damaged"
-			"log" `Vuelo Mnemosyne: K-17 "Vector" murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight Mnemosyne: K-17 "Vector" died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing cylon vector missing"
-			"log" `Vuelo Mnemosyne: K-17 "Vector" esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Flight Mnemosyne: K-17 "Vector" is missing/captured. The squad is waiting for news before closing his file.`
 		"on" "disable"
 			"set" "bsg wing cylon vector recovering"
 			"event" "BSG Cylon Wing vector Recovery" "5"
@@ -1431,10 +1431,10 @@
 		"on" "destroy"
 			"set" "bsg wing cylon vector dead"
 			"clear" "bsg wing cylon vector damaged"
-			"log" `Vuelo Mnemosyne: K-17 "Vector" murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight Mnemosyne: K-17 "Vector" died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing cylon vector missing"
-			"log" `Vuelo Mnemosyne: K-17 "Vector" esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Flight Mnemosyne: K-17 "Vector" is missing/captured. The squad is waiting for news before closing his file.`
 		"on" "disable"
 			"set" "bsg wing cylon vector recovering"
 			"event" "BSG Cylon Wing vector Recovery" "5"
@@ -1454,10 +1454,10 @@
 		"on" "destroy"
 			"set" "bsg wing cylon murmur dead"
 			"clear" "bsg wing cylon murmur damaged"
-			"log" `Vuelo Mnemosyne: R-04 "Murmur" murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight Mnemosyne: R-04 "Murmur" died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing cylon murmur missing"
-			"log" `Vuelo Mnemosyne: R-04 "Murmur" esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Flight Mnemosyne: R-04 "Murmur" is missing/captured. The squadron is waiting for news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing cylon murmur recovering"
 			"event" "BSG Cylon Wing murmur Recovery" "5"
@@ -1477,10 +1477,10 @@
 		"on" "destroy"
 			"set" "bsg wing cylon murmur dead"
 			"clear" "bsg wing cylon murmur damaged"
-			"log" `Vuelo Mnemosyne: R-04 "Murmur" murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight Mnemosyne: R-04 "Murmur" died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing cylon murmur missing"
-			"log" `Vuelo Mnemosyne: R-04 "Murmur" esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Flight Mnemosyne: R-04 "Murmur" is missing/captured. The squadron is waiting for news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing cylon murmur recovering"
 			"event" "BSG Cylon Wing murmur Recovery" "5"
@@ -1499,10 +1499,10 @@
 		"on" "destroy"
 			"set" "bsg wing cylon facet dead"
 			"clear" "bsg wing cylon facet damaged"
-			"log" `Vuelo Mnemosyne: S-09 "Facet" murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight Mnemosyne: S-09 "Facet" died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing cylon facet missing"
-			"log" `Vuelo Mnemosyne: S-09 "Facet" falta/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Flight Mnemosyne: S-09 "Facet" missing/captured. Squadron awaits news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing cylon facet recovering"
 			"event" "BSG Cylon Wing facet Recovery" "5"
@@ -1522,10 +1522,10 @@
 		"on" "destroy"
 			"set" "bsg wing cylon ember dead"
 			"clear" "bsg wing cylon ember damaged"
-			"log" `Vuelo Mnemosyne: T-12 "Ember" murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight Mnemosyne: T-12 "Ember" died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing cylon ember missing"
-			"log" `Vuelo Mnemosyne: T-12 "Ember" desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Flight Mnemosyne: T-12 "Ember" missing/captured. The squadron awaits news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing cylon ember recovering"
 			"event" "BSG Cylon Wing ember Recovery" "5"
@@ -1545,10 +1545,10 @@
 		"on" "destroy"
 			"set" "bsg wing cylon ember dead"
 			"clear" "bsg wing cylon ember damaged"
-			"log" `Vuelo Mnemosyne: T-12 "Ember" murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight Mnemosyne: T-12 "Ember" died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing cylon ember missing"
-			"log" `Vuelo Mnemosyne: T-12 "Ember" desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Flight Mnemosyne: T-12 "Ember" missing/captured. The squadron awaits news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing cylon ember recovering"
 			"event" "BSG Cylon Wing ember Recovery" "5"
@@ -1556,11 +1556,11 @@
 		"on" "assist"
 			"clear" "bsg wing cylon ember damaged"
 	"on" "visit"
-		"dialog" "Cylon VI - Pruebas de fuego real: Mantenga vivo nuestro prototipo en Ragnar Belt y neutralice los interceptores de prueba atacantes. Regrese a la base para presentar su informe. Paga: 160.000 creditos."
+		"dialog" "Cylon VI - Real Fire Tests: Keep our prototype alive in Ragnar Belt and neutralize attacker test interceptors. Return to base to file your report. Pay: 160,000 credits."
 
 "mission" "BSG Cylon Development 07"
-	"name" "Cylon VII - Listo para entrar en servicio"
-	"description" "Protege nuestro prototipo durante su prueba final en Ragnar Belt. Neutraliza la nave capital enemiga y sus cazas y luego presentate en la base. Pago: 245.000 creditos."
+	"name" "Cylon VII - Ready to enter service"
+	"description" "It protects our prototype during its final test in Ragnar Belt. It neutralizes the enemy capital ship and its fighters and then presents you at the base. Payment: 245,000 credits."
 	"landing"
 	"non-blocking"
 	"repeat"
@@ -1578,18 +1578,18 @@
 	"on" "offer"
 		"conversation"
 			"scene" "scene/living_ports/scene_lv_cylon_foundry"
-			"Cuando recibas la nueva asignacion el intendente te ofrecera devolver el casco de servicio. Desmonta primero cualquier equipo que quieras conservar."
-			"Protege nuestro prototipo durante su prueba final en Ragnar Belt. Neutraliza la nave capital enemiga y sus cazas y luego presentate en la base."
-			"Vector: Fenrir llama por separado a cada casco antes de la salida. Podria hacerlo mas deprisa por la red. Esta vez quiere saber quien responde."
+			"When you receive the new assignment, the mayor will offer to return the service hull. Disassemble first any equipment you want to keep."
+			"Protects our prototype during its final test at Ragnar Belt. Neutralizes the enemy capital ship and its fighters and then presents yourself at the base."
+			"Vector: Fenrir calls each hull separately before departure. I could do it faster over the net. This time he wants to know who's responding."
 				"to" "display"
 					"has" "bsg wing cylon assigned"
 					"not" "bsg wing cylon vector dead"
 					"not" "bsg wing cylon vector missing"
 					"not" "bsg wing cylon vector recovering"
 			"choice"
-				"Acepta la tarea."
+				"Take the task."
 					"accept"
-				"Ahora no."
+				"Not now."
 					"decline"
 	"npc" "save"
 		"government" "BSG Cylon"
@@ -1611,16 +1611,16 @@
 		"ship" "Colonial Viper" "Capital Escort Two"
 		"on" "encounter"
 			"message"
-				"text" "Control: Primer contacto con la patrulla. Indicativos previstos: Rival Capital Ship / Capital Escort One / Capital Escort Two."
+				"text" "Control: First contact with patrol. Planned indications: Rival Capital Ship / Capital Escort One / Capital Escorn Two."
 		"on" "kill"
 			"message"
-				"text" "Control: La patrulla ha dejado de responder. Nuestro punto de reunion sigue en Cylon Bastion."
+				"text" "Control: The patrol has stopped responding. Our meeting point is still in Cylon Bastion."
 	"on" "complete"
 		"bsg cylon military marks" "+=" "3"
 		"payment" "245000"
 		"set" "bsg cylon rank strike commander"
-		"dialog" "El mando confirma tu ascenso. Presentate en el hangar para elegir tu primera nave de linea."
-		"log" "Cyrannus" "Cylon Development" "El mando confirma tu ascenso. Presentate en el hangar para elegir tu primera nave de linea."
+		"dialog" "The controller confirms your promotion, show up in the hangar to choose your first line ship."
+		"log" "Cyrannus" "Cylon Development" "The controller confirms your promotion, show up in the hangar to choose your first line ship."
 		"clear" "bsg wing cylon deployed"
 		"set" "bsg press record ac3f71a1b89d seen"
 		"clear" "bsg press record ac3f71a1b89d imported"
@@ -1630,7 +1630,7 @@
 		"bsg press record ac3f71a1b89d epoch" "=" "days since epoch"
 		"bsg press record ac3f71a1b89d until" "=" "days since epoch" "+" "14"
 		"message"
-			"text" "Intendencia: Pago registrado. <payment>."
+			"text" "Intendency: Payment registered. <payment>."
 	"to" "accept"
 		"not" "bsg wing cylon deployed"
 	"on" "accept"
@@ -1653,10 +1653,10 @@
 		"on" "destroy"
 			"set" "bsg wing cylon vector dead"
 			"clear" "bsg wing cylon vector damaged"
-			"log" `Vuelo Mnemosyne: K-17 "Vector" murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight Mnemosyne: K-17 "Vector" died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing cylon vector missing"
-			"log" `Vuelo Mnemosyne: K-17 "Vector" esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Flight Mnemosyne: K-17 "Vector" is missing/captured. The squad is waiting for news before closing his file.`
 		"on" "disable"
 			"set" "bsg wing cylon vector recovering"
 			"event" "BSG Cylon Wing vector Recovery" "5"
@@ -1677,10 +1677,10 @@
 		"on" "destroy"
 			"set" "bsg wing cylon vector dead"
 			"clear" "bsg wing cylon vector damaged"
-			"log" `Vuelo Mnemosyne: K-17 "Vector" murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight Mnemosyne: K-17 "Vector" died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing cylon vector missing"
-			"log" `Vuelo Mnemosyne: K-17 "Vector" esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Flight Mnemosyne: K-17 "Vector" is missing/captured. The squad is waiting for news before closing his file.`
 		"on" "disable"
 			"set" "bsg wing cylon vector recovering"
 			"event" "BSG Cylon Wing vector Recovery" "5"
@@ -1700,10 +1700,10 @@
 		"on" "destroy"
 			"set" "bsg wing cylon vector dead"
 			"clear" "bsg wing cylon vector damaged"
-			"log" `Vuelo Mnemosyne: K-17 "Vector" murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight Mnemosyne: K-17 "Vector" died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing cylon vector missing"
-			"log" `Vuelo Mnemosyne: K-17 "Vector" esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Flight Mnemosyne: K-17 "Vector" is missing/captured. The squad is waiting for news before closing his file.`
 		"on" "disable"
 			"set" "bsg wing cylon vector recovering"
 			"event" "BSG Cylon Wing vector Recovery" "5"
@@ -1723,10 +1723,10 @@
 		"on" "destroy"
 			"set" "bsg wing cylon murmur dead"
 			"clear" "bsg wing cylon murmur damaged"
-			"log" `Vuelo Mnemosyne: R-04 "Murmur" murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight Mnemosyne: R-04 "Murmur" died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing cylon murmur missing"
-			"log" `Vuelo Mnemosyne: R-04 "Murmur" esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Flight Mnemosyne: R-04 "Murmur" is missing/captured. The squadron is waiting for news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing cylon murmur recovering"
 			"event" "BSG Cylon Wing murmur Recovery" "5"
@@ -1746,10 +1746,10 @@
 		"on" "destroy"
 			"set" "bsg wing cylon murmur dead"
 			"clear" "bsg wing cylon murmur damaged"
-			"log" `Vuelo Mnemosyne: R-04 "Murmur" murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight Mnemosyne: R-04 "Murmur" died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing cylon murmur missing"
-			"log" `Vuelo Mnemosyne: R-04 "Murmur" esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Flight Mnemosyne: R-04 "Murmur" is missing/captured. The squadron is waiting for news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing cylon murmur recovering"
 			"event" "BSG Cylon Wing murmur Recovery" "5"
@@ -1768,10 +1768,10 @@
 		"on" "destroy"
 			"set" "bsg wing cylon facet dead"
 			"clear" "bsg wing cylon facet damaged"
-			"log" `Vuelo Mnemosyne: S-09 "Facet" murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight Mnemosyne: S-09 "Facet" died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing cylon facet missing"
-			"log" `Vuelo Mnemosyne: S-09 "Facet" falta/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Flight Mnemosyne: S-09 "Facet" missing/captured. Squadron awaits news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing cylon facet recovering"
 			"event" "BSG Cylon Wing facet Recovery" "5"
@@ -1791,10 +1791,10 @@
 		"on" "destroy"
 			"set" "bsg wing cylon ember dead"
 			"clear" "bsg wing cylon ember damaged"
-			"log" `Vuelo Mnemosyne: T-12 "Ember" murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight Mnemosyne: T-12 "Ember" died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing cylon ember missing"
-			"log" `Vuelo Mnemosyne: T-12 "Ember" desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Flight Mnemosyne: T-12 "Ember" missing/captured. The squadron awaits news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing cylon ember recovering"
 			"event" "BSG Cylon Wing ember Recovery" "5"
@@ -1814,10 +1814,10 @@
 		"on" "destroy"
 			"set" "bsg wing cylon ember dead"
 			"clear" "bsg wing cylon ember damaged"
-			"log" `Vuelo Mnemosyne: T-12 "Ember" murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight Mnemosyne: T-12 "Ember" died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing cylon ember missing"
-			"log" `Vuelo Mnemosyne: T-12 "Ember" desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Flight Mnemosyne: T-12 "Ember" missing/captured. The squadron awaits news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing cylon ember recovering"
 			"event" "BSG Cylon Wing ember Recovery" "5"
@@ -1825,4 +1825,4 @@
 		"on" "assist"
 			"clear" "bsg wing cylon ember damaged"
 	"on" "visit"
-		"dialog" "Cylon VII - Listo para entrar en servicio: Protege nuestro prototipo durante su prueba final en Ragnar Belt. Neutraliza la nave capital enemiga y sus cazas y luego presentate en la base."
+		"dialog" "Cylon VII - Ready to enter service: Protect our prototype during its final test at Ragnar Belt. Neutralize the enemy capital ship and its fighters and then present yourself at the base."

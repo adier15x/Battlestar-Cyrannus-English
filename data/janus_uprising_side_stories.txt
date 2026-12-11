@@ -1,13 +1,13 @@
 mission "BSG JU Colonial Contracts"
-	name "Las cuentas del horno"
-	description "Escanea la bodega de Cartulario de Sable y lleva una copia del manifiesto a Alecto."
+	name "The accounts of the furnace"
+	description "Scan the Sable Cartulario winery and take a copy of the manifesto to Alecto."
 	landing
 	minor
 	repeat
 	source "Vigil Listening Post"
 	destination "Alecto Fields Anchorage"
 	clearance
-	blocked "Instala un escaner de carga antes de aceptar en Vigil Listening Post."
+	blocked "Install a load scanner before accepting in Vigil Listening Post."
 	to offer
 		has "bsg start colonial"
 		not "bsg start test"
@@ -22,34 +22,34 @@ mission "BSG JU Colonial Contracts"
 		government "BSG Janus Directorate"
 		system "Sable Mill"
 		personality staying timid
-		ship "BSG Colonial Bulk Freighter" "Cartulario de Sable"
+		ship "BSG Colonial Bulk Freighter" "Sable's Cartular"
 		on "scan cargo"
 			message
-				text "Cartulario de Sable: La caja de facturas figura en un lote de recambios. La lectura es suficiente."
+				text "Sable's letterbox: The invoice box is shown in a spare parts batch. Reading is enough."
 	on offer
 		conversation
-			"Amara: El Cartulario transporta el inventario de los lotes comprometidos. Lee su bodega sin abordarlo. Si sus inspectores entregan el recibo, las familias podran reclamar las cajas que se desviaron."
+			"Amara: The Cartel carries the inventory of the committed lots. Read your cellar without boarding it. If your inspectors deliver the receipt, families can claim the boxes that were diverted."
 			choice
-				"Acepto la operacion."
+				"I accept the operation."
 					accept
-				"Volvere cuando este listo."
+				"I'll be back when I'm ready."
 					defer
 	on complete
 		payment 39000
 		set "bsg janus industrial claim"
-		dialog "Los pagos anuales preceden al incidente del armisticio. La administracion del consorcio separo el dinero para los hornos antes de que el consejo conociera la primera alerta."
-		log "Cyrannus - Guerra del Pacto" "Las cuentas del horno" "Los pagos anuales preceden al incidente del armisticio. La administracion del consorcio separo el dinero para los hornos antes de que el consejo conociera la primera alerta."
+		dialog "The annual payments precede the armistice incident. The consortium administration separated the money for the furnaces before the council knew the first warning."
+		log "Cyrannus - Guerra del Pacto" "The accounts of the furnace" "The annual payments precede the armistice incident. The consortium administration separated the money for the furnaces before the council knew the first warning."
 
 mission "BSG JU Cylon Counterfeit"
-	name "Un emisor de dos talleres"
-	description "Escanea el equipamiento del enlace Empalme en Cold Crucible y entrega la lectura a Murmur Shelf."
+	name "An issuer of two workshops"
+	description "Scan the equipment of the connection Empalme in Cold Crucible and deliver the reading to Murmur Shelter."
 	landing
 	minor
 	repeat
 	source "Foundry Road Anchorage"
 	destination "Murmur Shelf Anchorage"
 	clearance
-	blocked "Instala un escaner de equipamiento antes de aceptar en Foundry Road."
+	blocked "Install an outfit scanner before accepting on Foundry Road."
 	to offer
 		has "bsg start cylon"
 		not "bsg start test"
@@ -67,24 +67,24 @@ mission "BSG JU Cylon Counterfeit"
 		ship "BSG JU Spectre Refit" "Empalme"
 		on "scan outfits"
 			message
-				text "Murmur: Identificamos dos registros de fabricacion. Conserva ese resultado."
+				text "Murmur: We identified two manufacturing records. Keep that result."
 	on offer
 		conversation
-			"Eir-3: El astillero colonial declara haber reciclado un emisor de flota. La custodia lo ha visto transmitiendo desde un casco cylon. Escanea el equipo e identifica su firma de fabricacion."
+			"Eir-3: The colonial shipyard claims to have recycled a fleet emitter. Custody has seen it transmitting from a Cylon hull. Scans the equipment and identifies its manufacturing firm."
 			choice
-				"Acepto la operacion."
+				"I accept the operation."
 					accept
-				"Volvere cuando este listo."
+				"I'll be back when I'm ready."
 					defer
 	on complete
 		payment 39000
 		set "bsg janus relay identified"
-		dialog "La lectura localiza el puente de comunicaciones de un lote colonial declarado como chatarra. El cajetin del emisor pertenece a la red de Prisma. Los operadores de Murmur publican que instrucciones deben rechazarse."
-		log "Cyrannus - Guerra del Pacto" "Un emisor de dos talleres" "La lectura localiza el puente de comunicaciones de un lote colonial declarado como chatarra. El cajetin del emisor pertenece a la red de Prisma. Los operadores de Murmur publican que instrucciones deben rechazarse."
+		dialog "The reading locates the communications bridge of a colonial lot declared as scrap. The issuer's box belongs to the Prisma network. Murmur operators publish that instructions must be rejected."
+		log "Cyrannus - Guerra del Pacto" "An issuer of two workshops" "The reading locates the communications bridge of a colonial lot declared as scrap. The issuer's box belongs to the Prisma network. Murmur operators publish that instructions must be rejected."
 
 mission "BSG JU Colonial Silence"
-	name "Un pulso fuera de turno"
-	description "Pasa por Tethys Ice y conserva el pulso sin indicativo para la mesa de cartografia."
+	name "A pulse out of turn"
+	description "Pass Tethys Ice and keep the pulse without an indication for the cartography table."
 	landing
 	minor
 	repeat
@@ -101,21 +101,21 @@ mission "BSG JU Colonial Silence"
 		has "bsg janus collapsed"
 	on offer
 		conversation
-			"Neris: Durante la reconstruccion un controlador de Tethys anoto una senal que no regreso en el mismo orden. Ve hasta la baliza y trae la secuencia. No tenemos un lugar al que dirigir la respuesta."
+			"Neris: During the reconstruction, a Tethys controller noted a signal that did not return in the same order. Go to the beacon and bring the sequence. We do not have a place to direct the answer."
 			choice
-				"Acepto la operacion."
+				"I accept the operation."
 					accept
-				"Volvere cuando este listo."
+				"I'll be back when I'm ready."
 					defer
 	on complete
 		payment 19000
 		set "bsg janus colonial anomaly"
-		dialog "El pulso no coincide con fraudes de identificacion ni con los relojes de la guerra. El registro queda en el archivo de cartografia. La mesa mantiene suspendida la respuesta hasta que pueda comparar los datos."
-		log "Cyrannus - Guerra del Pacto" "Un pulso fuera de turno" "El pulso no coincide con fraudes de identificacion ni con los relojes de la guerra. El registro queda en el archivo de cartografia. La mesa mantiene suspendida la respuesta hasta que pueda comparar los datos."
+		dialog "The pulse does not match identification frauds or war clocks. The record is left in the mapping file. The table keeps the answer suspended until you can compare the data."
+		log "Cyrannus - Guerra del Pacto" "A pulse out of turn" "The pulse does not match identification frauds or war clocks. The record is left in the mapping file. The table keeps the answer suspended until you can compare the data."
 
 mission "BSG JU Cylon Silence"
-	name "El eco sin contador"
-	description "Cruza Red Silo y coteja el eco sin contador con la ronda de los depositos."
+	name "Echo without counter"
+	description "Cross Red Silo and cross the echo without a meter with the deposit round."
 	landing
 	minor
 	repeat
@@ -132,14 +132,14 @@ mission "BSG JU Cylon Silence"
 		has "bsg janus collapsed"
 	on offer
 		conversation
-			"Vigil-6: Una consignacion antigua de Red Silo aparece con dos tiempos incompatibles. Busca la baliza sin tomar su codificacion por una autorizacion."
+			"Vigil-6: An old Red Silo slogan appears with two incompatible times. Look for the beacon without taking its encoding by an authorization."
 			choice
-				"Acepto la operacion."
+				"I accept the operation."
 					accept
-				"Volvere cuando este listo."
+				"I'll be back when I'm ready."
 					defer
 	on complete
 		payment 19000
 		set "bsg janus cylon anomaly"
-		dialog "El eco usa un intervalo anterior a cualquier reloj del relevo. Su origen queda sin asignar. Eir guarda la lectura fuera de los expedientes de Prisma para que los observadores puedan cotejarla por separado."
-		log "Cyrannus - Guerra del Pacto" "El eco sin contador" "El eco usa un intervalo anterior a cualquier reloj del relevo. Su origen queda sin asignar. Eir guarda la lectura fuera de los expedientes de Prisma para que los observadores puedan cotejarla por separado."
+		dialog "The echo uses an interval prior to any relay clock. Its origin remains unallocated. Eir keeps the reading out of Prisma's files so that observers can cross-check it separately."
+		log "Cyrannus - Guerra del Pacto" "Echo without counter" "The echo uses an interval prior to any relay clock. Its origin remains unallocated. Eir keeps the reading out of Prisma's files so that observers can cross-check it separately."

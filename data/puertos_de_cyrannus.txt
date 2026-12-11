@@ -1,25 +1,25 @@
 planet "BC Forgewater Repair Dock"
-	"display name" "Dique de carena de Forgewater"
+	"display name" "Forgewater Carrey Dike"
 	attributes station
 	government "BSG Colonial"
 	landscape "land/space5"
-	"description" "Tres brazos de atraque sujetan las escoltas que llegan con averias. Los cargueros de paso pueden repostar mientras los equipos revisan sus anclajes."
+	"description" "Three berthing arms hold the escorts that arrive with mishaps. Pass freighters can refuel while the teams check their anchors."
 	port
 		recharges all
 		services trading "hire crew"
 		news
-		"description" "En el mostrador del taller una mecanica reparte las juntas de repuesto segun el orden de salida de los convoyes."
+		"description" "At the workshop counter a mechanic distributes the spare gaskets according to the convoys' departure order."
 
 planet "BC Obsidian Separation Plant"
-	"display name" "Planta de separacion de Obsidiana"
+	"display name" "Obsidian separation plant"
 	attributes station
 	government "BSG Cylon"
 	landscape "land/space2"
-	"description" "Un conjunto de camaras separa los gases que traen los recolectores. Las fracciones pesadas se envian a la fundicion y el resto se almacena para el siguiente convoy."
+	"description" "A set of cameras separates the gases brought by the collectors. Heavy fractions are sent to the foundry and the rest is stored for the next convoy."
 	port
 		recharges all
 		services trading "hire crew"
 		news
-		"description" "El control de presion asigna un deposito a cada nave. Un transporte Talon espera a que termine la purga para conectar sus conducciones."
+		"description" "The pressure control assigns a deposit to each ship. A Talon transport waits for the purge to end to connect its pipelines."
 
 

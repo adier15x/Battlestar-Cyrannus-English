@@ -1,6 +1,6 @@
 ship "BC DWU granelero"
-	"display name" "Granelero de bodega modular"
-	plural "Graneleros de bodega modular"
+	"display name" "Modular winery barn"
+	plural "Modular warehouse barns"
 	sprite "ship/bc_dwu_granelero"
 	thumbnail "thumbnail/bc_dwu_granelero"
 	swizzle 0
@@ -27,11 +27,11 @@ ship "BC DWU granelero"
 	engine -9 102
 		zoom 1.1
 	explode "small explosion" 4
-	"description" "Las bodegas se descargan por turnos para que las gruas del muelle puedan repartir el mineral entre varios transportistas."
+	"description" "The cellars are unloaded in turns so that the cranes of the dock can distribute the ore among several carriers."
 
 ship "BC DWU paquetero"
-	"display name" "Paquetero de cabotaje"
-	plural "Paqueteros de cabotaje"
+	"display name" "Cabotage packager"
+	plural "Cabotage packers"
 	sprite "ship/bc_dwu_paquetero"
 	thumbnail "thumbnail/bc_dwu_paquetero"
 	swizzle 0
@@ -58,11 +58,11 @@ ship "BC DWU paquetero"
 	engine 0 46
 		zoom 0.7
 	explode "small explosion" 4
-	"description" "Recoge sacas de correo y pequenos envios en los puertos donde un carguero grande tardaria dias en llenar su bodega."
+	"description" "Collects mails and small shipments in ports where a large freighter would take days to fill their hold."
 
 ship "BC DWU transbordador"
-	"display name" "Transbordador de linea"
-	plural "Transbordadores de linea"
+	"display name" "Line shuttle"
+	plural "Line shuttles"
 	sprite "ship/bc_dwu_transbordador"
 	thumbnail "thumbnail/bc_dwu_transbordador"
 	swizzle 0
@@ -93,11 +93,11 @@ ship "BC DWU transbordador"
 	engine 12 67
 		zoom 0.7
 	explode "small explosion" 4
-	"description" "Al cambio de turno los asientos del transbordador se llenan de operarios que viajan entre los astilleros y las colonias."
+	"description" "At shift shift the ferry seats are filled with operators travelling between the shipyards and the colonies."
 
 ship "BC DWU taller"
-	"display name" "Taller orbital movil"
-	plural "Talleres orbitales moviles"
+	"display name" "Mobile orbital workshop"
+	plural "Mobile orbital workshops"
 	sprite "ship/bc_dwu_taller"
 	thumbnail "thumbnail/bc_dwu_taller"
 	swizzle 0
@@ -124,11 +124,11 @@ ship "BC DWU taller"
 	engine 0 66
 		zoom 0.7
 	explode "small explosion" 4
-	"description" "Los brazos laterales mantienen estables las secciones de casco que el taller lleva desde el deposito hasta el dique."
+	"description" "The side arms keep the hull sections that the workshop carries from the deposit to the dam stable."
 
 ship "BC DWU cisterna"
-	"display name" "Cisterna de transferencia cylon"
-	plural "Cisternas de transferencia cylon"
+	"display name" "Cylon transfer tank"
+	plural "Cylon transfer cisterns"
 	sprite "ship/bc_dwu_cisterna"
 	thumbnail "thumbnail/bc_dwu_cisterna"
 	swizzle 0
@@ -157,11 +157,11 @@ ship "BC DWU cisterna"
 	engine 4 86
 		zoom 1.1
 	explode "small explosion" 4
-	"description" "Sus conducciones de popa conectan con los depositos de refineria para transferir el producto sin descargar los tanques."
+	"description" "Its aft pipes connect with refining tanks to transfer the product without unloading the tanks."
 
 ship "BC DWU enlace"
-	"display name" "Carguero de enlace cylon"
-	plural "Cargueros de enlace cylon"
+	"display name" "Cylon liaison freighter"
+	plural "Cylon liaison freighters"
 	sprite "ship/bc_dwu_enlace"
 	thumbnail "thumbnail/bc_dwu_enlace"
 	swizzle 0
@@ -190,51 +190,51 @@ ship "BC DWU enlace"
 	engine 6 72
 		zoom 1.1
 	explode "small explosion" 4
-	"description" "Los dos modulos de carga transportan piezas clasificadas entre las fundiciones cylon y sus centros de ensamblaje."
+	"description" "The two cargo modules carry parts classified between Cylon foundries and their assembly centers."
 
 planet "BC DWU intercambio"
-	"display name" "Terminal de transbordo de Caprica"
+	"display name" "Caprica transhipment terminal"
 	attributes station
 	government "BSG Colonial"
 	landscape "land/space5"
-	"description" "En el anillo de transito se cruzan los pasajeros que bajan a Caprica y las cuadrillas que esperan su conexion con Picon."
+	"description" "In the transit ring are crossed the passengers that go down to Caprica and the crews that await their connection with Picon."
 	port
 		recharges all
 		services trading "hire crew"
-		"description" "Los andenes anuncian las ultimas plazas mientras llegan los carros del correo."
+		"description" "The platforms announce the last squares while the mail carts arrive."
 
 planet "BC DWU mineral"
-	"display name" "Clasificadora de Tylium Steps"
+	"display name" "Tylium Steps Sorter"
 	attributes station
 	government "BSG Colonial"
 	landscape "land/space5"
-	"description" "Los dos modulos circulares separan el mineral por densidad. Un carguero puede retirar un lote mientras el siguiente pasa a la tolva."
+	"description" "The two circular modules separate the mineral by density. A freighter can remove a batch while the next one passes to the hopper."
 	port
 		recharges all
 		services trading "hire crew"
-		"description" "Un tablero de pesaje muestra que depositos tienen una carga lista para recoger."
+		"description" "A weighing board shows that deposits have a load ready to collect."
 
 planet "BC DWU gases"
-	"display name" "Colector de gases de Ash"
+	"display name" "Ash Gas Collector"
 	attributes station
 	government "BSG Cylon"
 	landscape "land/space5"
-	"description" "Los colectores conducen el gas recuperado hacia una hilera de depositos de transferencia. Las cisternas se relevan junto al distribuidor."
+	"description" "The collectors drive the recovered gas into a row of transfer tanks. Tanks are relieved next to the distributor."
 	port
 		recharges all
 		services trading "hire crew"
-		"description" "Los indicadores del colector senalan que lineas han terminado su ciclo de purga."
+		"description" "The collector's indicators signal that lines have completed their purge cycle."
 
 planet "BC DWU escala"
 	"display name" "Escala de Needle Crossing"
 	attributes station
 	government "BSG Free Berths"
 	landscape "land/space5"
-	description "Una cooperativa de transportistas mantiene esta escala para las naves que esperan carga de regreso."
+	description "A carrier cooperative maintains this stopover for ships waiting for cargo back."
 	port
 		recharges all
 		services trading "hire crew"
-		"description" "En la cantina se anuncian pasajes libres y pequenos fletes para el proximo convoy."
+		"description" "Free tickets and small freight charges are announced in the canteen for the next convoy."
 
 fleet "BC DWU pasaje"
 	government "BSG Colonial"
@@ -334,4 +334,5 @@ system "Obsidian Works"
 	add fleet "BC DWU suministros" 2150
 
 system "Sector Cylon"
+	"display name" "Cylon Sector"
 	add fleet "BC DWU suministros" 2400

@@ -1,5 +1,5 @@
 "mission" "BSG Colonial Wing Existing Pilot Assignment"
-	"name" "Vuelo de reconocimiento peregrino - Asignacion"
+	"name" "Pilgrim Recognition Flight - Assignation"
 	"landing"
 	"non-blocking"
 	"repeat"
@@ -12,30 +12,30 @@
 	"on" "offer"
 		"conversation"
 			"scene" "scene/living_ports/scene_lv_colonial_command"
-			"La oficina de personal te asigna al vuelo de reconocimiento Peregrine. Las ordenes cubren el reconocimiento de la flota y las operaciones asignadas. Los charters privados siguen siendo asunto suyo. El vuelo vuelve a sus otras tareas entre despliegues."
-			`Kestrel es el lider de vuelo. Ella marca su posicion en un grafico de papel antes de preguntar su nombre. "La electronica olvida las cosas. Prefiero elegir lo que olvido".`
-			`Glass escucha la verificacion de su transpondedor y le pide que repita el tercer digito. "Gracias. La maquina lo escucho. Queria saber si estabas cansado".`
+			"The staff office assigns you to the Peregrine reconnaissance flight. Orders cover the reconnaissance of the fleet and assigned operations. Private charters remain its business. The flight returns to its other tasks between deployments."
+			`Kestrel is the flight leader. She marks her position on a paper chart before asking her name. "Electronics forgets things. I prefer to choose what I forget."`
+			`Glass listens to the verification of his transponder and asks him to repeat the third digit. "Thank you. I hear the machine. I wanted to know if you were tired."`
 				"to" "display"
 					"not" "bsg wing colonial glass dead"
 					"not" "bsg wing colonial glass missing"
 					"not" "bsg wing colonial glass recovering"
-			`Match comprueba la pintura de tu caza antes que sus armas. "Bien. Algo que podamos reconocer cuando Comando cambie nuestros distintivos de llamada nuevamente".`
+			`Match checks the paint on your fighter before his weapons. "Okay. Something we can recognize when Command changes our calling badges again."`
 			"branch" "wing_join_late" "wing_join_early"
 				"has" "BSG Colonial Siege 15: done"
 			"label" "wing_join_early"
-			`Patch te ofrece una taza con asa reparada. "Bienvenidos a Peregrine. El cafe es legal en al menos una colonia. Estoy comprobando cual."`
+			`Patch offers you a cup with a repaired handle. "Welcome to Peregrine. Coffee is legal in at least one colony. I'm checking which one."`
 				"to" "display"
 					"not" "bsg wing colonial patch dead"
 					"not" "bsg wing colonial patch missing"
 					"not" "bsg wing colonial patch recovering"
 			"goto" "wing_join_choice"
 			"label" "wing_join_late"
-			`El escuadron tiene una plaza vacante. El alferez Tomas "Patch" Renn se perdio en la evacuacion del carril trasero antes de esta asignacion. Te estas uniendo al vuelo superviviente. El secretario cierra el expediente de personal vacio sin asignarle un reemplazo.`
+			`The squadron has a vacant position. Ensign Tomas "Patch" Renn lost himself in the evacuation of the back lane before this assignment. You are joining the surviving flight. The secretary closes the empty personnel file without assigning him a replacement.`
 			"label" "wing_join_choice"
 			"choice"
-				"Unase al vuelo."
+				"Join the flight."
 					"goto" "wing_join"
-				"Regrese mas tarde."
+				"Come back later."
 					"decline"
 			"label" "wing_join"
 			"action"
@@ -47,11 +47,11 @@
 				"set" "bsg wing colonial patch dead"
 				"set" "bsg wing colonial patch notified"
 			"label" "wing_join_finish"
-			"Tu lugar en la formacion esta confirmado."
+			"Your place in training is confirmed."
 				"accept"
 
 "mission" "BSG Colonial Wing Ready Room"
-	"name" "Vuelo de reconocimiento Peregrine - Sala lista"
+	"name" "Pilgrime reconnaissance flight - Room list"
 	"non-blocking"
 	"repeat"
 	"source"
@@ -64,7 +64,7 @@
 		"conversation"
 			"scene" "scene/living_ports/scene_lv_colonial_command"
 			"label" "wing_menu"
-			"Kestrel: Vi tu nueva nave en el hangar. Si vuelas un Mk VII cubrimos la intercepcion. Si eliges un Rhino cuenta con nosotros para despejarte la entrada."
+			"Kestrel: I saw your new ship in the hangar. If you fly an Mk VII we cover the interception. If you choose a Rhino count with us to clear the entrance."
 				"to" "display"
 					"not" "bsg wing colonial kestrel dead"
 					"not" "bsg wing colonial kestrel missing"
@@ -75,7 +75,7 @@
 						"has" "flagship model: Colonial Rhino"
 						"has" "flagship model: Colonial Rhino (Artillery)"
 						"has" "flagship model: Colonial Rhino (Advanced, Artillery)"
-			"Peregrine ha vuelto al hangar. Entre herramientas y mapas de ruta sus pilotos discuten los riesgos de la siguiente salida no las victorias del dia."
+			"Peregrine has returned to the hangar. Between tools and route maps his pilots discuss the risks of the next exit not the victories of the day."
 				"to" "display"
 					"or"
 						"and"
@@ -90,7 +90,7 @@
 						"and"
 							"not" "bsg wing colonial match dead"
 							"not" "bsg wing colonial match missing"
-			"La sala de espera esta iluminada. Pero los bancos de vuelo estan vacios. El libro mayor permanece sobre la mesa."
+			"The waiting room is lighted, but the flight benches are empty, the ledger is on the table."
 				"to" "display"
 					"or"
 						"has" "bsg wing colonial kestrel dead"
@@ -105,50 +105,50 @@
 						"has" "bsg wing colonial match dead"
 						"has" "bsg wing colonial match missing"
 			"choice"
-				`Habla con la teniente Nora "Kestrel" Venn.`
+				`Talk to Lieutenant Nora "Kestrel" Venn.`
 					"to" "display"
 						"not" "bsg wing colonial kestrel dead"
 						"not" "bsg wing colonial kestrel missing"
 						"not" "bsg wing colonial kestrel recovering"
 					"goto" "wing_talk_kestrel"
-				`Habla con el alferez Tomas "Patch" Renn.`
+				`Talk to Ensign Tomas "Patch" Renn.`
 					"to" "display"
 						"not" "bsg wing colonial patch dead"
 						"not" "bsg wing colonial patch missing"
 						"not" "bsg wing colonial patch recovering"
 					"goto" "wing_talk_patch"
-				`Habla con la teniente Leena "Glass" Sorel.`
+				`Talk to Lieutenant Leena "Glass" Sorel.`
 					"to" "display"
 						"not" "bsg wing colonial glass dead"
 						"not" "bsg wing colonial glass missing"
 						"not" "bsg wing colonial glass recovering"
 					"goto" "wing_talk_glass"
-				`Habla con el alferez Dax "Match" Arlen.`
+				`Talk to Ensign Dax "Match" Arlen.`
 					"to" "display"
 						"not" "bsg wing colonial match dead"
 						"not" "bsg wing colonial match missing"
 						"not" "bsg wing colonial match recovering"
 					"goto" "wing_talk_match"
-				"Lea el libro de vuelo."
+				"Read the flight book."
 					"goto" "wing_ledger"
-				"Regreso al barco."
+				"I'm going back to the boat."
 					"decline"
 			"label" "wing_talk_kestrel"
-			"Kestrel: Mi nave asignada es Colonial Viper (Recon). Seguimos volando juntos. Cada puesto tiene su funcion."
+			"Kestrel: My assigned ship is Colonial Viper (Recon). We continue to fly together. Each position has its function."
 				"to" "display"
 					"not" "BSG Colonial Development 04: done"
 					"not" "BSG33 Colonial Veteran 2: done"
 					"not" "bsg wing colonial kestrel dead"
 					"not" "bsg wing colonial kestrel missing"
 					"not" "bsg wing colonial kestrel recovering"
-			"Kestrel: Mi nave asignada es Colonial Viper (Advanced Recon). Seguimos volando juntos. Cada puesto tiene su funcion."
+			"Kestrel: My assigned ship is Colonial Viper (Advanced Recon). We continue to fly together. Each position has its function."
 				"to" "display"
 					"has" "BSG Colonial Development 04: done"
 					"not" "BSG33 Colonial Veteran 2: done"
 					"not" "bsg wing colonial kestrel dead"
 					"not" "bsg wing colonial kestrel missing"
 					"not" "bsg wing colonial kestrel recovering"
-			"Kestrel: El Mk VII ya lleva mi distintivo. Me asignaron la intercepcion. Glass conserva el reconocimiento."
+			"Kestrel: The Mk VII already bears my badge. I was assigned the intercept. Glass retains recognition."
 				"to" "display"
 					"has" "BSG33 Colonial Veteran 2: done"
 					"not" "bsg wing colonial kestrel dead"
@@ -160,42 +160,42 @@
 			"branch" "wing_mid_kestrel" "wing_early_kestrel"
 				"has" "BSG Colonial Development 07: done"
 			"label" "wing_early_kestrel"
-			"Kestrel mantiene una lista de lugares donde ha aterrizado Peregrine. Al lado de cada uno un numero menor registra a los pilotos que lo abandonaron."
-			`"Solia llevar las horas de vuelo. Luego comence a reconocer la escritura en los formularios de siniestros. Los numeros son utiles hasta que les dejas recordarlos por ti".`
+			"Kestrel keeps a list of places where Peregrine has landed. Next to each one a smaller number registers the pilots who abandoned him."
+			`"I used to take the flying hours, then I started to recognize the writing on the casualty forms, the numbers are useful until you let them remember them for you."`
 			"goto" "wing_answer_kestrel"
 			"label" "wing_mid_kestrel"
-			"Kestrel ha dejado un segundo lapiz al lado de su grafico. Ella no hace comentarios cuando te sientas."
-			`"Vas a adquirir un barco mas grande. La gente empezara a estar de acuerdo contigo antes de entender la orden. Manten a alguien cerca que te pida que lo digas dos veces".`
+			"Kestrel has left a second pen next to her graph. She doesn't comment when you sit down."
+			`"You're going to acquire a bigger boat. People will start agreeing with you before they understand the order. Keep someone close to ask you to say it twice."`
 			"goto" "wing_answer_kestrel"
 			"label" "wing_late_kestrel"
-			"Kestrel ha dejado de numerar las taquillas vacias. Sus nombres estan escritos en su totalidad."
-			`"No puedo prometer que la proxima ala volvera a casa. Puedo prometer que nadie en ella se convertira en una figura aceptable en una sesion informativa mientras yo todavia respire".`
+			"Kestrel has stopped numbering empty lockers. Their names are written in their entirety."
+			`"I cannot promise that the next wing will return home. I can promise that no one in it would become an acceptable figure in an informative session while I still breathe."`
 			"goto" "wing_answer_kestrel"
 			"label" "wing_answer_kestrel"
 			"choice"
-				"Quedate y habla como amigo."
+				"Stay and talk as a friend."
 					"goto" "wing_friend_kestrel"
-				"Mantenga la conversacion profesional."
+				"Keep the conversation professional."
 					"goto" "wing_menu"
 			"label" "wing_friend_kestrel"
 			"action"
 				"set" "bsg wing colonial kestrel trusted"
-				"log" "Flight Records" `Teniente Nora "Kestrel" Venn`
-					"Una conversacion personal con este piloto paso a formar parte de mi historial de vuelo."
-			`Kestrel: "Bien. Hay espacio en la mesa."`
+				"log" "Flight Records" `Lieutenant Nora "Kestrel" Venn`
+					"A personal conversation with this pilot became part of my flight history."
+			`Kestrel: "Okay, there's room on the table."`
 				"to" "display"
 					"not" "bsg wing colonial kestrel dead"
 					"not" "bsg wing colonial kestrel missing"
 					"not" "bsg wing colonial kestrel recovering"
 			"goto" "wing_menu"
 			"label" "wing_talk_patch"
-			"Patch: Sigo en el Raptor de enlace. Kestrel cubre la intercepcion y Glass vigila los sensores. Sin una ruta segura ninguna maniobra tiene sentido."
+			"Patch: I'm still on the Link Raptor. Kestrel covers the intercept and Glass watches the sensors. Without a safe route no maneuver makes sense."
 				"to" "display"
 					"not" "BSG33 Colonial Veteran 4: done"
 					"not" "bsg wing colonial patch dead"
 					"not" "bsg wing colonial patch missing"
 					"not" "bsg wing colonial patch recovering"
-			"Patch: Del Raptor al Rhino. Termine la conversion de asalto. Glass seguira cubriendo sensores."
+			"Patch: From Raptor to Rhino. Finish the assault conversion. Glass will continue to cover sensors."
 				"to" "display"
 					"has" "BSG33 Colonial Veteran 4: done"
 					"not" "bsg wing colonial patch dead"
@@ -207,36 +207,36 @@
 			"branch" "wing_mid_patch" "wing_early_patch"
 				"has" "BSG Colonial Development 07: done"
 			"label" "wing_early_patch"
-			"Patch esta ajustando el reloj encima del banco de mantenimiento. Corre once segundos rapido."
-			`"Mi padre reparaba temporizadores de cocina. Dijo que si alguien quemaba la cena una maquina habia hecho una promesa que no podia cumplir. Entre en ingenieria militar. Aparentemente no entendi el punto".`
+			"Patch is adjusting the clock on top of the maintenance bench."
+			`"My father repaired kitchen timers. He said that if someone burned the dinner a machine had made a promise that I could not fulfill. I entered military engineering. Apparently I didn't understand the point."`
 			"goto" "wing_answer_patch"
 			"label" "wing_mid_patch"
-			"Patch ha conservado en su Rhino la pequena marca que habia pintado en el Raptor: el dibujo de una silla vacia."
-			`"Eso es para mi hermano. Queria volar. Pero nunca pudo llegar a la junta medica. Le digo que odiaria el papeleo. Me dice que le traiga algunos".`
+			"Patch has preserved in his Rhino the small mark he had painted on the Raptor: the drawing of an empty chair."
+			`"That's for my brother, he wanted to fly, but he never made it to the medical board, and I'm telling him I'd hate paperwork, and he's telling me to bring him some."`
 			"goto" "wing_answer_patch"
 			"label" "wing_late_patch"
-			"Patch dobla una letra alrededor de un engranaje de sincronizacion limpio."
-			`"El truco no esta en hacer que algo dure para siempre. Esta en hacer que dure hasta que la persona que lo necesita pueda llegar a un lugar mas seguro".`
+			"Patch folds a letter around a clean synchronization gear."
+			`"The trick is not to make something last forever. It's to make it last until the person who needs it can get to a safer place."`
 			"goto" "wing_answer_patch"
 			"label" "wing_answer_patch"
 			"choice"
-				"Quedate y habla como amigo."
+				"Stay and talk as a friend."
 					"goto" "wing_friend_patch"
-				"Mantenga la conversacion profesional."
+				"Keep the conversation professional."
 					"goto" "wing_menu"
 			"label" "wing_friend_patch"
 			"action"
 				"set" "bsg wing colonial patch trusted"
 				"log" "Flight Records" `Alferez Tomas "Patch" Renn`
-					"Una conversacion personal con este piloto paso a formar parte de mi historial de vuelo."
-			`Patch: "Bien. Hay espacio en la mesa."`
+					"A personal conversation with this pilot became part of my flight history."
+			`Patch: "Okay, there's room on the table."`
 				"to" "display"
 					"not" "bsg wing colonial patch dead"
 					"not" "bsg wing colonial patch missing"
 					"not" "bsg wing colonial patch recovering"
 			"goto" "wing_menu"
 			"label" "wing_talk_glass"
-			"Glass: Mi nave asignada es Colonial Command. Seguimos volando juntos. Cada puesto tiene su funcion."
+			"Glass: My assigned ship is Colonial Command. We're still flying together. Each position has its function."
 				"to" "display"
 					"not" "bsg wing colonial glass dead"
 					"not" "bsg wing colonial glass missing"
@@ -247,42 +247,42 @@
 			"branch" "wing_mid_glass" "wing_early_glass"
 				"has" "BSG Colonial Development 07: done"
 			"label" "wing_early_glass"
-			"Glass registra el hangar en el cambio de turno: botas herramientas argumentos superpuestos."
-			`"Mi primer puesto fue el analisis de senales. Llamamos ruido a todo lo que no pudimos identificar. Luego un transporte perdido regreso en una de esas frecuencias. Ahora trato de ser menos eficiente".`
+			"Glass records the hangar in turn shift change: tool boots overlapping arguments."
+			`"My first place was signal analysis. We called noise at everything we couldn't identify, then a missing transport back at one of those frequencies. Now I try to be less efficient."`
 			"goto" "wing_answer_glass"
 			"label" "wing_mid_glass"
-			"Glass esta comparando dos informes de patrulla que coinciden perfectamente. Ella no confia en ninguno de los dos."
-			`"Los testigos independientes cometen diferentes errores. Cuando cada informe dice lo mismo empiezo a buscar a la persona que escribio el primero".`
+			"Glass is comparing two patrol reports that match perfectly. She doesn't trust either of us."
+			`"Independent witnesses make different mistakes.When each report says the same, I start looking for the person who wrote the first."`
 			"goto" "wing_answer_glass"
 			"label" "wing_late_glass"
-			"Glass ha copiado a mano las ultimas posiciones de los pilotos desaparecidos."
-			`"Dame una ruta y te dire lo que cuesta. Dame una orden y aun asi te lo dire. Deberiamos saber la diferencia".`
+			"Glass has hand copied the last positions of the missing pilots."
+			`"Give me a route and I'll tell you what it costs. Give me an order and I'm still going to tell you.`
 			"goto" "wing_answer_glass"
 			"label" "wing_answer_glass"
 			"choice"
-				"Quedate y habla como amigo."
+				"Stay and talk as a friend."
 					"goto" "wing_friend_glass"
-				"Mantenga la conversacion profesional."
+				"Keep the conversation professional."
 					"goto" "wing_menu"
 			"label" "wing_friend_glass"
 			"action"
 				"set" "bsg wing colonial glass trusted"
-				"log" "Flight Records" `Teniente Leena "Glass" Sorel`
-					"Una conversacion personal con este piloto paso a formar parte de mi historial de vuelo."
-			`Glass: "Bien. Hay espacio en la mesa."`
+				"log" "Flight Records" `Lieutenant Leena "Glass" Sorel`
+					"A personal conversation with this pilot became part of my flight history."
+			`Glass: "Okay, there's room on the table."`
 				"to" "display"
 					"not" "bsg wing colonial glass dead"
 					"not" "bsg wing colonial glass missing"
 					"not" "bsg wing colonial glass recovering"
 			"goto" "wing_menu"
 			"label" "wing_talk_match"
-			"Match: Mi nave asignada es Colonial Viper (Recon). Seguimos volando juntos. Cada puesto tiene su funcion."
+			"Match: My assigned ship is Colonial Viper (Recon). We're still flying together. Each position has its function."
 				"to" "display"
 					"not" "BSG Colonial Development 07: done"
 					"not" "bsg wing colonial match dead"
 					"not" "bsg wing colonial match missing"
 					"not" "bsg wing colonial match recovering"
-			"Match: Mi nave asignada es Colonial Viper (Advanced Recon). Seguimos volando juntos. Cada puesto tiene su funcion."
+			"Match: My assigned ship is Colonial Viper (Advanced Recon). We're still flying together. Each position has its function."
 				"to" "display"
 					"has" "BSG Colonial Development 07: done"
 					"not" "bsg wing colonial match dead"
@@ -294,113 +294,113 @@
 			"branch" "wing_mid_match" "wing_early_match"
 				"has" "BSG Colonial Development 07: done"
 			"label" "wing_early_match"
-			"Match esta perdiendo un juego de cartas contra un mecanico que ya se fue a dormir."
-			`"Aprendi a volar transportando fumigadores sobre campos que no eran de mi propiedad. La primera vez que alguien me disparo me ofendi. Ahora lo que mas me molesta es el mantenimiento".`
+			"Match is losing a card game to a mechanic who's already gone to sleep."
+			`"I learned how to fly by transporting fumigators over fields that were not my property. The first time someone shot me, I was offended. Now what bothers me most is maintenance."`
 			"goto" "wing_answer_match"
 			"label" "wing_mid_match"
-			"Match se ha quitado tres alardes de su casco. Queda uno: QUEDATE CON TU ALA."
+			"Match has removed three flaunts of his hull."
 				"to" "display"
 					"not" "bsg wing colonial match dead"
 					"not" "bsg wing colonial match missing"
 					"not" "bsg wing colonial match recovering"
-			`"Pense que ser valiente significaba ser el primero en llegar. Kestrel dice que significa seguir ahi cuando el barco mas lento lo alcanza. Es molesto con que frecuencia tiene razon".`
+			`"I thought being brave meant being the first to arrive. Kestrel says that it means going there when the slowest boat reaches it. It's annoying how often he's right."`
 			"goto" "wing_answer_match"
 			"label" "wing_late_match"
-			"Match esta puliendo el lado sin pintar de un casco de repuesto."
-			`"No me digas que murieron para que pudieramos ganar. Dime que estaban tratando de hacer. Puedo llevar eso. No se que hacer con lo otro".`
+			"Match is polishing the unpainted side of a spare hull."
+			`"Don't tell me they died so we could win. Tell me what they were trying to do. I can take that. I don't know what to do with the other thing."`
 			"goto" "wing_answer_match"
 			"label" "wing_answer_match"
 			"choice"
-				"Quedate y habla como amigo."
+				"Stay and talk as a friend."
 					"goto" "wing_friend_match"
-				"Mantenga la conversacion profesional."
+				"Keep the conversation professional."
 					"goto" "wing_menu"
 			"label" "wing_friend_match"
 			"action"
 				"set" "bsg wing colonial match trusted"
 				"log" "Flight Records" `Alferez Dax "Match" Arlen`
-					"Una conversacion personal con este piloto paso a formar parte de mi historial de vuelo."
-			`Match: "Bien. Hay espacio en la mesa."`
+					"A personal conversation with this pilot became part of my flight history."
+			`Match: "Okay, there's room on the table."`
 				"to" "display"
 					"not" "bsg wing colonial match dead"
 					"not" "bsg wing colonial match missing"
 					"not" "bsg wing colonial match recovering"
 			"goto" "wing_menu"
 			"label" "wing_ledger"
-			"El oficial de servicio actualizo el libro de vuelo con los ultimos informes de combate. Los lugares vacios se mantienen por su nombre."
-			`Teniente Nora "Kestrel" Venn - disponible para el vuelo.`
+			"The service officer updated the flight book with the latest combat reports. Empty locations are kept by name."
+			`Lieutenant Nora "Kestrel" Venn - available for flight.`
 				"to" "display"
 					"not" "bsg wing colonial kestrel dead"
 					"not" "bsg wing colonial kestrel missing"
 					"not" "bsg wing colonial kestrel recovering"
-			"Kestrel - puesto a tierra para reparacion y recuperacion medica. El despacho de aduana se realiza en cinco dias naturales."
+			"Kestrel - grounding for medical repair and recovery. Customs clearance takes place in five calendar days."
 				"to" "display"
 					"not" "bsg wing colonial kestrel dead"
 					"not" "bsg wing colonial kestrel missing"
 					"has" "bsg wing colonial kestrel recovering"
-			`Teniente Nora "Kestrel" Venn - muerta en accion.`
+			`Lieutenant Nora "Kestrel" Venn - dead in action.`
 				"to" "display"
 					"has" "bsg wing colonial kestrel dead"
-			`Teniente Nora "Kestrel" Venn - desaparecida/capturada. Muerte no confirmada.`
+			`Lieutenant Nora "Kestrel" Venn - missing/captured. Unconfirmed death.`
 				"to" "display"
 					"has" "bsg wing colonial kestrel missing"
 					"not" "bsg wing colonial kestrel dead"
-			`Alferez Tomas "Patch" Renn - disponible para vuelo.`
+			`Ensign Tomas "Patch" Renn - available for flight.`
 				"to" "display"
 					"not" "bsg wing colonial patch dead"
 					"not" "bsg wing colonial patch missing"
 					"not" "bsg wing colonial patch recovering"
-			"Patch - puesto a tierra para reparacion y recuperacion medica. El despacho de aduana se realiza en cinco dias naturales."
+			"Patch - ground for medical repair and recovery. Customs clearance is carried out in five calendar days."
 				"to" "display"
 					"not" "bsg wing colonial patch dead"
 					"not" "bsg wing colonial patch missing"
 					"has" "bsg wing colonial patch recovering"
-			`Alferez Tomas "Patch" Renn - muerto en accion.`
+			`Ensign Tomas "Patch" Renn - dead in action.`
 				"to" "display"
 					"has" "bsg wing colonial patch dead"
-			`Alferez Tomas "Patch" Renn - desaparecido/capturado. Muerte no confirmada.`
+			`Ensign Tomas "Patch" Renn - missing/captured. Unconfirmed death.`
 				"to" "display"
 					"has" "bsg wing colonial patch missing"
 					"not" "bsg wing colonial patch dead"
-			`Teniente Leena "Glass" Sorel - disponible para vuelo.`
+			`Lieutenant Leena "Glass" Sorel - available for flight.`
 				"to" "display"
 					"not" "bsg wing colonial glass dead"
 					"not" "bsg wing colonial glass missing"
 					"not" "bsg wing colonial glass recovering"
-			"Glass - puesto a tierra para reparacion y recuperacion medica. El despacho de aduana se realiza en cinco dias naturales."
+			"Glass - ground for medical repair and recovery. Customs clearance is carried out in five calendar days."
 				"to" "display"
 					"not" "bsg wing colonial glass dead"
 					"not" "bsg wing colonial glass missing"
 					"has" "bsg wing colonial glass recovering"
-			`Teniente Leena "Glass" Sorel - muerta en accion.`
+			`Lieutenant Leena "Glass" Sorel - dead in action.`
 				"to" "display"
 					"has" "bsg wing colonial glass dead"
-			`Teniente Leena "Glass" Sorel - desaparecida/capturada. Muerte no confirmada.`
+			`Lieutenant Leena "Glass" Sorel - missing/captured, unconfirmed death.`
 				"to" "display"
 					"has" "bsg wing colonial glass missing"
 					"not" "bsg wing colonial glass dead"
-			`Alferez Dax "Match" Arlen - disponible para vuelo.`
+			`Ensign Dax "Match" Arlen - available for flight.`
 				"to" "display"
 					"not" "bsg wing colonial match dead"
 					"not" "bsg wing colonial match missing"
 					"not" "bsg wing colonial match recovering"
-			"Match - puesto a tierra para reparacion y recuperacion medica. El despacho de aduana se realiza en cinco dias naturales."
+			"Match - grounding for medical repair and recovery. Customs clearance takes place in five calendar days."
 				"to" "display"
 					"not" "bsg wing colonial match dead"
 					"not" "bsg wing colonial match missing"
 					"has" "bsg wing colonial match recovering"
-			`Alferez Dax "Match" Arlen - muerto en accion.`
+			`Ensign Dax "Match" Arlen - dead in action.`
 				"to" "display"
 					"has" "bsg wing colonial match dead"
-			`Alferez Dax "Match" Arlen - desaparecido/capturado. Muerte no confirmada.`
+			`Ensign Dax "Match" Arlen - missing/captured. Unconfirmed death.`
 				"to" "display"
 					"has" "bsg wing colonial match missing"
 					"not" "bsg wing colonial match dead"
-			"El servicio medico mantiene a los pilotos incapacitados fuera de vuelo durante cinco dias. Reparar una nave no acelera la recuperacion de su piloto. Las plazas de los desaparecidos permanecen reservadas."
+			"The medical service keeps the pilots disabled out of flight for five days. Repairing a ship does not speed up the recovery of their pilot. The places of the disappeared remain reserved."
 			"goto" "wing_menu"
 
 "mission" "BSG Colonial Wing Memorial kestrel"
-	"name" "Vuelo de reconocimiento Peregrine - Kestrel"
+	"name" "Peregrine Reconnaissance Flight - Kestrel"
 	"landing"
 	"non-blocking"
 	"repeat"
@@ -415,20 +415,20 @@
 			"scene" "scene/living_ports/scene_lv_colonial_command"
 			"action"
 				"set" "bsg wing colonial kestrel notified"
-			"Se deja un casillero abierto en la sala de preparacion. Nadie ha tocado el interior de la chaqueta de vuelo."
-			`La teniente Nora "Kestrel" Venn murio en accion. El nombre permanece en la lista. No sera asignado a un reemplazo.`
-			"Recuerdas una conversacion que no tuvo nada que ver con la guerra. Es el detalle que el formulario de siniestros no puede contener."
+			"A locker is left open in the preparation room. No one has touched the inside of the flight jacket."
+			`Lieutenant Nora "Kestrel" Venn died in action. Name remains on the list. It will not be assigned to a replacement.`
+			"You remember a conversation that had nothing to do with the war. It's the detail that the disaster form cannot contain."
 				"to" "display"
 					"has" "bsg wing colonial kestrel trusted"
-			"El oficial de servicio deja el indicativo que falta en el control de formacion."
+			"The service officer leaves the missing sign in the training control."
 			"action"
-				"log" "Flight Memorial" `Teniente Nora "Kestrel" Venn`
-					"Muerto en accion mientras estaba asignado al Peregrine Recon Flight. El vuelo conserva este nombre y el registro superviviente."
-			"Cierras el casillero sin vaciarlo. El vuelo se lanzara con una voz menos."
+				"log" "Flight Memorial" `Lieutenant Nora "Kestrel" Venn`
+					"Killed in action while assigned to the Pilgrim Recon Flight. Flight retains this name and survival record."
+			"You close the locker without emptying it."
 				"decline"
 
 "mission" "BSG Colonial Wing Memorial patch"
-	"name" "Vuelo de reconocimiento Peregrine - Patch"
+	"name" "Peregrine Reconnaissance Flight - Patch"
 	"landing"
 	"non-blocking"
 	"repeat"
@@ -443,20 +443,20 @@
 			"scene" "scene/living_ports/scene_lv_colonial_command"
 			"action"
 				"set" "bsg wing colonial patch notified"
-			"Se deja un casillero abierto en la sala de preparacion. Nadie ha tocado el interior de la chaqueta de vuelo."
-			`El alferez Tomas "Patch" Renn ha muerto en accion. El nombre permanece en la lista. No sera asignado a un reemplazo.`
-			"Recuerdas una conversacion que no tuvo nada que ver con la guerra. Es el detalle que el formulario de siniestros no puede contener."
+			"A locker is left open in the preparation room. No one has touched the inside of the flight jacket."
+			`Ensign Tomas "Patch" Renn has died in action. Name remains on the list. It will not be assigned to a replacement.`
+			"You remember a conversation that had nothing to do with the war. It's the detail that the disaster form cannot contain."
 				"to" "display"
 					"has" "bsg wing colonial patch trusted"
-			"El oficial de servicio deja el indicativo que falta en el control de formacion."
+			"The service officer leaves the missing sign in the training control."
 			"action"
 				"log" "Flight Memorial" `Alferez Tomas "Patch" Renn`
-					"Muerto en accion mientras estaba asignado al Peregrine Recon Flight. El vuelo conserva este nombre y el registro superviviente."
-			"Cierras el casillero sin vaciarlo. El vuelo se lanzara con una voz menos."
+					"Killed in action while assigned to the Pilgrim Recon Flight. Flight retains this name and survival record."
+			"You close the locker without emptying it."
 				"decline"
 
 "mission" "BSG Colonial Wing Memorial glass"
-	"name" "Vuelo de reconocimiento Peregrine - Glass"
+	"name" "Peregrine Reconnaissance Flight - Glass"
 	"landing"
 	"non-blocking"
 	"repeat"
@@ -471,20 +471,20 @@
 			"scene" "scene/living_ports/scene_lv_colonial_command"
 			"action"
 				"set" "bsg wing colonial glass notified"
-			"Se deja un casillero abierto en la sala de preparacion. Nadie ha tocado el interior de la chaqueta de vuelo."
-			`La teniente Leena "Glass" Sorel murio en accion. El nombre permanece en la lista. No sera asignado a un reemplazo.`
-			"Recuerdas una conversacion que no tuvo nada que ver con la guerra. Es el detalle que el formulario de siniestros no puede contener."
+			"A locker is left open in the preparation room. No one has touched the inside of the flight jacket."
+			`Lieutenant Leena "Glass" Sorel died in action. The name remains on the list. It will not be assigned to a replacement.`
+			"You remember a conversation that had nothing to do with the war. It's the detail that the disaster form cannot contain."
 				"to" "display"
 					"has" "bsg wing colonial glass trusted"
-			"El oficial de servicio deja el indicativo que falta en el control de formacion."
+			"The service officer leaves the missing sign in the training control."
 			"action"
-				"log" "Flight Memorial" `Teniente Leena "Glass" Sorel`
-					"Muerto en accion mientras estaba asignado al Peregrine Recon Flight. El vuelo conserva este nombre y el registro superviviente."
-			"Cierras el casillero sin vaciarlo. El vuelo se lanzara con una voz menos."
+				"log" "Flight Memorial" `Lieutenant Leena "Glass" Sorel`
+					"Killed in action while assigned to the Pilgrim Recon Flight. Flight retains this name and survival record."
+			"You close the locker without emptying it."
 				"decline"
 
 "mission" "BSG Colonial Wing Memorial match"
-	"name" "Vuelo de reconocimiento Peregrine - Match"
+	"name" "Peregrine Reconnaissance Flight - Match"
 	"landing"
 	"non-blocking"
 	"repeat"
@@ -499,20 +499,20 @@
 			"scene" "scene/living_ports/scene_lv_colonial_command"
 			"action"
 				"set" "bsg wing colonial match notified"
-			"Se deja un casillero abierto en la sala de preparacion. Nadie ha tocado el interior de la chaqueta de vuelo."
-			`El alferez Dax "Match" Arlen ha muerto en accion. El nombre permanece en la lista. No sera asignado a un reemplazo.`
-			"Recuerdas una conversacion que no tuvo nada que ver con la guerra. Es el detalle que el formulario de siniestros no puede contener."
+			"A locker is left open in the preparation room. No one has touched the inside of the flight jacket."
+			`Ensign Dax "Match" Arlen has died in action. Name remains on the list. It will not be assigned to a replacement.`
+			"You remember a conversation that had nothing to do with the war. It's the detail that the disaster form cannot contain."
 				"to" "display"
 					"has" "bsg wing colonial match trusted"
-			"El oficial de servicio deja el indicativo que falta en el control de formacion."
+			"The service officer leaves the missing sign in the training control."
 			"action"
 				"log" "Flight Memorial" `Alferez Dax "Match" Arlen`
-					"Muerto en accion mientras estaba asignado al Peregrine Recon Flight. El vuelo conserva este nombre y el registro superviviente."
-			"Cierras el casillero sin vaciarlo. El vuelo se lanzara con una voz menos."
+					"Killed in action while assigned to the Pilgrim Recon Flight. Flight retains this name and survival record."
+			"You close the locker without emptying it."
 				"decline"
 
 "mission" "BSG Cylon Wing Existing Pilot Assignment"
-	"name" "Vuelo Mnemosyne - Asignacion"
+	"name" "Flight Mnemosyne - Allocation"
 	"landing"
 	"non-blocking"
 	"repeat"
@@ -525,31 +525,31 @@
 	"on" "offer"
 		"conversation"
 			"scene" "scene/living_ports/scene_lv_cylon_foundry"
-			"La oficina de personal lo asigna al Vuelo Mnemosyne. Las ordenes cubren el reconocimiento de la flota y las operaciones asignadas. Los charters privados siguen siendo asunto suyo. El vuelo vuelve a sus otras tareas entre despliegues."
-			"Bastion no puede recibir una descarga de resurreccion. Este frente independiente se encuentra fuera de una red de retransmision en funcionamiento. Un piloto perdido aqui permanece perdido."
-			`Vector te asigna un lugar en Mnemosyne Flight. "Una formacion no es un acuerdo. Es una promesa sobre donde te encontrara otra mente".`
+			"The personnel office assigns it to Flight Mnemosyne. Orders cover the reconnaissance of the fleet and the assigned operations. Private charters remain its business. The flight returns to its other tasks between deployments."
+			"Bastion cannot receive a resurrection download. This independent front is located outside of a functioning retransmission network. A lost pilot here remains lost."
+			`Vector assigns you a place in Mnemosyne Flight. "A formation is not an agreement. It is a promise about where you will find another mind."`
 				"to" "display"
 					"not" "bsg wing cylon vector dead"
 					"not" "bsg wing cylon vector missing"
 					"not" "bsg wing cylon vector recovering"
-			`Facet desafia la tabla de patrulla. "La ruta mas corta supone que nuestro enemigo quiere el mismo resultado que nosotros. Esa es una suposicion costosa".`
-			`Ember le pide que elija un numero de formacion. "Elija uno que le guste. Tengo la intencion de objetarlo despues de cada aterrizaje exitoso".`
+			`Facet challenges the patrol board. "The shortest route assumes our enemy wants the same result as us. That's an expensive assumption."`
+			`Ember asks you to choose a training number. "Choose one you like. I intend to object to it after every successful landing."`
 			"branch" "wing_join_late" "wing_join_early"
 				"has" "BSG Cylon Siege 15: done"
 			"label" "wing_join_early"
-			`Murmur reproduce un canal civil sin estatica. "Hablan unos sobre otros. Sin embargo siempre alguien responde. Intento entender como eligen".`
+			`Murmur reproduces a civil channel without static. "They talk about each other. However, someone always responds. I try to understand how they choose."`
 				"to" "display"
 					"not" "bsg wing cylon murmur dead"
 					"not" "bsg wing cylon murmur missing"
 					"not" "bsg wing cylon murmur recovering"
 			"goto" "wing_join_choice"
 			"label" "wing_join_late"
-			`El escuadron tiene una plaza vacante. R-04 "Murmur" se perdio en la evacuacion del carril trasero antes de esta asignacion. Te estas uniendo al vuelo superviviente. El secretario cierra el expediente de personal vacio sin asignarle un reemplazo.`
+			`The squadron has a vacant position. R-04 "Murmur" was lost in the evacuation of the back lane before this assignment. You are joining the surviving flight. The secretary closes the empty personnel file without assigning a replacement.`
 			"label" "wing_join_choice"
 			"choice"
-				"Unase al vuelo."
+				"Join the flight."
 					"goto" "wing_join"
-				"Regrese mas tarde."
+				"Come back later."
 					"decline"
 			"label" "wing_join"
 			"action"
@@ -561,11 +561,11 @@
 				"set" "bsg wing cylon murmur dead"
 				"set" "bsg wing cylon murmur notified"
 			"label" "wing_join_finish"
-			"Tu lugar en la formacion esta confirmado."
+			"Your place in training is confirmed."
 				"accept"
 
 "mission" "BSG Cylon Wing Ready Room"
-	"name" "Vuelo Mnemosyne - Habitacion lista"
+	"name" "Flight Mnemosyne - Listed room"
 	"non-blocking"
 	"repeat"
 	"source"
@@ -578,7 +578,7 @@
 		"conversation"
 			"scene" "scene/living_ports/scene_lv_cylon_foundry"
 			"label" "wing_menu"
-			"Vector: Tu nueva celula ya figura en la red. Con el War Raider compartimos intercepcion. Con el Marauder coordinaremos tu entrada de asalto."
+			"Vector: Your new cell is already on the net. With the War Raider we share interception. With the Marauder we will coordinate your assault entrance."
 				"to" "display"
 					"not" "bsg wing cylon vector dead"
 					"not" "bsg wing cylon vector missing"
@@ -589,7 +589,7 @@
 						"has" "flagship model: Cylon Marauder"
 						"has" "flagship model: Cylon Marauder (Artillery)"
 						"has" "flagship model: Cylon Marauder (Advanced, Artillery)"
-			"Mnemosyne ocupa la camara de patrones compartida. Los enlaces registran sus rutas comunes. Pero cada unidad conserva datos que todavia no ha entregado al resto."
+			"Mnemosyne occupies the shared pattern camera. Links record their common routes. But each unit retains data that has not yet delivered to the rest."
 				"to" "display"
 					"or"
 						"and"
@@ -604,7 +604,7 @@
 						"and"
 							"not" "bsg wing cylon ember dead"
 							"not" "bsg wing cylon ember missing"
-			"La camara compartida esta abierta. Ninguno de los canales de vuelo esta ocupado. El libro mayor sigue disponible."
+			"The shared camera is open. None of the flight channels are busy. The ledger is still available."
 				"to" "display"
 					"or"
 						"has" "bsg wing cylon vector dead"
@@ -619,50 +619,50 @@
 						"has" "bsg wing cylon ember dead"
 						"has" "bsg wing cylon ember missing"
 			"choice"
-				`Habla con K-17 "Vector".`
+				`Talk to K-17 "Vector".`
 					"to" "display"
 						"not" "bsg wing cylon vector dead"
 						"not" "bsg wing cylon vector missing"
 						"not" "bsg wing cylon vector recovering"
 					"goto" "wing_talk_vector"
-				`Habla con R-04 "Murmur".`
+				`Talk to R-04 Murmur.`
 					"to" "display"
 						"not" "bsg wing cylon murmur dead"
 						"not" "bsg wing cylon murmur missing"
 						"not" "bsg wing cylon murmur recovering"
 					"goto" "wing_talk_murmur"
-				`Habla con S-09 "Facet".`
+				`Talk to S-09 "Facet".`
 					"to" "display"
 						"not" "bsg wing cylon facet dead"
 						"not" "bsg wing cylon facet missing"
 						"not" "bsg wing cylon facet recovering"
 					"goto" "wing_talk_facet"
-				`Habla con T-12 "Ember".`
+				`Talk to T-12 "Ember."`
 					"to" "display"
 						"not" "bsg wing cylon ember dead"
 						"not" "bsg wing cylon ember missing"
 						"not" "bsg wing cylon ember recovering"
 					"goto" "wing_talk_ember"
-				"Lea el libro de vuelo."
+				"Read the flight book."
 					"goto" "wing_ledger"
-				"Regreso al barco."
+				"I'm going back to the boat."
 					"decline"
 			"label" "wing_talk_vector"
-			"Vector: Mi nave asignada es Cylon Raider (Recon). Seguimos volando juntos. Cada puesto tiene su funcion."
+			"Vector: My assigned ship is Cylon Raider (Recon). We're still flying together. Each position has its function."
 				"to" "display"
 					"not" "BSG Cylon Development 04: done"
 					"not" "BSG33 Cylon Veteran 2: done"
 					"not" "bsg wing cylon vector dead"
 					"not" "bsg wing cylon vector missing"
 					"not" "bsg wing cylon vector recovering"
-			"Vector: Mi nave asignada es Cylon Raider (Advanced Recon). Seguimos volando juntos. Cada puesto tiene su funcion."
+			"Vector: My assigned ship is Cylon Raider (Advanced Recon). We continue to fly together. Each position has its function."
 				"to" "display"
 					"has" "BSG Cylon Development 04: done"
 					"not" "BSG33 Cylon Veteran 2: done"
 					"not" "bsg wing cylon vector dead"
 					"not" "bsg wing cylon vector missing"
 					"not" "bsg wing cylon vector recovering"
-			"Vector: El War Raider conserva mi memoria y mi identificador. Mi nueva unidad se ocupara de la intercepcion."
+			"Vector: The War Raider retains my memory and my identifier. My new unit will deal with interception."
 				"to" "display"
 					"has" "BSG33 Cylon Veteran 2: done"
 					"not" "bsg wing cylon vector dead"
@@ -674,42 +674,42 @@
 			"branch" "wing_mid_vector" "wing_early_vector"
 				"has" "BSG Cylon Development 07: done"
 			"label" "wing_early_vector"
-			"Vector muestra una formacion antigua en la que un rastro nunca llega al giro."
-			`"Conservo el error. El comando recomienda la compresion. Se necesitaria menos memoria para registrar que la mision tuvo exito. He rechazado la recomendacion".`
+			"Vector shows an old formation in which a trail never reaches the turn."
+			`"I keep the error. The command recommends compression. It would take less memory to record that the mission succeeded. I rejected the recommendation."`
 			"goto" "wing_answer_vector"
 			"label" "wing_mid_vector"
-			"Vector ha comenzado a dejar un intervalo deliberado antes de acusar recibo de las ordenes."
-			`"Una respuesta inmediata le dice al Comando que recibi la senal. Una respuesta considerada deberia decirles algo mas. Estoy probando si se dan cuenta".`
+			"Vector has begun to leave a deliberate interval before acknowledging receipt of the orders."
+			`"An immediate response tells the Command that I received the signal. A considered answer should tell them something else. I am testing if they realize."`
 			"goto" "wing_answer_vector"
 			"label" "wing_late_vector"
-			"Vector mantiene los patrones que faltan en la pantalla de formacion desconectados de los cascos nuevos."
-			`"Podemos reemplazar todos los barcos aqui. Esa frase es exacta. Tambien se esta volviendo dificil de soportar".`
+			"Vector keeps missing patterns on the training screen disconnected from new hulls."
+			`"We can replace all the ships here. That phrase is accurate. It is also becoming difficult to bear."`
 			"goto" "wing_answer_vector"
 			"label" "wing_answer_vector"
 			"choice"
-				"Quedate y habla como amigo."
+				"Stay and talk as a friend."
 					"goto" "wing_friend_vector"
-				"Mantenga la conversacion profesional."
+				"Keep the conversation professional."
 					"goto" "wing_menu"
 			"label" "wing_friend_vector"
 			"action"
 				"set" "bsg wing cylon vector trusted"
 				"log" "Flight Records" `K-17 "Vector"`
-					"Una conversacion personal con este piloto paso a formar parte de mi historial de vuelo."
-			`Vector: "Mantendre este intervalo sin comprimir".`
+					"A personal conversation with this pilot became part of my flight history."
+			`Vector: "Keep this interval uncompressed."`
 				"to" "display"
 					"not" "bsg wing cylon vector dead"
 					"not" "bsg wing cylon vector missing"
 					"not" "bsg wing cylon vector recovering"
 			"goto" "wing_menu"
 			"label" "wing_talk_murmur"
-			"Murmur: Mi Heavy Raider mantiene el enlace de Mnemosyne. No necesito un casco mayor para reconocer una senal perdida."
+			"Murmur: My Heavy Raider keeps the link from Mnemosyne. I don't need a major hull to recognize a lost signal."
 				"to" "display"
 					"not" "BSG33 Cylon Veteran 4: done"
 					"not" "bsg wing cylon murmur dead"
 					"not" "bsg wing cylon murmur missing"
 					"not" "bsg wing cylon murmur recovering"
-			"Murmur: He recibido un Marauder. A partir de ahora prestare apoyo de asalto a la unidad."
+			"Murmur: I have received a Marauder. From now on I will provide assault support to the unit."
 				"to" "display"
 					"has" "BSG33 Cylon Veteran 4: done"
 					"not" "bsg wing cylon murmur dead"
@@ -721,40 +721,40 @@
 			"branch" "wing_mid_murmur" "wing_early_murmur"
 				"has" "BSG Cylon Development 07: done"
 			"label" "wing_early_murmur"
-			"Murmur ha aislado una voz humana de un informe meteorologico interceptado."
-			`"Ella se disculpa antes de cada pronostico. La disculpa no contiene datos utiles. La he conservado en cada copia."`
+			"Murmur has isolated a human voice from an intercepted weather report."
+			`"She apologizes before every prediction. The apology does not contain useful data. I have kept it in every copy."`
 			"goto" "wing_answer_murmur"
 			"label" "wing_mid_murmur"
-			"Murmur pregunta si la persona que espera escucharla cambia una voz."
+			"Murmur asks if the person waiting to hear her changes a voice."
 				"to" "display"
 					"not" "bsg wing cylon murmur dead"
 					"not" "bsg wing cylon murmur missing"
 					"not" "bsg wing cylon murmur recovering"
-			`"Puedo identificar un piloto a partir de tres silabas. No puedo calcular por que la cuarta es importante cuando el canal se queda en silencio".`
+			`"I can identify a pilot from three syllables. I cannot calculate why the fourth one is important when the channel is silent."`
 			"goto" "wing_answer_murmur"
 			"label" "wing_late_murmur"
-			"Murmur le ofrece un registro sin comprimir de una verificacion de formacion de rutina."
-			`"No ocurre ninguna batalla en este intervalo. Nadie demuestra una habilidad excepcional. Cada mente responde. Creo que es por eso que lo conserve".`
+			"Murmur offers you an uncompressed record of a routine training check."
+			`"No battle occurs in this interval. No one demonstrates exceptional ability. Every mind responds. I think that's why I keep it."`
 			"goto" "wing_answer_murmur"
 			"label" "wing_answer_murmur"
 			"choice"
-				"Quedate y habla como amigo."
+				"Stay and talk as a friend."
 					"goto" "wing_friend_murmur"
-				"Mantenga la conversacion profesional."
+				"Keep the conversation professional."
 					"goto" "wing_menu"
 			"label" "wing_friend_murmur"
 			"action"
 				"set" "bsg wing cylon murmur trusted"
 				"log" "Flight Records" `R-04 "Murmur"`
-					"Una conversacion personal con este piloto paso a formar parte de mi historial de vuelo."
-			`Murmur: "Mantendre este intervalo sin comprimir".`
+					"A personal conversation with this pilot became part of my flight history."
+			`Murmur: "Keep this interval uncompressed."`
 				"to" "display"
 					"not" "bsg wing cylon murmur dead"
 					"not" "bsg wing cylon murmur missing"
 					"not" "bsg wing cylon murmur recovering"
 			"goto" "wing_menu"
 			"label" "wing_talk_facet"
-			"Facet: comparo las rutas previstas con los resultados reales. Seguire coordinando las comunicaciones de Mnemosyne desde la cubierta de operaciones."
+			"Facet: I compare the routes planned with the actual results. I will continue to coordinate Mnemosyne communications from the operations deck."
 				"to" "display"
 					"not" "bsg wing cylon facet dead"
 					"not" "bsg wing cylon facet missing"
@@ -765,42 +765,42 @@
 			"branch" "wing_mid_facet" "wing_early_facet"
 				"has" "BSG Cylon Development 07: done"
 			"label" "wing_early_facet"
-			"Facet esta comparando varias cuentas incompatibles del mismo compromiso."
-			`"El consenso eligio la cuenta con menos contradicciones. Fue escrita por el unico observador que nunca ingreso al sistema. He solicitado las otras cuentas".`
+			"Facet is comparing several incompatible accounts of the same commitment."
+			`"Consultation has less contradictions. It was written by the only observer who never entered the system. I have requested the other accounts."`
 			"goto" "wing_answer_facet"
 			"label" "wing_mid_facet"
-			"Facet mantiene su ultimo desacuerdo adjunto a un registro de mision exitosa."
-			`"Te equivocaste en el primer contacto. Tenias razon en el segundo. Estoy intentando mantener ambos datos disponibles sin promediarlos para obtener permiso".`
+			"Facet maintains his last disagreement attached to a successful mission record."
+			`"You were wrong in the first contact. You were right in the second. I'm trying to keep both data available without averaging them to get permission."`
 			"goto" "wing_answer_facet"
 			"label" "wing_late_facet"
-			"Facet ha trazado una segunda aproximacion mas alla de la pantalla de reserva."
-			`"Si me ofrezco como voluntario el riesgo no disminuye. Si te niegas no te hace menos capaz. Me gustaria que ambas declaraciones quedaran registradas antes de que decidamos".`
+			"Facet has plotted a second approach beyond the reserve screen."
+			`"If I volunteer the risk does not diminish. If you refuse it does not make you less capable. I would like both statements to be registered before we decide."`
 			"goto" "wing_answer_facet"
 			"label" "wing_answer_facet"
 			"choice"
-				"Quedate y habla como amigo."
+				"Stay and talk as a friend."
 					"goto" "wing_friend_facet"
-				"Mantenga la conversacion profesional."
+				"Keep the conversation professional."
 					"goto" "wing_menu"
 			"label" "wing_friend_facet"
 			"action"
 				"set" "bsg wing cylon facet trusted"
 				"log" "Flight Records" `S-09 "Facet"`
-					"Una conversacion personal con este piloto paso a formar parte de mi historial de vuelo."
-			`Facet: "Mantendre este intervalo sin comprimir".`
+					"A personal conversation with this pilot became part of my flight history."
+			`Facet: "Keep this interval uncompressed."`
 				"to" "display"
 					"not" "bsg wing cylon facet dead"
 					"not" "bsg wing cylon facet missing"
 					"not" "bsg wing cylon facet recovering"
 			"goto" "wing_menu"
 			"label" "wing_talk_ember"
-			"Ember: Mi nave asignada es Cylon Raider (Recon). Seguimos volando juntos. Cada puesto tiene su funcion."
+			"Ember: My assigned ship is Cylon Raider (Recon). We continue to fly together. Each position has its function."
 				"to" "display"
 					"not" "BSG Cylon Development 07: done"
 					"not" "bsg wing cylon ember dead"
 					"not" "bsg wing cylon ember missing"
 					"not" "bsg wing cylon ember recovering"
-			"Ember: Mi nave asignada es Cylon Raider (Advanced Recon). Seguimos volando juntos. Cada puesto tiene su funcion."
+			"Ember: My assigned ship is Cylon Raider (Advanced Recon). We're still flying together. Each position has its function."
 				"to" "display"
 					"has" "BSG Cylon Development 07: done"
 					"not" "bsg wing cylon ember dead"
@@ -812,109 +812,109 @@
 			"branch" "wing_mid_ember" "wing_early_ember"
 				"has" "BSG Cylon Development 07: done"
 			"label" "wing_early_ember"
-			"Ember ha asignado nombres a correcciones menores de rumbo. La mayoria no son halagadores."
-			`"Los humanos ponen a las maniobras nombres de personas. Parece ser un sistema para distribuir la culpa entre generaciones. Puedo ver sus meritos".`
+			"Ember has assigned names to minor course corrections. Most are not flattering."
+			`"Humans put people's names to maneuvers. It seems to be a system for distributing guilt between generations. I can see their merits."`
 			"goto" "wing_answer_ember"
 			"label" "wing_mid_ember"
-			"Ember ya no cierra un registro de combate cuando el objetivo esta marcado como completo."
-			`"El registro termina cuando responde el ultimo piloto. Eso es ineficiente. Tambien es la primera definicion de exito que he querido conservar".`
+			"Ember no longer closes a combat record when the target is marked as complete."
+			`"The record ends when the last pilot responds. That's inefficient. It's also the first success definition I've ever wanted to keep."`
 			"goto" "wing_answer_ember"
 			"label" "wing_late_ember"
-			"Ember ha dejado un canal abierto para los miembros del vuelo que ya no contestan."
-			`"Se que no hay receptor. Vector sabe que no hay receptor. Hemos decidido no corregirnos unos a otros".`
+			"Ember has left an open channel for flight members who no longer respond."
+			`"I know there is no receiver. Vector knows there is no recipient. We have decided not to correct each other."`
 			"goto" "wing_answer_ember"
 			"label" "wing_answer_ember"
 			"choice"
-				"Quedate y habla como amigo."
+				"Stay and talk as a friend."
 					"goto" "wing_friend_ember"
-				"Mantenga la conversacion profesional."
+				"Keep the conversation professional."
 					"goto" "wing_menu"
 			"label" "wing_friend_ember"
 			"action"
 				"set" "bsg wing cylon ember trusted"
 				"log" "Flight Records" `T-12 "Ember"`
-					"Una conversacion personal con este piloto paso a formar parte de mi historial de vuelo."
-			`Ember: "Mantendre este intervalo sin comprimir".`
+					"A personal conversation with this pilot became part of my flight history."
+			`Ember: "Keep this interval uncompressed."`
 				"to" "display"
 					"not" "bsg wing cylon ember dead"
 					"not" "bsg wing cylon ember missing"
 					"not" "bsg wing cylon ember recovering"
 			"goto" "wing_menu"
 			"label" "wing_ledger"
-			"El oficial de servicio actualizo el libro de vuelo con los ultimos informes de combate. Los lugares vacios se mantienen por su nombre."
-			`K-17 "Vector" - disponible para vuelo.`
+			"The service officer updated the flight book with the latest combat reports. Empty locations are kept by name."
+			`K-17 "Vector" - available for flight.`
 				"to" "display"
 					"not" "bsg wing cylon vector dead"
 					"not" "bsg wing cylon vector missing"
 					"not" "bsg wing cylon vector recovering"
-			"Vector - puesto a tierra para reparacion y recuperacion medica. El despacho de aduana se realiza en cinco dias naturales."
+			"Vector - grounding for medical repair and recovery. Customs clearance takes place in five calendar days."
 				"to" "display"
 					"not" "bsg wing cylon vector dead"
 					"not" "bsg wing cylon vector missing"
 					"has" "bsg wing cylon vector recovering"
-			`K-17 "Vector" - muerto en combate.`
+			`K-17 "Vector" - killed in combat.`
 				"to" "display"
 					"has" "bsg wing cylon vector dead"
-			`K-17 "Vector" - desaparecido/capturado. Muerte no confirmada.`
+			`K-17 "Vector" - missing/captured. Unconfirmed death.`
 				"to" "display"
 					"has" "bsg wing cylon vector missing"
 					"not" "bsg wing cylon vector dead"
-			`R-04 "Murmur" - disponible para vuelo.`
+			`R-04 "Murmur" - available for flight.`
 				"to" "display"
 					"not" "bsg wing cylon murmur dead"
 					"not" "bsg wing cylon murmur missing"
 					"not" "bsg wing cylon murmur recovering"
-			"Murmur - puesto a tierra para reparacion y recuperacion medica. El despacho de aduana se realiza en cinco dias naturales."
+			"Murmur - ground for medical repair and recovery. Customs clearance takes place in five calendar days."
 				"to" "display"
 					"not" "bsg wing cylon murmur dead"
 					"not" "bsg wing cylon murmur missing"
 					"has" "bsg wing cylon murmur recovering"
-			`R-04 "Murmur" - muerto en combate.`
+			`R-04 "Murmur" - killed in combat.`
 				"to" "display"
 					"has" "bsg wing cylon murmur dead"
-			`R-04 "Murmur" - desaparecido/capturado. Muerte no confirmada.`
+			`R-04 "Murmur" - missing/captured. Unconfirmed death.`
 				"to" "display"
 					"has" "bsg wing cylon murmur missing"
 					"not" "bsg wing cylon murmur dead"
-			`S-09 "Facet" - disponible para vuelo.`
+			`S-09 "Facet" - available for flight.`
 				"to" "display"
 					"not" "bsg wing cylon facet dead"
 					"not" "bsg wing cylon facet missing"
 					"not" "bsg wing cylon facet recovering"
-			"Parte del taller: Facet sigue en recuperacion. La unidad medica revisara su alta al quinto dia."
+			"Part of the workshop: Facet is still in recovery. The medical unit will review her discharge on the fifth day."
 				"to" "display"
 					"not" "bsg wing cylon facet dead"
 					"not" "bsg wing cylon facet missing"
 					"has" "bsg wing cylon facet recovering"
-			`S-09 "Facet" - muerto en accion.`
+			`S-09 "Facet" - dead in action.`
 				"to" "display"
 					"has" "bsg wing cylon facet dead"
-			`S-09 "Facet" - desaparecido/capturado. Muerte no confirmada.`
+			`S-09 "Facet" - missing/captured. Unconfirmed death.`
 				"to" "display"
 					"has" "bsg wing cylon facet missing"
 					"not" "bsg wing cylon facet dead"
-			`T-12 "Ember" - disponible para vuelo.`
+			`T-12 "Ember" - available for flight.`
 				"to" "display"
 					"not" "bsg wing cylon ember dead"
 					"not" "bsg wing cylon ember missing"
 					"not" "bsg wing cylon ember recovering"
-			"Ember - puesto a tierra para reparacion y recuperacion medica. El despacho de aduana se realiza en cinco dias naturales."
+			"Ember - ground for medical repair and recovery. Customs clearance is carried out in five calendar days."
 				"to" "display"
 					"not" "bsg wing cylon ember dead"
 					"not" "bsg wing cylon ember missing"
 					"has" "bsg wing cylon ember recovering"
-			`T-12 "Ember" - muerto en combate.`
+			`T-12 "Ember" - killed in combat.`
 				"to" "display"
 					"has" "bsg wing cylon ember dead"
-			`T-12 "Ember" - desaparecido/capturado. Muerte no confirmada.`
+			`T-12 "Ember" - missing/captured. Unconfirmed death.`
 				"to" "display"
 					"has" "bsg wing cylon ember missing"
 					"not" "bsg wing cylon ember dead"
-			"El servicio medico mantiene a los pilotos incapacitados fuera de vuelo durante cinco dias. Reparar una nave no acelera la recuperacion de su piloto. Las plazas de los desaparecidos permanecen reservadas."
+			"The medical service keeps the pilots disabled out of flight for five days. Repairing a ship does not speed up the recovery of their pilot. The places of the disappeared remain reserved."
 			"goto" "wing_menu"
 
 "mission" "BSG Cylon Wing Memorial vector"
-	"name" "Vuelo Mnemosyne - Vector"
+	"name" "Flight Mnemosyne - Vector"
 	"landing"
 	"non-blocking"
 	"repeat"
@@ -929,20 +929,20 @@
 			"scene" "scene/living_ports/scene_lv_cylon_foundry"
 			"action"
 				"set" "bsg wing cylon vector notified"
-			"Una ranura de patron permanece abierta. Un casco de repuesto espera en la barandilla. Pero el receptor no tiene intencion de colocarlo en el."
-			`K-17 "Vector" ha muerto en accion. El nombre permanece en la lista. No sera asignado a un reemplazo.`
-			"Tu conversacion privada permanece intacta en la memoria. Su continuacion ya no es una prediccion valida."
+			"A pattern slot remains open. A spare hull waits on the rail. But the receiver has no intention of placing it on it."
+			`K-17 "Vector" has died in action. Name remains on the list. It will not be assigned to a replacement.`
+			"Your private conversation remains intact in memory. Its continuation is no longer a valid prediction."
 				"to" "display"
 					"has" "bsg wing cylon vector trusted"
-			"El archivo conserva un reconocimiento separado de esta ausencia. El consenso no cierra el expediente."
+			"The file retains a separate recognition of this absence. Consensus does not close the file."
 			"action"
 				"log" "Flight Memorial" `K-17 "Vector"`
-					"Muerto en accion mientras estaba asignado al Vuelo Mnemosyne. El vuelo conserva este nombre y el registro superviviente."
-			"Se recalcula la formacion. El patron ausente permanece vacio."
+					"Killed in action while assigned to Flight Mnemosyne, the flight retains this name and survival record."
+			"The formation is recalculated. The absent pattern remains empty."
 				"decline"
 
 "mission" "BSG Cylon Wing Memorial murmur"
-	"name" "Vuelo Mnemosyne - Murmur"
+	"name" "Flight Mnemosyne - Murmur"
 	"landing"
 	"non-blocking"
 	"repeat"
@@ -957,20 +957,20 @@
 			"scene" "scene/living_ports/scene_lv_cylon_foundry"
 			"action"
 				"set" "bsg wing cylon murmur notified"
-			"Una ranura de patron permanece abierta. Un casco de repuesto espera en la barandilla. Pero el receptor no tiene intencion de colocarlo en el."
-			`R-04 "Murmur" ha muerto en accion. El nombre permanece en la lista. No sera asignado a un reemplazo.`
-			"Tu conversacion privada permanece intacta en la memoria. Su continuacion ya no es una prediccion valida."
+			"A pattern slot remains open. A spare hull waits on the rail. But the receiver has no intention of placing it on it."
+			`R-04 "Murmur" has died in action. Name remains on the list. It will not be assigned to a replacement.`
+			"Your private conversation remains intact in memory. Its continuation is no longer a valid prediction."
 				"to" "display"
 					"has" "bsg wing cylon murmur trusted"
-			"El archivo conserva un reconocimiento separado de esta ausencia. El consenso no cierra el expediente."
+			"The file retains a separate recognition of this absence. Consensus does not close the file."
 			"action"
 				"log" "Flight Memorial" `R-04 "Murmur"`
-					"Muerto en accion mientras estaba asignado al Vuelo Mnemosyne. El vuelo conserva este nombre y el registro superviviente."
-			"Se recalcula la formacion. El patron ausente permanece vacio."
+					"Killed in action while assigned to Flight Mnemosyne, the flight retains this name and survival record."
+			"The formation is recalculated. The absent pattern remains empty."
 				"decline"
 
 "mission" "BSG Cylon Wing Memorial facet"
-	"name" "Vuelo Mnemosyne - Facet"
+	"name" "Flight Mnemosyne - Facet"
 	"landing"
 	"non-blocking"
 	"repeat"
@@ -985,20 +985,20 @@
 			"scene" "scene/living_ports/scene_lv_cylon_foundry"
 			"action"
 				"set" "bsg wing cylon facet notified"
-			"Una ranura de patron permanece abierta. Un casco de repuesto espera en la barandilla. Pero el receptor no tiene intencion de colocarlo en el."
-			`S-09 "Facet" ha muerto en accion. El nombre permanece en la lista. No sera asignado a un reemplazo.`
-			"Tu conversacion privada permanece intacta en la memoria. Su continuacion ya no es una prediccion valida."
+			"A pattern slot remains open. A spare hull waits on the rail. But the receiver has no intention of placing it on it."
+			`S-09 "Facet" has died in action. Name remains on the list. It will not be assigned to a replacement.`
+			"Your private conversation remains intact in memory. Its continuation is no longer a valid prediction."
 				"to" "display"
 					"has" "bsg wing cylon facet trusted"
-			"El archivo conserva un reconocimiento separado de esta ausencia. El consenso no cierra el expediente."
+			"The file retains a separate recognition of this absence. Consensus does not close the file."
 			"action"
 				"log" "Flight Memorial" `S-09 "Facet"`
-					"Muerto en accion mientras estaba asignado al Vuelo Mnemosyne. El vuelo conserva este nombre y el registro superviviente."
-			"Se recalcula la formacion. El patron ausente permanece vacio."
+					"Killed in action while assigned to Flight Mnemosyne, the flight retains this name and survival record."
+			"The formation is recalculated. The absent pattern remains empty."
 				"decline"
 
 "mission" "BSG Cylon Wing Memorial ember"
-	"name" "Vuelo Mnemosyne - Ember"
+	"name" "Flight Mnemosyne - Ember"
 	"landing"
 	"non-blocking"
 	"repeat"
@@ -1013,14 +1013,14 @@
 			"scene" "scene/living_ports/scene_lv_cylon_foundry"
 			"action"
 				"set" "bsg wing cylon ember notified"
-			"Una ranura de patron permanece abierta. Un casco de repuesto espera en la barandilla. Pero el receptor no tiene intencion de colocarlo en el."
-			`El T-12 "Ember" ha muerto en accion. El nombre permanece en la lista. No sera asignado a un reemplazo.`
-			"Tu conversacion privada permanece intacta en la memoria. Su continuacion ya no es una prediccion valida."
+			"A pattern slot remains open. A spare hull waits on the rail. But the receiver has no intention of placing it on it."
+			`The T-12 "Ember" has died in action. Name remains on the list. It will not be assigned to a replacement.`
+			"Your private conversation remains intact in memory. Its continuation is no longer a valid prediction."
 				"to" "display"
 					"has" "bsg wing cylon ember trusted"
-			"El archivo conserva un reconocimiento separado de esta ausencia. El consenso no cierra el expediente."
+			"The file retains a separate recognition of this absence. Consensus does not close the file."
 			"action"
 				"log" "Flight Memorial" `T-12 "Ember"`
-					"Muerto en accion mientras estaba asignado al Vuelo Mnemosyne. El vuelo conserva este nombre y el registro superviviente."
-			"Se recalcula la formacion. El patron ausente permanece vacio."
+					"Killed in action while assigned to Flight Mnemosyne, the flight retains this name and survival record."
+			"The formation is recalculated. The absent pattern remains empty."
 				"decline"

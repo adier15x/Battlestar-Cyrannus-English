@@ -1,6 +1,6 @@
 mission "BSG ZK Colonial Rupture"
-	name "La llamada que vuelve"
-	description "Lleva a tres observadores de Caprica al Intercambio de Coldwell. Aterriza junto al puesto de mando civil."
+	name "The Returning Call"
+	description "Ferry three observers from Caprica to Coldwell Exchange. Land beside the civilian command post."
 	landing
 	non-blocking
 	repeat
@@ -19,33 +19,33 @@ mission "BSG ZK Colonial Rupture"
 		not "bsg undertow defeated"
 	on offer
 		conversation
-			"El puesto medico de Coldwell recibe sus propios partes de evacuacion. Los nombres de los pacientes coinciden. En la grabacion, la cooperativa declara que las camas nunca llegaron a instalarse."
-			"Tres observadores civiles esperan transporte. El mando militar quiere un testigo presente antes de declarar zona de combate."
-			"El archivo de Jano guarda horas de emision de la rebelion. Los observadores quieren poner esas horas junto a los nuevos partes. Por ahora, solo tienen dos relojes y una coincidencia."
+			"Coldwell's aid station is receiving its own evacuation reports. The patient names match. On the recording, the cooperative says the beds were never set up."
+			"Three civilian observers are waiting for transport. Fleet Command wants a witness on site before it declares a combat zone."
+			"The Janus archive holds broadcast timestamps from the uprising. The observers want to compare them with the new reports. So far they have two clocks and one coincidence."
 				to display
 					has "bsg janus collapsed"
 			choice
-				"Llevare a los observadores."
+				"I'll take the observers."
 					accept
-				"Reservadles sitio para otro vuelo."
+				"Book them on another flight."
 					defer
 	on enter Coldwell
-		dialog "Dos lectores calibrados devuelven posiciones incompatibles para el mismo pulso. Desde lejos, un casco sin transpondedor sigue la curva y desaparece antes de que el radar alcance a darle rumbo."
+		dialog "Two calibrated receivers return different positions for the same pulse. A ship with no transponder traces the curve at long range and disappears before DRADIS can establish a heading."
 	on complete
 		event "BSG ZK Local Breach" 0
 		payment 70000
-		dialog "Los observadores firman la lectura a mano. El puesto civil guarda una copia y envia la otra a Caprica. Dos naves sin transpondedor siguen el perfil electrico del mensajero de socorro."
+		dialog "The observers sign off on the reading by hand. The civilian post keeps one copy and sends the other to Caprica. Two ships without transponders are following the relief courier's electrical signature."
 
 mission "BSG ZK Cylon Rupture"
-	name "Una coordenada en disputa"
-	description "Lleva los relojes aislados de Cylon Bastion al Intercambio de Coldwell. Compara el mismo pulso fuera de la red."
+	name "A Coordinate in Dispute"
+	description "Transport the isolated clocks from Cylon Bastion to Coldwell Exchange. Compare their readings of the same pulse off-network."
 	landing
 	non-blocking
 	repeat
 	source "Cylon Bastion"
 	destination "Coldwell Exchange"
 	waypoint "Nexo Cylon"
-	cargo "Relojes de consenso" 2
+	cargo "Consensus Clocks" 2
 	to offer
 		has "bsg undertow finale released"
 		has "BSG Cylon Archive Recovery: done"
@@ -58,25 +58,25 @@ mission "BSG ZK Cylon Rupture"
 		not "bsg undertow defeated"
 	on offer
 		conversation
-			"Un reloj del Bastion coincidio con una respuesta que todavia no habia recibido. Nexus propone retirar los emisores del circuito y comparar los desfases en Coldwell. El mando ha separado ese resultado del consenso general."
-			"Nexus conserva copias aisladas del trafico de Jano. La custodia estudiara si el desfase ya estaba presente antes de la rebelion."
+			"A Bastion clock synchronized with a response it had yet to receive. Nexus proposes taking the transmitters off the circuit and comparing the offsets at Coldwell. Command has excluded that result from the consensus."
+			"Nexus has isolated copies of Janus traffic. The custodian will determine whether the offset predates the uprising."
 				to display
 					has "bsg janus collapsed"
 			choice
-				"Llevare la pareja de relojes."
+				"I'll transport both clocks."
 					accept
-				"Conservad ambos tiempos por separado."
+				"Store the two timestamps separately."
 					defer
 	on enter Coldwell
-		dialog "El reloj independiente marca el desfase esperado. Una silueta cruza el haz y desaparece en un punto sin destino de salto. Ninguna de las dos redes reconoce su firma."
+		dialog "The independent clock shows the expected offset. A silhouette crosses the beam and disappears from coordinates with no jump destination. Neither network recognizes its signature."
 	on complete
 		event "BSG ZK Local Breach" 0
 		payment 68000
-		dialog "Custodia de Coldwell conserva las dos mediciones. Hay indicios de un cruce. El mensajero de la cooperativa acaba de perder contacto y su indicativo sigue respondiendo desde otro punto."
+		dialog "Coldwell Custody retains both readings. They indicate a crossing. The cooperative courier has just gone silent. Its callsign is still answering from a different position."
 
 mission "BSG ZK Colonial Evacuation"
-	name "Una cama por persona"
-	description "Recoge a seis evacuados en el Intercambio de Coldwell y trasladalos a Mercy Cooperative Dock."
+	name "A Bed for Every Survivor"
+	description "Pick up six evacuees at Coldwell Exchange and take them to Mercy Cooperative Dock."
 	landing
 	non-blocking
 	repeat
@@ -93,26 +93,26 @@ mission "BSG ZK Colonial Evacuation"
 		not "bsg undertow defeated"
 	on offer
 		conversation
-			"El supervisor de la mina quiere recuperar sus remolcadores. La enfermera deja delante de el seis fichas de traslado. Son los ultimos de su turno que aun pueden moverse sin camilla."
+			"The mine supervisor wants his tugs back. The nurse sets six transfer cards in front of him. They are the last people from her shift who can still move without stretchers."
 			choice
-				"Los llevo al muelle cooperativo."
+				"I'll take them to the cooperative dock."
 					accept
-				"Guardales una plaza. Volvere."
+				"Hold their places. I'll be back."
 					defer
 	on complete
 		payment 84000
-		dialog "La enfermera entrega seis fichas a la responsable del refugio. Ninguna tiene un destino definitivo. Los enviados se reunen ahora en Caprica para pedir una escolta."
+		dialog "The nurse hands six transfer cards to the shelter coordinator. None lists a permanent destination. The envoys are meeting on Caprica to request an escort."
 
 mission "BSG ZK Cylon Separation"
-	name "Dos copias independientes"
-	description "Traslada las memorias aisladas de Nexus Logistics Ring a Port Mercy. Pasa por Cinder Gate para dejar su parte de ruta."
+	name "Two Independent Copies"
+	description "Move the isolated memories from Nexus Logistics Ring to Port Mercy. Pass Cinder Gate to leave your route part."
 	landing
 	non-blocking
 	repeat
 	source "Nexus Logistics Ring"
 	destination "Port Mercy"
 	waypoint "Cinder Gate"
-	cargo "Registros de continuidad" 4
+	cargo "Continuity records" 4
 	to offer
 		has "bsg zhakor breach confirmed"
 		has "BSG Cylon Undertow 22: done"
@@ -123,20 +123,20 @@ mission "BSG ZK Cylon Separation"
 		not "bsg undertow defeated"
 	on offer
 		conversation
-			"Dos operadores del mismo relevo presentaron ordenes que se cancelaban entre si. Uno perdio el acceso cuando insistio en verificar la fuente. El otro autorizo el duplicado y entrego su llave."
-			"Port Mercy mantiene un lector independiente. Si los registros discrepan, las dos copias seguiran disponibles."
+			"Two operators of the same relay presented orders that were cancelled between themselves. One lost access when he insisted on verifying the source. The other authorized the duplicate and handed over his key."
+			"Port Mercy maintains an independent reader. If the records differ, the two copies will remain available."
 			choice
-				"Llevare los registros bajo custodia."
+				"I'll keep the records in custody."
 					accept
-				"Conservadlos en el cajon de aislamiento."
+				"Keep them in the isolation box."
 					defer
 	on complete
 		payment 88000
-		dialog "El lector local conserva las dos ordenes con firmas distintas. La delegacion pide una escolta en el Bastion. Sus enviados llevaran consigo ambas versiones."
+		dialog "The local reader retains the two orders with different signatures. The delegation requests an escort in the Bastion. Their envoys will carry both versions with them."
 
 mission "BSG ZK Colonial Other Shore"
-	name "Al otro lado del umbral"
-	description "Atraviesa el Umbral del Palimpsesto, desembarca dos especialistas en la Baliza de regreso y entrega los datos en Port Mercy."
+	name "Beyond the Aperture"
+	description "It crosses the Palimpsest Threshold, disembarks two specialists in the Return Beacon and delivers the data in Port Mercy."
 	landing
 	non-blocking
 	repeat
@@ -153,22 +153,22 @@ mission "BSG ZK Colonial Other Shore"
 		not "bsg undertow defeated"
 	on offer
 		conversation
-			"Los ingenieros recuperaron una baliza de pruebas colocada al otro lado. Yria quiere dos lecturas del mismo cielo antes de aceptar que el Ancla puede cerrar el camino."
-			"La capsula tiene combustible. Desembarca a sus dos especialistas para que calibren la baliza y traelos de vuelta con las lecturas."
+			"The engineers recovered a test beacon placed on the other side. Yria wants two readings from the same sky before accepting that the Anchor can close the road."
+			"The capsule has fuel. It unloads its two specialists to gauge the beacon and bring them back with the readings."
 			choice
-				"Preparad el equipo para embarcar."
+				"Prepare the equipment to embark."
 					accept
-				"La baliza puede esperar."
+				"The beacon can wait."
 					defer
 	on stopover
-		dialog "Los tecnicos desmontan el emisor. Las dos estrellas describen firmas distintas para la misma posicion. Yria guarda los graficos por separado y asegura el combustible que necesitareis para volver."
+		dialog "The technicians dismantle the emitter. The two stars describe different signatures for the same position. Yria saves the graphs separately and ensures the fuel you will need to return."
 	on complete
 		payment 138000
-		dialog "Las dos lecturas dan al mando una ventana para actuar. La expedicion que vemos depende del Ancla de este lado. El resto del cielo sigue sin cartografiar."
+		dialog "The two readings give the command a window to act. The expedition we see depends on the Anchor on this side. The rest of the sky remains uncartographed."
 
 mission "BSG ZK Cylon Other Shore"
-	name "El peaje de la sincronizacion"
-	description "Cruza el Umbral del Palimpsesto. Auxilia la capsula aislada, verifica la frecuencia y regresa a Port Mercy."
+	name "The Cost of Synchronization"
+	description "It crosses the threshold of Palimpsest. It helps the capsule isolated, checks the frequency and returns to Port Mercy."
 	landing
 	non-blocking
 	repeat
@@ -184,23 +184,23 @@ mission "BSG ZK Cylon Other Shore"
 		not "bsg undertow defeated"
 	on offer
 		conversation
-			"Una capsula de prueba ha cruzado con la fuente desconectada. Sus transmisiones repiten la hora que llevabamos al salir. A bordo queda una unidad de memoria con un reloj independiente."
-			"Dale energia a la capsula para liberar su lector. La Baliza de regreso tiene combustible si necesitas esperar fuera del alcance del relevo."
+			"A test capsule has crossed with the source disconnected. Its transmissions repeat the time we took when we left. On board there is a memory unit with an independent clock."
+			"Give power to the capsule to release your reader. Return Beacon has fuel if you need to wait outside the relay range."
 			choice
-				"Cruzare con la red aislada."
+				"I'll cross with the isolated network."
 					accept
-				"Conservad el umbral en observacion."
+				"Keep the threshold in observation."
 					defer
 	npc assist
 		government "BSG Survey Target"
 		system "BSG ZK Second Sky"
 		personality derelict staying uninterested
-		ship "Free Berths Courier" "Capsula de verificacion"
+		ship "Free Berths Courier" "Verification capsule"
 		on assist
-			dialog "El reloj independizado mide un segundo patron de retorno. Las senales de la capsula y las de la Baliza solo coinciden cuando el Ancla transmite. Cortas el enlace antes de copiar el registro."
+			dialog "The independent clock measures a second return pattern. The signals from the capsule and the Baliza only match when the Anchor transmits. You cut the link before copying the record."
 	on complete
 		payment 145000
-		dialog "La lectura permite fijar la frecuencia de retorno con una sola referencia aislada. El colectivo autoriza interrumpir el Ancla local. Lo ocurrido fuera de nuestro alcance queda en el registro como una pregunta."
+		dialog "The reading allows the frequency of return to be set with a single isolated reference. The collective authorizes interrupting the local Anchor. What happened outside our reach is in the register as a question."
 
 mission "BSG ZK Reopen Study"
 	landing

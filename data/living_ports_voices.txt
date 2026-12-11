@@ -8,7 +8,7 @@
 			"Mara Ellison"
 	"message"
 		"word"
-			"Los capitanes suelen entregar el manifiesto antes de saludar. Yo quiero saber primero si queda alguien esperando en superficie. Eso no siempre sale en el manifiesto."
+			"The captains usually deliver the manifest before they greet. I want to know first if there is anyone waiting on the surface. That doesn't always come out in the manifest."
 	"portrait" "portart/portrait/mara"
 
 "news" "BSG Port Voice tarek_cadets"
@@ -21,7 +21,7 @@
 			"Tarek Sorel"
 	"message"
 		"word"
-			"Mirar el panel no basta. Si te despistas y pierdes de vista a tu pareja, pronuncia su indicativo antes de tocar el mando."
+			"Looking at the panel isn't enough. If you get off the road and lose sight of your partner, pronounce his or her clue before you play the command."
 	"portrait" "portart/portrait/tarek"
 
 "news" "BSG Port Voice iria_caliper"
@@ -34,7 +34,7 @@
 			"Iria Vale"
 	"message"
 		"word"
-			"Te presto el calibre si me traes de vuelta la junta vieja. Si tiramos las que fallan, el proximo aprendiz tendra que cometer el mismo error."
+			"If you bring back the old board, if we throw away the missing ones, the next apprentice will have to make the same mistake."
 	"portrait" "portart/portrait/iria"
 
 "news" "BSG Port Voice nahla_tally"
@@ -47,7 +47,7 @@
 			"Nahla"
 	"message"
 		"word"
-			"Cuando llega una caja con una sola firma, pregunto quien la lleno. Si el transportista no lo sabe, igual podemos averiguarlo antes de que salga."
+			"When a box comes with a single signature, I ask who fills it. If the carrier doesn't know, we can still find out before it leaves."
 	"portrait" "portart/portrait/nahla"
 
 "news" "BSG Port Voice vigil_echo"
@@ -60,7 +60,7 @@
 			"Vigil-6"
 	"message"
 		"word"
-			"Dos mensajes iguales no son dos confirmaciones. Antes de repetir uno, registra que parte del informe comprobaste por tu cuenta."
+			"Two identical messages are not two confirmations. Before repeating one, record that part of the report you checked on your own."
 	"portrait" "portart/portrait/thumbnail_b31_vigil"
 
 "news" "BSG Port Voice sable_shift"
@@ -73,7 +73,7 @@
 			"Sable"
 	"message"
 		"word"
-			"El informe del banco dice que la pieza aguanta. El del turno de noche dice que el cierre no vuelve a su sitio. Quiero leer los dos antes de sellar la caja."
+			"The bank report says that the piece is holding, the night shift guy says that the closure is not back in place, I want to read both before sealing the box."
 	"portrait" "portart/portrait/thumbnail_b31_sable"
 
 "news" "BSG Port Voice orison_ledgers"
@@ -86,7 +86,7 @@
 			"Orison"
 	"message"
 		"word"
-			"Una unidad de relevo pregunto cuando podia corregir una orden. Le dije que en cuanto pudiera mostrar la copia que habia recibido."
+			"A relay unit asked when I could correct an order. I told him that as soon as I could show the copy I had received."
 	"portrait" "portart/portrait/thumbnail_b31_orison"
 
 "news" "BSG Port Voice elias_weight"
@@ -99,7 +99,7 @@
 			"Elias"
 	"message"
 		"word"
-			"El vendedor dice que esa placa pesa ocho. Mi balanza dice siete. La historia del casco no cambia, pero el peso lo medimos otra vez."
+			"The salesman says that plate weighs eight. My scale says seven. The history of the hull does not change, but we measured the weight again."
 	"portrait" "portart/portrait/thumbnail_b31_elias"
 
 "news" "BSG Port Voice leda_loan"
@@ -112,7 +112,7 @@
 			"Leda Quill"
 	"message"
 		"word"
-			"Si te queda un hueco, lleva una carta. La deuda de una caja se liquida; la de una familia sin noticias puede durar toda una ruta."
+			"If you have a hole left, take a card. A box's debt is settled; a family's without news can last a whole route."
 	"portrait" "portart/portrait/thumbnail_b31_leda"
 
 "news" "BSG Port Voice oren_names"
@@ -125,7 +125,7 @@
 			"Oren Sava"
 	"message"
 		"word"
-			"Dime como la llaman sus companeros. A veces la persona que buscamos ya llego, pero su nombre figura con la letra de quien la atendio."
+			"Tell me what her companions call her. Sometimes the person we're looking for has already arrived, but her name is in the handwriting of the person who treated her."
 	"portrait" "portart/portrait/thumbnail_b31_oren"
 
 "news" "BSG Port Voice jonas_radio"
@@ -138,7 +138,7 @@
 			"Jonas"
 	"message"
 		"word"
-			"Deje de cronometrar la manguera cuando un remolcador llego con aire y sin combustible. Desde entonces cuento cuantas naves podremos sacar del siguiente atasco."
+			"Stop timing the hose when a tugboat came in with air and no fuel. Since then I count how many ships we can pull out of the next jam."
 	"portrait" "portart/portrait/thumbnail_b31_jonas"
 
 "news" "BSG Port Voice ada_samples"
@@ -151,7 +151,7 @@
 			"Ada"
 	"message"
 		"word"
-			"Si tienes una lectura que contradice la mia, toma asiento. Prefiero revisar dos instrumentos aqui a convencer al siguiente piloto de que confie en uno averiado."
+			"If you have a reading that contradicts mine, have a seat. I'd rather review two instruments here than convince the next pilot to trust a broken one."
 	"portrait" "portart/portrait/thumbnail_b31_ada"
 
 "news" "BSG Port Voice neris_handoff"
@@ -164,7 +164,7 @@
 			"Neris"
 	"message"
 		"word"
-			"La primera prueba del casco termina al devolverlo con el registro completo. Si metiste la pata, deja el dato: al taller le interesa mas que tu excusa."
+			"The first test of the hull ends when you return it with the complete record. If you screwed up, leave the data: the workshop is more interested than your excuse."
 	"portrait" "portart/portrait/thumbnail_b31_neris"
 
 "news" "BSG Port Voice mina_signal"
@@ -177,5 +177,5 @@
 			"Mina"
 	"message"
 		"word"
-			"Cuando pierde enlace una lanzadera, espero el doble antes de borrar su indicativo. Algunas cabinas solo pueden volver a llamar despues del salto."
+			"When you lose a shuttle link, I expect double before deleting your prompt. Some cabins can only call back after the jump."
 	"portrait" "portart/portrait/thumbnail_b31_mina"

@@ -39,9 +39,9 @@
 	"explode" "medium explosion" "6"
 	"explode" "large explosion" "2"
 	"final explode" "final explosion medium"
-	"display name" "Recolectora de gas"
-	"plural" "Recolectoras de gas"
-	"description" "Sus cinco colectores de cobre separan los gases aprovechables antes de comprimirlos en los depositos de popa. Las cisternas recogen la carga en el anillo de Tylium Steps."
+	"display name" "Gas collector"
+	"plural" "Gas collectors"
+	"description" "Its five copper collectors separate the usable gases before compressing them into the aft tanks. Tanks collect the load in the ring of tylium Steps."
 	"swizzle" "0"
 	"engine" "-7.2321" "134.3965"
 		"zoom" "1.220"
@@ -49,12 +49,12 @@
 		"zoom" "1.220"
 
 planet "BC Tylium Extraction Ring"
-	"display name" "Anillo de extraccion"
+	"display name" "Extraction ring"
 	attributes station
 	government "BSG Colonial"
 	landscape "land/space6"
-	"description" "Desde el muelle se distinguen las tuberias que rodean el anillo. Las recolectoras descargan aqui antes de que una cisterna lleve el gas a las refinerias."
-	"spaceport" "Un indicador sobre la esclusa anuncia la presion del siguiente deposito. Los pilotos esperan la senal verde con las mangueras ya conectadas."
+	"description" "From the pier, the pipes around the ring are distinguished. The collectors unload here before a tank takes the gas to the refineries."
+	"spaceport" "An indicator on the airlock announces the pressure of the next deposit. The pilots await the green signal with the hoses already connected."
 
 fleet "BC Tylium Gas Tenders"
 	government "BSG Free Berths"

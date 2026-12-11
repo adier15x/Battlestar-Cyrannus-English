@@ -9,10 +9,10 @@ news "BSG ZK Vigil Echo"
 		not "bsg undertow defeated"
 	name
 		word
-			"Tecnica de Vigil"
+			"Vigil's technique"
 	message
 		word
-			"Tenemos dos relojes listos y un hueco en el manifiesto de Silent Meridian. Si conoces una nave con dos asientos, pasa por mi puesto."
+			"We have two clocks ready and room on the Silent Meridian manifest. If you know a ship with two spare seats, come see me."
 
 news "BSG ZK Yria Cylinders"
 	location
@@ -23,10 +23,10 @@ news "BSG ZK Yria Cylinders"
 		not "bsg undertow defeated"
 	name
 		word
-			"Yria, conservadora"
+			"Yria, Curator"
 	message
 		word
-			"Mis cilindros sobrevivieron al invierno dentro de un hueco sellado. Port Mercy tiene el unico lector que no requiere perforarlos."
+			"My cylinders survived the winter in a sealed hole. Port Mercy has the only reader that does not require drilling."
 
 news "BSG ZK Ferrum Clocks"
 	location
@@ -39,10 +39,10 @@ news "BSG ZK Ferrum Clocks"
 		not "bsg undertow defeated"
 	name
 		word
-			"Custodia de Ferrum"
+			"Custody of Ferrum"
 	message
 		word
-			"Un mismo turno figura con dos relojes incompatibles. Nexus recoge copias de aquellas estaciones que puedan entregarlas sin conectarse."
+			"The same turn is shown with two incompatible watches. Nexus collects copies of those stations that can deliver them without connecting."
 
 news "BSG ZK Coldwell Sounder"
 	location
@@ -56,10 +56,10 @@ news "BSG ZK Coldwell Sounder"
 		not "bsg undertow defeated"
 	name
 		word
-			"Practicaje de Coldwell"
+			"Coldwell Pilot Service"
 	message
 		word
-			"Volvio un buque de muestreo y la esclusa no responde. La cooperativa ha dejado el aviso de abordaje junto a las tablas de marea."
+			"A sampling vessel returned and the airlock did not respond. The cooperative has left the boarding notice next to the tide tables."
 
 news "BSG ZK Survey Capacity"
 	location
@@ -71,10 +71,10 @@ news "BSG ZK Survey Capacity"
 		not "bsg undertow defeated"
 	name
 		word
-			"Jefa de rescate"
+			"Head of Rescue"
 	message
 		word
-			"Dejamos el casco inerte fuera del atraque. Si tienes un lector de equipos, pasa por la oficina antes de que salga la brigada de inspeccion."
+			"We leave the inert hull outside the dock. If you have a team reader, go through the office before the inspection squad leaves."
 
 news "BSG ZK Miners Assembled"
 	location
@@ -87,7 +87,7 @@ news "BSG ZK Miners Assembled"
 			"Cooperativa minera"
 	message
 		word
-			"Se perdio el anillo de mineral. Las cuadrillas que llegaron en barcazas pueden inscribirse en el Intercambio. El muelle cooperativo ha separado otra sala para quienes necesiten pasar la noche."
+			"The ore ring was lost. Gangs that arrived in barges can register at the Exchange. The cooperative dock has separated another room for those who need to spend the night."
 
 news "BSG ZK Needle Restrictions"
 	location
@@ -101,7 +101,7 @@ news "BSG ZK Needle Restrictions"
 			"Control de Needle"
 	message
 		word
-			"El surtidor mantiene combustible para retornos. Quienes necesiten reparar motores pueden buscar asistencia en Mercy Reach antes de cruzar."
+			"The pump maintains fuel for returns. Those who need to repair engines can look for assistance in Mercy Reach before crossing."
 
 news "BSG ZK Colonial Beds"
 	location
@@ -111,10 +111,10 @@ news "BSG ZK Colonial Beds"
 		not "bsg undertow defeated"
 	name
 		word
-			"Red civil de traslados"
+			"Civilian relocation network"
 	message
 		word
-			"El manifiesto de Coldwell consta de seis fichas de traslado. Los familiares pueden cotejarlas con la enfermeria de Mercy a partir del segundo turno."
+			"Coldwell's manifest consists of six transfer cards. Family members can compare them with Mercy's disease from the second shift."
 
 news "BSG ZK Cylon Records"
 	location
@@ -124,10 +124,10 @@ news "BSG ZK Cylon Records"
 		not "bsg undertow defeated"
 	name
 		word
-			"Hoja de custodia"
+			"Custody sheet"
 	message
 		word
-			"Las dos copias de Nexus se conservan en lectores distintos. Los operadores pueden anotar discrepancias antes de volver a incorporarse al turno."
+			"The two copies of Nexus are kept in different readers. Operators can record discrepancies before re-entering the turn."
 
 news "BSG ZK Perch Status"
 	location
@@ -137,10 +137,10 @@ news "BSG ZK Perch Status"
 		not "bsg undertow defeated"
 	name
 		word
-			"Operadores del Palimpsesto"
+			"Palimpsest operators"
 	message
 		word
-			"La Baliza de regreso confirma combustible y una esclusa operativa. Las tripulaciones con una orden de cruce pueden reservar su ventana con el practicaje."
+			"Return Beacon confirms fuel and an operational airlock. Crews with a crossover order can reserve their window with pilotage."
 
 news "BSG ZK Coldwell Repairs"
 	location
@@ -152,7 +152,7 @@ news "BSG ZK Coldwell Repairs"
 			"Cooperativa minera"
 	message
 		word
-			"Las cuadrillas han abierto las esclusas del puerto de mineral. De momento hay capacidad para atender averias, pero las maquinas del taller siguen en lista de reposicion."
+			"The crews have opened the airlocks of the port of mineral. At the moment there is capacity to attend to mishaps, but the machines of the workshop remain in list of repositioning."
 
 news "BSG ZK Public Roll"
 	location
@@ -162,10 +162,10 @@ news "BSG ZK Public Roll"
 		has "bsg zhakor public roll"
 	name
 		word
-			"Mesa de reunificacion"
+			"Reunion bureau"
 	message
 		word
-			"El muelle ha publicado los nombres de los evacuados, sin direcciones de refugio. Las familias pueden solicitar los partes de traslado completos en la oficina privada."
+			"The pier has published the names of the evacuees, without shelter addresses. Families can request full transfer parts at the private office."
 
 news "BSG ZK Sealed Roll"
 	location
@@ -175,7 +175,7 @@ news "BSG ZK Sealed Roll"
 		has "bsg zhakor sealed roll"
 	name
 		word
-			"Custodia del refugio"
+			"Custody of the shelter"
 	message
 		word
-			"Las listas completas quedaron selladas en el refugio. Las consultas de familiares se tramitan en persona. Se conserva un registro privado de cada acceso."
+			"The complete lists were sealed in the shelter; family consultations were processed in person; a private register of each access was kept."
