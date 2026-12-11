@@ -1,6 +1,6 @@
 "mission" "BSG Operaciones 01 Reconocimiento"
-	"name" "Cyrannus I - El vuelo que no era un ejercicio"
-	"description" "Reunete con el Raptor Testigo de Sagittaron en Sagittaron y acompanalo hasta Picon. La nave debe sobrevivir y estar en el sistema al aterrizar."
+	"name" "Cyrannus I - The flight that wasn't an exercise"
+	"description" "Meet with the Sagittaron Witness Raptor in Sagittaten and accompany him to Picon. The ship must survive and be in the system when landing."
 	"landing"
 	"non-blocking"
 	"repeat"
@@ -17,41 +17,41 @@
 	"on" "offer"
 		"conversation"
 			"scene" "scene/living_ports/scene_lv_cockpit"
-			"El testigo de Sagittaron trae una bolsa de ropa de calle. Creia que iba a volver a casa despues de hablar con la escuela. Picon quiere escucharlo en persona."
-			"Sorel: Hoy no puedo suspender el vuelo y mandarlos al comedor. Reunete con Testigo de Sagittaron en su sistema. Picon espera a los dos en el planeta."
-			"Voss: Tu declaracion abierta permitio a la seccion conocer el incidente. La oficina de familias recibira una copia de su declaracion si el testigo da su consentimiento."
+			"Sagittaron's witness brings a bag of street clothes. He thought he was coming home after talking to the school. Picon wants to hear it in person."
+			"Sorel: Today I cannot suspend the flight and send them to the dining room. Meet with Witness of Sagitt they in their system. Picon awaits both on the planet."
+			"Voss: Your open statement allowed the section to know the incident. The family office will receive a copy of your statement if the witness gives his consent."
 				"to" "display"
 					"has" "bsg1212 colonial review recorded"
 					"has" "bsg1211 colonial review open"
-			"Voss: Tu declaracion reservada sigue en el expediente. El testigo declarara en privado. No divulgaremos su identidad a los civiles."
+			"Voss: Your reserved statement is still in the file, the witness will testify in private, we will not disclose his identity to the civilians."
 				"to" "display"
 					"has" "bsg1212 colonial review recorded"
 					"not" "bsg1211 colonial review open"
-			"Kestrel: Las alas no te hacen responsable solo de tu nave. Hoy alguien depende de que lleguemos juntos."
+			"Kestrel: The wings don't hold you responsible for your ship alone. Today someone depends on us getting together."
 				"to" "display"
 					"has" "bsg wing colonial assigned"
 					"not" "bsg wing colonial kestrel dead"
 					"not" "bsg wing colonial kestrel missing"
 					"not" "bsg wing colonial kestrel recovering"
-			"Patch: Guardare el cafe para Picon. Prefiero que la tripulacion del Raptor llegue antes que nosotros."
+			"Patch: I'll save the coffee for Picon. I prefer the Raptor crew to arrive before us."
 				"to" "display"
 					"has" "bsg wing colonial assigned"
 					"not" "bsg wing colonial patch dead"
 					"not" "bsg wing colonial patch missing"
 					"not" "bsg wing colonial patch recovering"
 			"choice"
-				"Acepto la asignacion."
+				"I accept the assignment."
 					"accept"
-				"Volvere cuando este listo."
+				"I'll be back when I'm ready."
 					"decline"
 	"on" "complete"
 		"bsg colonial military marks" "+=" "3"
 		"payment" "45000"
-		"dialog" "El testigo llega a Picon. Explica que la averia de Sagittaron se produjo cuando su tripulacion intentaba avisar del retraso de un convoy sanitario. Varias familias de Tauron esperan sus suministros. El oficial pide a Peregrine que colabore con la entrega de emergencia."
-		"log" "Cyrannus" "Servicio de Peregrine" "El testigo llego a Picon. Su declaracion relaciona el incidente de Sagittaron con un convoy sanitario retrasado y con las familias de Tauron."
+		"dialog" "The witness arrives at Picon. He explains that Sagittaron's fault was caused when his crew tried to warn of the delay of a medical convoy. Several Tauron families are waiting for their supplies. The officer asks Peregrine to assist in the emergency delivery."
+		"log" "Cyrannus" "Pilgrim Service" "The witness arrived at Picon. His statement relates the incident in Sagitt to a delayed medical convoy and Tauron's families."
 		"clear" "bsg wing colonial deployed"
 		"message"
-			"text" "Picon: El informe ha sido recibido. Haberes de servicio abonados: <payment>."
+			"text" "Picon: The report has been received. Service subscriptions: <payment>."
 	"to" "accept"
 		"not" "bsg wing colonial deployed"
 	"on" "accept"
@@ -75,10 +75,10 @@
 		"on" "destroy"
 			"set" "bsg wing colonial kestrel dead"
 			"clear" "bsg wing colonial kestrel damaged"
-			"log" `Vuelo de reconocimiento Peregrine: la teniente Nora "Kestrel" Venn murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Reconnaissance flight Peregrine: Lieutenant Nora "Kestrel" Venn died in action. The flight log will remain open until the report.`
 		"on" "capture"
 			"set" "bsg wing colonial kestrel missing"
-			"log" `Vuelo de reconocimiento Peregrine: la teniente Nora "Kestrel" Venn esta desaparecida/capturada. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Reconnaissance flight Peregrine: Lieutenant Nora "Kestrel" Venn is missing/captured. The squadron is waiting for news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing colonial kestrel recovering"
 			"event" "BSG Colonial Wing kestrel Recovery" "5"
@@ -99,10 +99,10 @@
 		"on" "destroy"
 			"set" "bsg wing colonial kestrel dead"
 			"clear" "bsg wing colonial kestrel damaged"
-			"log" `Vuelo de reconocimiento Peregrine: la teniente Nora "Kestrel" Venn murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Reconnaissance flight Peregrine: Lieutenant Nora "Kestrel" Venn died in action. The flight log will remain open until the report.`
 		"on" "capture"
 			"set" "bsg wing colonial kestrel missing"
-			"log" `Vuelo de reconocimiento Peregrine: la teniente Nora "Kestrel" Venn esta desaparecida/capturada. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Reconnaissance flight Peregrine: Lieutenant Nora "Kestrel" Venn is missing/captured. The squadron is waiting for news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing colonial kestrel recovering"
 			"event" "BSG Colonial Wing kestrel Recovery" "5"
@@ -122,10 +122,10 @@
 		"on" "destroy"
 			"set" "bsg wing colonial kestrel dead"
 			"clear" "bsg wing colonial kestrel damaged"
-			"log" `Vuelo de reconocimiento Peregrine: la teniente Nora "Kestrel" Venn murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Reconnaissance flight Peregrine: Lieutenant Nora "Kestrel" Venn died in action. The flight log will remain open until the report.`
 		"on" "capture"
 			"set" "bsg wing colonial kestrel missing"
-			"log" `Vuelo de reconocimiento Peregrine: la teniente Nora "Kestrel" Venn esta desaparecida/capturada. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Reconnaissance flight Peregrine: Lieutenant Nora "Kestrel" Venn is missing/captured. The squadron is waiting for news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing colonial kestrel recovering"
 			"event" "BSG Colonial Wing kestrel Recovery" "5"
@@ -145,10 +145,10 @@
 		"on" "destroy"
 			"set" "bsg wing colonial patch dead"
 			"clear" "bsg wing colonial patch damaged"
-			"log" `Vuelo de reconocimiento Peregrine: el alferez Tomas "Patch" Renn murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight recon Peregrine: Ensign Tomas "Patch" Renn died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing colonial patch missing"
-			"log" `Vuelo de reconocimiento Peregrine: el alferez Tomas "Patch" Renn esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Peregrine reconnaissance flight: Ensign Tomas "Patch" Renn is missing/captured. The squad is waiting for news before closing his file.`
 		"on" "disable"
 			"set" "bsg wing colonial patch recovering"
 			"event" "BSG Colonial Wing patch Recovery" "5"
@@ -168,10 +168,10 @@
 		"on" "destroy"
 			"set" "bsg wing colonial patch dead"
 			"clear" "bsg wing colonial patch damaged"
-			"log" `Vuelo de reconocimiento Peregrine: el alferez Tomas "Patch" Renn murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight recon Peregrine: Ensign Tomas "Patch" Renn died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing colonial patch missing"
-			"log" `Vuelo de reconocimiento Peregrine: el alferez Tomas "Patch" Renn esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Peregrine reconnaissance flight: Ensign Tomas "Patch" Renn is missing/captured. The squad is waiting for news before closing his file.`
 		"on" "disable"
 			"set" "bsg wing colonial patch recovering"
 			"event" "BSG Colonial Wing patch Recovery" "5"
@@ -190,10 +190,10 @@
 		"on" "destroy"
 			"set" "bsg wing colonial glass dead"
 			"clear" "bsg wing colonial glass damaged"
-			"log" `Vuelo de reconocimiento Peregrine: la teniente Leena "Glass" Sorel murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Peregrine reconnaissance flight: Lieutenant Leena "Glass" Sorel died in action. The flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing colonial glass missing"
-			"log" `Vuelo de reconocimiento Peregrine: la teniente Leena "Glass" Sorel esta desaparecida/capturada. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Peregrine reconnaissance flight: Lieutenant Leena "Glass" Sorel is missing/captured. The squadron is waiting for news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing colonial glass recovering"
 			"event" "BSG Colonial Wing glass Recovery" "5"
@@ -213,10 +213,10 @@
 		"on" "destroy"
 			"set" "bsg wing colonial match dead"
 			"clear" "bsg wing colonial match damaged"
-			"log" `Vuelo de reconocimiento Peregrine: el alferez Dax "Match" Arlen murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Peregrine Reconnaissance Flight: Ensign Dax "Match" Arlen died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing colonial match missing"
-			"log" `Vuelo de reconocimiento Peregrine: el alferez Dax "Match" Arlen esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Peregrine reconnaissance flight: Ensign Dax "Match" Arlen is missing/captured. The squadron awaits news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing colonial match recovering"
 			"event" "BSG Colonial Wing match Recovery" "5"
@@ -236,10 +236,10 @@
 		"on" "destroy"
 			"set" "bsg wing colonial match dead"
 			"clear" "bsg wing colonial match damaged"
-			"log" `Vuelo de reconocimiento Peregrine: el alferez Dax "Match" Arlen murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Peregrine Reconnaissance Flight: Ensign Dax "Match" Arlen died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing colonial match missing"
-			"log" `Vuelo de reconocimiento Peregrine: el alferez Dax "Match" Arlen esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Peregrine reconnaissance flight: Ensign Dax "Match" Arlen is missing/captured. The squadron awaits news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing colonial match recovering"
 			"event" "BSG Colonial Wing match Recovery" "5"
@@ -247,23 +247,23 @@
 		"on" "assist"
 			"clear" "bsg wing colonial match damaged"
 	"on" "visit"
-		"dialog" "Picon aun espera al Raptor Testigo de Sagittaron. Debe llegar al sistema antes de que puedas presentar el informe."
+		"dialog" "Picon still waits for the Sagittaron Witness Raptor. He must get to the system before you can file the report."
 	"npc" "save" "accompany"
 		"government" "BSG Colonial"
 		"system" "Sagittaron (BSG)"
 		"personality" "escort" "timid"
-		"ship" "Colonial Raptor" "Testigo de Sagittaron"
+		"ship" "Colonial Raptor" "Sagittaron's Witness"
 
 
 "mission" "BSG Operaciones 02 Correo"
-	"name" "Cyrannus II - Una promesa pendiente"
-	"description" "Entrega una tonelada de suministros sanitarios en Caprica antes de <date>. Aterriza en Harvest Road Anchorage. Si tu declaracion fue abierta visita tambien Picon Orbital Yards para informar a la representante de las familias."
+	"name" "Cyrannus II - A promise pending"
+	"description" "Deliver a ton of sanitary supplies in Caprica before <date>. Land at Harvest Road Anchorage. If your statement was open visit also Picon Orbital Yards to inform the family representative."
 	"landing"
 	"non-blocking"
 	"repeat"
 	"source" "Picon (BSG)"
 	"destination" "Caprica (BSG)"
-	"cargo" "Suministros sanitarios de Picon" "1"
+	"cargo" "Picon sanitary supplies" "1"
 	"stopover" "Harvest Road Anchorage"
 	"deadline" "4" "2"
 	"clearance"
@@ -285,29 +285,29 @@
 	"on" "offer"
 		"conversation"
 			"scene" "scene/living_ports/scene_lv_colonial_command"
-			"Oficial de Picon: No podemos devolver a las familias el tiempo perdido. Pero podemos evitar que otro hospital espere en vano. Lleva estos suministros a Caprica. Harvest Road confirmara el estado del cargamento. La entrega debe llegar antes de <date>."
-			"Mara Ellison espera noticias en Picon Orbital Yards. Como declaraste ante la seccion el testigo ha consentido que le comuniques el resultado. Pasa por los astilleros antes de regresar a Caprica."
+			"Picon Officer: We cannot return the families to the lost time. But we can prevent another hospital from waiting in vain. Take these supplies to Caprica. Harvest Road will confirm the status of the shipment. Delivery must arrive before <date>."
+			"Mara Ellison awaits news at Picon Orbital Yards. As you testified before the section the witness has consented to be informed of the result. She passes through the shipyards before returning to Caprica."
 				"to" "display"
 					"has" "bsg1211 colonial review open"
-			"El testigo ha pedido discrecion. La oficina de familias recibira una explicacion del oficial sin divulgar su identidad. Tu encargo es la entrega de los suministros."
+			"The witness has asked for discretion. The family office will receive an explanation from the officer without disclosing his identity. Your commission is the delivery of supplies."
 				"to" "display"
 					"not" "bsg1211 colonial review open"
-			"Glass: Revisare las cajas con el personal de muelle. No me gustaria volver a ver a una familia esperando una carga que nunca llega."
+			"Glass: I will check the boxes with the dock staff. I would not like to see a family waiting for a load that never arrives."
 				"to" "display"
 					"has" "bsg wing colonial assigned"
 					"not" "bsg wing colonial glass dead"
 					"not" "bsg wing colonial glass missing"
 					"not" "bsg wing colonial glass recovering"
-			"Match: Si necesitas hablar con alguien de Peregrine durante el vuelo estare en la frecuencia del escuadron."
+			"Match: If you need to talk to someone from Peregrine during the flight, I'll be on the squad frequency."
 				"to" "display"
 					"has" "bsg wing colonial assigned"
 					"not" "bsg wing colonial match dead"
 					"not" "bsg wing colonial match missing"
 					"not" "bsg wing colonial match recovering"
 			"choice"
-				"Acepto la asignacion."
+				"I accept the assignment."
 					"accept"
-				"Volvere cuando este listo."
+				"I'll be back when I'm ready."
 					"decline"
 	"on" "accept"
 		"set" "bsg wing colonial deployed"
@@ -323,14 +323,14 @@
 		"clear" "bsg1214 colonial families notified"
 		"bsg colonial military marks" "+=" "3"
 		"payment" "80000"
-		"dialog" "La enfermeria recibe los suministros. Sorel te presenta a una delegada de Tauron que acaba de recibir un aviso de su colonia: el transporte que debia regresar por el paso de Tauron no ha llegado. La guardia pide apoyo a Peregrine."
-		"log" "Cyrannus" "Servicio de Peregrine" "Entregue suministros sanitarios en Caprica tras pasar por Harvest Road. La guardia de Tauron solicito ayuda tras el retraso de otro transporte."
+		"dialog" "The nurse receives the supplies. Sorel introduces you to a Tauron delegate who has just received a warning from her colony: the transport that should return through the Tauron Pass has not arrived. The guard asks for support from Peregrine."
+		"log" "Cyrannus" "Pilgrim Service" "Deliver medical supplies to Caprica after passing through Harvest Road. Tauron's guard requested help after another transport delay."
 		"message"
-			"text" "Caprica: Suministros recibidos en la enfermeria. Haberes: <payment>."
+			"text" "Caprica: Supplies received in the infirmary. Haberes: <payment>."
 	"on" "stopover"
-		"dialog" "La oficina de Harvest Road comprueba los precintos de los suministros. La enfermeria de Caprica espera tu llegada."
+		"dialog" "The office at Harvest Road checks the seals of the supplies. Caprica's disease awaits your arrival."
 	"on" "visit"
-		"dialog" "La enfermeria espera la confirmacion de Harvest Road. Si diste una declaracion abierta / Mara Ellison tambien espera noticias en Picon Orbital Yards."
+		"dialog" "The nurse awaits confirmation of Harvest Road. If you gave an open statement / Mara Ellison also awaits news at Picon Orbital Yards."
 	"npc"
 		"government" "BSG Colonial"
 		"personality" "escort" "timid"
@@ -345,10 +345,10 @@
 		"on" "destroy"
 			"set" "bsg wing colonial kestrel dead"
 			"clear" "bsg wing colonial kestrel damaged"
-			"log" `Vuelo de reconocimiento Peregrine: la teniente Nora "Kestrel" Venn murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Reconnaissance flight Peregrine: Lieutenant Nora "Kestrel" Venn died in action. The flight log will remain open until the report.`
 		"on" "capture"
 			"set" "bsg wing colonial kestrel missing"
-			"log" `Vuelo de reconocimiento Peregrine: la teniente Nora "Kestrel" Venn esta desaparecida/capturada. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Reconnaissance flight Peregrine: Lieutenant Nora "Kestrel" Venn is missing/captured. The squadron is waiting for news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing colonial kestrel recovering"
 			"event" "BSG Colonial Wing kestrel Recovery" "5"
@@ -369,10 +369,10 @@
 		"on" "destroy"
 			"set" "bsg wing colonial kestrel dead"
 			"clear" "bsg wing colonial kestrel damaged"
-			"log" `Vuelo de reconocimiento Peregrine: la teniente Nora "Kestrel" Venn murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Reconnaissance flight Peregrine: Lieutenant Nora "Kestrel" Venn died in action. The flight log will remain open until the report.`
 		"on" "capture"
 			"set" "bsg wing colonial kestrel missing"
-			"log" `Vuelo de reconocimiento Peregrine: la teniente Nora "Kestrel" Venn esta desaparecida/capturada. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Reconnaissance flight Peregrine: Lieutenant Nora "Kestrel" Venn is missing/captured. The squadron is waiting for news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing colonial kestrel recovering"
 			"event" "BSG Colonial Wing kestrel Recovery" "5"
@@ -392,10 +392,10 @@
 		"on" "destroy"
 			"set" "bsg wing colonial kestrel dead"
 			"clear" "bsg wing colonial kestrel damaged"
-			"log" `Vuelo de reconocimiento Peregrine: la teniente Nora "Kestrel" Venn murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Reconnaissance flight Peregrine: Lieutenant Nora "Kestrel" Venn died in action. The flight log will remain open until the report.`
 		"on" "capture"
 			"set" "bsg wing colonial kestrel missing"
-			"log" `Vuelo de reconocimiento Peregrine: la teniente Nora "Kestrel" Venn esta desaparecida/capturada. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Reconnaissance flight Peregrine: Lieutenant Nora "Kestrel" Venn is missing/captured. The squadron is waiting for news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing colonial kestrel recovering"
 			"event" "BSG Colonial Wing kestrel Recovery" "5"
@@ -415,10 +415,10 @@
 		"on" "destroy"
 			"set" "bsg wing colonial patch dead"
 			"clear" "bsg wing colonial patch damaged"
-			"log" `Vuelo de reconocimiento Peregrine: el alferez Tomas "Patch" Renn murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight recon Peregrine: Ensign Tomas "Patch" Renn died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing colonial patch missing"
-			"log" `Vuelo de reconocimiento Peregrine: el alferez Tomas "Patch" Renn esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Peregrine reconnaissance flight: Ensign Tomas "Patch" Renn is missing/captured. The squad is waiting for news before closing his file.`
 		"on" "disable"
 			"set" "bsg wing colonial patch recovering"
 			"event" "BSG Colonial Wing patch Recovery" "5"
@@ -438,10 +438,10 @@
 		"on" "destroy"
 			"set" "bsg wing colonial patch dead"
 			"clear" "bsg wing colonial patch damaged"
-			"log" `Vuelo de reconocimiento Peregrine: el alferez Tomas "Patch" Renn murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight recon Peregrine: Ensign Tomas "Patch" Renn died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing colonial patch missing"
-			"log" `Vuelo de reconocimiento Peregrine: el alferez Tomas "Patch" Renn esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Peregrine reconnaissance flight: Ensign Tomas "Patch" Renn is missing/captured. The squad is waiting for news before closing his file.`
 		"on" "disable"
 			"set" "bsg wing colonial patch recovering"
 			"event" "BSG Colonial Wing patch Recovery" "5"
@@ -460,10 +460,10 @@
 		"on" "destroy"
 			"set" "bsg wing colonial glass dead"
 			"clear" "bsg wing colonial glass damaged"
-			"log" `Vuelo de reconocimiento Peregrine: la teniente Leena "Glass" Sorel murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Peregrine reconnaissance flight: Lieutenant Leena "Glass" Sorel died in action. The flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing colonial glass missing"
-			"log" `Vuelo de reconocimiento Peregrine: la teniente Leena "Glass" Sorel esta desaparecida/capturada. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Peregrine reconnaissance flight: Lieutenant Leena "Glass" Sorel is missing/captured. The squadron is waiting for news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing colonial glass recovering"
 			"event" "BSG Colonial Wing glass Recovery" "5"
@@ -483,10 +483,10 @@
 		"on" "destroy"
 			"set" "bsg wing colonial match dead"
 			"clear" "bsg wing colonial match damaged"
-			"log" `Vuelo de reconocimiento Peregrine: el alferez Dax "Match" Arlen murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Peregrine Reconnaissance Flight: Ensign Dax "Match" Arlen died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing colonial match missing"
-			"log" `Vuelo de reconocimiento Peregrine: el alferez Dax "Match" Arlen esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Peregrine reconnaissance flight: Ensign Dax "Match" Arlen is missing/captured. The squadron awaits news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing colonial match recovering"
 			"event" "BSG Colonial Wing match Recovery" "5"
@@ -506,10 +506,10 @@
 		"on" "destroy"
 			"set" "bsg wing colonial match dead"
 			"clear" "bsg wing colonial match damaged"
-			"log" `Vuelo de reconocimiento Peregrine: el alferez Dax "Match" Arlen murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Peregrine Reconnaissance Flight: Ensign Dax "Match" Arlen died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing colonial match missing"
-			"log" `Vuelo de reconocimiento Peregrine: el alferez Dax "Match" Arlen esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Peregrine reconnaissance flight: Ensign Dax "Match" Arlen is missing/captured. The squadron awaits news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing colonial match recovering"
 			"event" "BSG Colonial Wing match Recovery" "5"
@@ -518,8 +518,8 @@
 			"clear" "bsg wing colonial match damaged"
 
 "mission" "BSG Operaciones 03 Interceptacion"
-	"name" "Cyrannus III - Romper la incursion"
-	"description" "Presta servicio con Peregrine en Paso de Tauron. Resuelve la intercepcion de Tauron Raider y Tauron Escort y regresa a Caprica para informar a Voss."
+	"name" "Cyrannus III - Breaking the incursion"
+	"description" "Serve with Peregrine at Tauron Pass. Resolve the interception of Tauron Raider and Tauron Escort and return to Caprica to inform Voss."
 	"landing"
 	"non-blocking"
 	"repeat"
@@ -535,27 +535,27 @@
 	"on" "offer"
 		"conversation"
 			"scene" "scene/living_ports/scene_lv_colonial_command"
-			"Voss: El transporte que esperaba la delegada sigue sin llegar. La guardia de Tauron confirma que dos naves cylon han interrumpido el trafico del paso. Peregrine ha recibido una orden de intercepcion. Debemos responder por las familias que dependen de ese corredor. El parte se entrega en Caprica."
-			"Patch: Recuerdo nuestras practicas de asistencia. Hoy la guardia espera nuestro regreso no una hoja de examen."
+			"Voss: The transport that the delegate was waiting for is still not arriving. Tauron's guard confirms that two Cylon ships have interrupted the traffic of the passage. Peregrine has received an order of interception. We must answer for the families that depend on that corridor. The part is delivered to Caprica."
+			"Patch: I remember our assistance practices. Today the guard is waiting for our return not an exam sheet."
 				"to" "display"
 					"has" "bsg wing colonial assigned"
 					"not" "bsg wing colonial patch dead"
 					"not" "bsg wing colonial patch missing"
 					"not" "bsg wing colonial patch recovering"
 			"choice"
-				"Acepto la asignacion."
+				"I accept the assignment."
 					"accept"
-				"Volvere cuando este listo."
+				"I'll be back when I'm ready."
 					"decline"
 	"on" "complete"
 		"bsg colonial military marks" "+=" "3"
 		"payment" "160000"
 		"reputation: BSG Colonial" "+=" "3"
-		"dialog" "Voss: La guardia de Tauron confirma que las dos naves ya no representan un peligro. Los servicios civiles pueden revisar la ruta. Los ingenieros de Picon quieren examinar las comunicaciones de las naves de Peregrine antes de la siguiente salida."
-		"log" "Cyrannus" "Servicio de Peregrine" "Regrese a Caprica tras la operacion de Tauron. El mando recibio el parte y abrio una nueva asignacion."
+		"dialog" "Voss: Tauron's guard confirms that the two ships no longer represent a danger. Civil services can check the route. Picon engineers want to examine the communications of the ships of Peregrine before the next departure."
+		"log" "Cyrannus" "Pilgrim Service" "Return to Caprica after Tauron's operation. The command received the part and opened a new assignment."
 		"clear" "bsg wing colonial deployed"
 		"message"
-			"text" "Caprica: Parte de servicio recibido. Haberes abonados: <payment>."
+			"text" "Caprica: Part of service received. Subscribers: <payment>."
 		"clear" "bsg31 intercept marauder"
 		"clear" "bsg31 intercept escort"
 	"to" "accept"
@@ -582,10 +582,10 @@
 		"on" "destroy"
 			"set" "bsg wing colonial kestrel dead"
 			"clear" "bsg wing colonial kestrel damaged"
-			"log" `Vuelo de reconocimiento Peregrine: la teniente Nora "Kestrel" Venn murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Reconnaissance flight Peregrine: Lieutenant Nora "Kestrel" Venn died in action. The flight log will remain open until the report.`
 		"on" "capture"
 			"set" "bsg wing colonial kestrel missing"
-			"log" `Vuelo de reconocimiento Peregrine: la teniente Nora "Kestrel" Venn esta desaparecida/capturada. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Reconnaissance flight Peregrine: Lieutenant Nora "Kestrel" Venn is missing/captured. The squadron is waiting for news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing colonial kestrel recovering"
 			"event" "BSG Colonial Wing kestrel Recovery" "5"
@@ -606,10 +606,10 @@
 		"on" "destroy"
 			"set" "bsg wing colonial kestrel dead"
 			"clear" "bsg wing colonial kestrel damaged"
-			"log" `Vuelo de reconocimiento Peregrine: la teniente Nora "Kestrel" Venn murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Reconnaissance flight Peregrine: Lieutenant Nora "Kestrel" Venn died in action. The flight log will remain open until the report.`
 		"on" "capture"
 			"set" "bsg wing colonial kestrel missing"
-			"log" `Vuelo de reconocimiento Peregrine: la teniente Nora "Kestrel" Venn esta desaparecida/capturada. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Reconnaissance flight Peregrine: Lieutenant Nora "Kestrel" Venn is missing/captured. The squadron is waiting for news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing colonial kestrel recovering"
 			"event" "BSG Colonial Wing kestrel Recovery" "5"
@@ -629,10 +629,10 @@
 		"on" "destroy"
 			"set" "bsg wing colonial kestrel dead"
 			"clear" "bsg wing colonial kestrel damaged"
-			"log" `Vuelo de reconocimiento Peregrine: la teniente Nora "Kestrel" Venn murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Reconnaissance flight Peregrine: Lieutenant Nora "Kestrel" Venn died in action. The flight log will remain open until the report.`
 		"on" "capture"
 			"set" "bsg wing colonial kestrel missing"
-			"log" `Vuelo de reconocimiento Peregrine: la teniente Nora "Kestrel" Venn esta desaparecida/capturada. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Reconnaissance flight Peregrine: Lieutenant Nora "Kestrel" Venn is missing/captured. The squadron is waiting for news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing colonial kestrel recovering"
 			"event" "BSG Colonial Wing kestrel Recovery" "5"
@@ -652,10 +652,10 @@
 		"on" "destroy"
 			"set" "bsg wing colonial patch dead"
 			"clear" "bsg wing colonial patch damaged"
-			"log" `Vuelo de reconocimiento Peregrine: el alferez Tomas "Patch" Renn murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight recon Peregrine: Ensign Tomas "Patch" Renn died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing colonial patch missing"
-			"log" `Vuelo de reconocimiento Peregrine: el alferez Tomas "Patch" Renn esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Peregrine reconnaissance flight: Ensign Tomas "Patch" Renn is missing/captured. The squad is waiting for news before closing his file.`
 		"on" "disable"
 			"set" "bsg wing colonial patch recovering"
 			"event" "BSG Colonial Wing patch Recovery" "5"
@@ -675,10 +675,10 @@
 		"on" "destroy"
 			"set" "bsg wing colonial patch dead"
 			"clear" "bsg wing colonial patch damaged"
-			"log" `Vuelo de reconocimiento Peregrine: el alferez Tomas "Patch" Renn murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight recon Peregrine: Ensign Tomas "Patch" Renn died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing colonial patch missing"
-			"log" `Vuelo de reconocimiento Peregrine: el alferez Tomas "Patch" Renn esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Peregrine reconnaissance flight: Ensign Tomas "Patch" Renn is missing/captured. The squad is waiting for news before closing his file.`
 		"on" "disable"
 			"set" "bsg wing colonial patch recovering"
 			"event" "BSG Colonial Wing patch Recovery" "5"
@@ -697,10 +697,10 @@
 		"on" "destroy"
 			"set" "bsg wing colonial glass dead"
 			"clear" "bsg wing colonial glass damaged"
-			"log" `Vuelo de reconocimiento Peregrine: la teniente Leena "Glass" Sorel murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Peregrine reconnaissance flight: Lieutenant Leena "Glass" Sorel died in action. The flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing colonial glass missing"
-			"log" `Vuelo de reconocimiento Peregrine: la teniente Leena "Glass" Sorel esta desaparecida/capturada. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Peregrine reconnaissance flight: Lieutenant Leena "Glass" Sorel is missing/captured. The squadron is waiting for news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing colonial glass recovering"
 			"event" "BSG Colonial Wing glass Recovery" "5"
@@ -720,10 +720,10 @@
 		"on" "destroy"
 			"set" "bsg wing colonial match dead"
 			"clear" "bsg wing colonial match damaged"
-			"log" `Vuelo de reconocimiento Peregrine: el alferez Dax "Match" Arlen murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Peregrine Reconnaissance Flight: Ensign Dax "Match" Arlen died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing colonial match missing"
-			"log" `Vuelo de reconocimiento Peregrine: el alferez Dax "Match" Arlen esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Peregrine reconnaissance flight: Ensign Dax "Match" Arlen is missing/captured. The squadron awaits news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing colonial match recovering"
 			"event" "BSG Colonial Wing match Recovery" "5"
@@ -743,10 +743,10 @@
 		"on" "destroy"
 			"set" "bsg wing colonial match dead"
 			"clear" "bsg wing colonial match damaged"
-			"log" `Vuelo de reconocimiento Peregrine: el alferez Dax "Match" Arlen murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Peregrine Reconnaissance Flight: Ensign Dax "Match" Arlen died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing colonial match missing"
-			"log" `Vuelo de reconocimiento Peregrine: el alferez Dax "Match" Arlen esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Peregrine reconnaissance flight: Ensign Dax "Match" Arlen is missing/captured. The squadron awaits news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing colonial match recovering"
 			"event" "BSG Colonial Wing match Recovery" "5"
@@ -754,7 +754,7 @@
 		"on" "assist"
 			"clear" "bsg wing colonial match damaged"
 	"on" "visit"
-		"dialog" "Voss: La guardia de Tauron aun espera el informe de Tauron Raider y Tauron Escort."
+		"dialog" "Voss: Tauron's guard is still awaiting the report of Tauron Raider and Tauron Escort."
 	"npc" "kill"
 		"government" "BSG Cylon"
 		"system" "Paso de Tauron"
@@ -762,11 +762,11 @@
 		"ship" "Cylon Marauder" "Tauron Raider"
 		"on" "encounter"
 			"message"
-				"text" "Peregrine: Contacto confirmado / Tauron Raider."
+				"text" "Pilgrim: Contact confirmed / Tauron Raider."
 		"on" "kill"
 			"set" "bsg31 intercept marauder"
 			"message"
-				"text" "Peregrine: Tauron Raider ya no amenaza el corredor."
+				"text" "Pilgrim: Tauron Raider no longer threatens the corridor."
 	"npc" "kill"
 		"government" "BSG Cylon"
 		"system" "Paso de Tauron"
@@ -774,15 +774,15 @@
 		"ship" "Cylon Raider" "Tauron Escort"
 		"on" "encounter"
 			"message"
-				"text" "Peregrine: Contacto confirmado / Tauron Escort."
+				"text" "Pilgrim: Contact confirmed / Tauron Escort."
 		"on" "kill"
 			"set" "bsg31 intercept escort"
 			"message"
-				"text" "Peregrine: La guardia confirma el fin de la amenaza de Tauron Escort."
+				"text" "Pilgrim: The guard confirms the end of Tauron Escort's threat."
 
 "mission" "BSG Contrato Abastecimiento"
-	"name" "Carrera de suministros coloniales: Sagitario a Caprica"
-	"description" "Entrega 12 toneladas de raciones de Sagittaron a Caprica. Paga: 32.000 creditos."
+	"name" "Colonial Supply Race: Sagittarius to Caprica"
+	"description" "Delivery of 12 tons of rations from Sagittaron to Caprica. Pays: 32,000 credits."
 	"job"
 	"repeat"
 	"source" "Sagittaron (BSG)"
@@ -793,11 +793,11 @@
 	"on" "complete"
 		"payment" "32000"
 		"message"
-			"text" "Intendencia: Pago registrado. <payment>."
+			"text" "Intendency: Payment registered. <payment>."
 
 "mission" "BSG Contrato Escolta"
-	"name" "Escolta colonial - El carguero Virgon"
-	"description" "Escolta el carguero civil desde Picon a Caprica via Virgon. El carguero debe sobrevivir y llegar contigo para recoger 110.000 creditos."
+	"name" "Colonial Escort - The Virgon freighter"
+	"description" "Escort the civil freighter from Picon to Caprica via Virgon. The freighter must survive and arrive with you to collect 110,000 credits."
 	"job"
 	"repeat"
 	"source" "Picon (BSG)"
@@ -817,6 +817,6 @@
 	"on" "complete"
 		"payment" "110000"
 		"message"
-			"text" "Intendencia: Pago registrado. <payment>."
+			"text" "Intendency: Payment registered. <payment>."
 	"on" "visit"
-		"dialog" "El carguero civil debe llegar contigo a Caprica. Comprueba su posicion durante la escala en Virgon."
+		"dialog" "The civil freighter must arrive with you to Caprica. Check his position during the stopover in Virgon."

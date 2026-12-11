@@ -1,5 +1,5 @@
 government "BSG Unknown Sleeper"
-	"display name" "Contacto sin identificar"
+	"display name" "Unidentified Contact"
 	color .50 .48 .59
 	"player reputation" -100
 	bribe 0
@@ -65,13 +65,13 @@ event "BSG ZK Corridor Attack"
 	planet "Coldwell Ore Siding"
 		government "BSG The Undertow"
 		remove outfitter "BSG Industrial Equipment"
-		description "El anillo de servicio perdio presion durante la evacuacion. Una unidad extrana permanece acoplada al transmisor. El Intercambio de Coldwell sigue recibiendo naves con combustible y un practico."
+		description "The service ring lost pressure during evacuation. A foreign unit remains attached to the transmitter. Coldwell Exchange continues to receive ships with fuel and a practice."
 	system "Needle Crossing"
 		add fleet "BSG ZK Blockade" 7800
 		trade "Medical" 970
 	planet "Needle Fuel Exchange"
 		remove outfitter "BSG Industrial Equipment"
-		description "El deposito auxiliar se vacio para sacar a las familias del cinturon. Queda combustible de emergencia. Los talleres suspendieron la venta de equipos."
+		description "The auxiliary tank was emptied to remove families from the belt. Emergency fuel remained. Workshops suspended the sale of equipment."
 	system "Mercy Reach"
 		add fleet "BSG ZK Repair Convoy" 9300
 
@@ -82,10 +82,10 @@ event "BSG ZK Corridor Relief"
 		add fleet "BSG ZK Repair Convoy" 8800
 		trade "Medical" 870
 	planet "Needle Fuel Exchange"
-		description "Los remolcadores reabrieron el surtidor principal. Faltan herramientas para el taller y las escoltas aun comprueban los codigos antes de autorizar una salida."
+		description "The tugboats reopened the main pump. Tools for the workshop are missing and the escorts still check the codes before authorizing an exit."
 
 system "BSG ZK Second Sky"
-	"display name" "Cielo de retorno"
+	"display name" "Return Sky"
 	pos -1625 410
 	hidden
 	inaccessible
@@ -101,10 +101,11 @@ system "BSG ZK Second Sky"
 		period 205
 
 planet "Baliza de regreso"
+	"display name" "Return Beacon"
 	government "BSG Free Berths"
 	landscape "land/colossus"
-	description "La capsula de atraque mira a una estrella que el reloj identifica como la del Palimpsesto. La carta muestra su espectro al lado de una medicion obtenida en casa. Entre ambas hay una diferencia que los tecnicos no saben fechar."
-	spaceport "La capsula esta vacia. Un deposito de emergencia alimenta la baliza y permite repostar antes de volver."
+	description "The docking capsule looks at a star that the clock identifies as the Palimpsest's. The chart shows its spectrum next to a home-made measurement. There is a difference between the two that technicians don't know how to date."
+	spaceport "The capsule is empty. An emergency deposit feeds the beacon and allows to refuel before returning."
 	port
 		recharges fuel
 
@@ -120,7 +121,7 @@ planet "BSG ZK Aperture"
 	wormhole "BSG ZK Aperture"
 
 wormhole "BSG ZK Aperture"
-	"display name" "Umbral del Palimpsesto"
+	"display name" "Palimpsest Aperture"
 	mappable
 	link "Palimpsest Vault" "BSG ZK Second Sky"
 	link "BSG ZK Second Sky" "Palimpsest Vault"
@@ -165,7 +166,7 @@ event "BSG ZK Expedition Contained"
 		trade "Medical" 990
 	planet "Coldwell Ore Siding"
 		government "BSG Free Berths"
-		description "Se ha reabierto la esclusa de salvamento. El taller de mineral sigue sin maquinas y las cuadrillas duermen cerca de la balanza para volver a trabajar al primer turno."
+		description "The rescue airlock has been reopened. The ore workshop is still without machines and the crews sleep near the balance to work again on the first shift."
 	system "Needle Crossing"
 		remove fleet "BSG ZK Blockade"
 		trade "Medical" 840

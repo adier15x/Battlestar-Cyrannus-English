@@ -75,7 +75,7 @@
 	"turret" "29.53965" "22.78773" "Claw Medium Cannon Battery"
 	"turret" "-75.9591" "113.93865" "Claw Medium Cannon Battery"
 	"turret" "75.9591" "113.93865" "Claw Medium Cannon Battery"
-	"description" "Un reacondicionamiento de comando que enfatiza la reserva del reactor la gestion de energia y el analisis tactico. Sus escaneres se dedican al reconocimiento y al analisis de contactos. Se conservan seis baterias medianas. El reacondicionamiento mejora el casco y los sistemas no el calibre o el numero de armas. El barco comparte el diseno del casco original."
+	"description" "A reconditioning of command that emphasizes the reserve of the reactor the management of energy and the tactical analysis. Its scanners are dedicated to the recognition and analysis of contacts. Six medium batteries are retained. The reconditioning improves the hull and the systems not the caliber or the number of weapons. The ship shares the design of the original hull."
 	"explode" "tiny explosion" "6"
 	"explode" "small explosion" "10"
 	"explode" "medium explosion" "8"

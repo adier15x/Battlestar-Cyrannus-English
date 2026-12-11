@@ -4,7 +4,7 @@
 	"clear" "bsg wing colonial kestrel damaged"
 
 "mission" "BSG Colonial Wing kestrel Return"
-	"name" "Estado del vuelo - Kestrel"
+	"name" "Flight status - Kestrel"
 	"landing"
 	"non-blocking"
 	"repeat"
@@ -23,12 +23,12 @@
 			"action"
 				"clear" "bsg wing colonial kestrel returned"
 				"clear" "bsg wing colonial kestrel damaged"
-			`Kestrel ha recibido autorizacion para volar. Un medico ha tachado la palabra afortunado y escrito recuperado. "No me obligues a presentar eso dos veces" dice el piloto.`
+			`Kestrel has received permission to fly. A doctor has crossed out the lucky and written word recovered. "Don't force me to present that twice," says the pilot.`
 				"to" "display"
 					"not" "bsg wing colonial kestrel dead"
 					"not" "bsg wing colonial kestrel missing"
 					"not" "bsg wing colonial kestrel recovering"
-			"El puesto medico ha firmado el alta. Cubierta vuelve a incluir el distintivo en la lista de vuelo."
+			"The medical post has signed the discharge. Cover re-inserts the badge on the flight list."
 				"decline"
 
 "event" "BSG Colonial Wing patch Recovery"
@@ -37,7 +37,7 @@
 	"clear" "bsg wing colonial patch damaged"
 
 "mission" "BSG Colonial Wing patch Return"
-	"name" "Estado del vuelo - Patch"
+	"name" "Flight status - Patch"
 	"landing"
 	"non-blocking"
 	"repeat"
@@ -56,12 +56,12 @@
 			"action"
 				"clear" "bsg wing colonial patch returned"
 				"clear" "bsg wing colonial patch damaged"
-			`Patch ha recibido autorizacion para volar. Un medico ha tachado la palabra afortunado y escrito recuperado. "No me obligues a presentar eso dos veces" dice el piloto.`
+			`Patch has received permission to fly. A doctor has crossed out the lucky and written word recovered. "Don't force me to present that twice," says the pilot.`
 				"to" "display"
 					"not" "bsg wing colonial patch dead"
 					"not" "bsg wing colonial patch missing"
 					"not" "bsg wing colonial patch recovering"
-			"El puesto medico ha firmado el alta. Cubierta vuelve a incluir el distintivo en la lista de vuelo."
+			"The medical post has signed the discharge. Cover re-inserts the badge on the flight list."
 				"decline"
 
 "event" "BSG Colonial Wing glass Recovery"
@@ -70,7 +70,7 @@
 	"clear" "bsg wing colonial glass damaged"
 
 "mission" "BSG Colonial Wing glass Return"
-	"name" "Estado del vuelo - Glass"
+	"name" "Flight Status - Glass"
 	"landing"
 	"non-blocking"
 	"repeat"
@@ -89,12 +89,12 @@
 			"action"
 				"clear" "bsg wing colonial glass returned"
 				"clear" "bsg wing colonial glass damaged"
-			`Glass ha recibido autorizacion para volar. Un medico ha tachado la palabra afortunado y escrito recuperado. "No me obligues a presentar eso dos veces" dice el piloto.`
+			`Glass has received permission to fly. A doctor has crossed out the lucky and written word recovered. "Don't force me to present that twice," says the pilot.`
 				"to" "display"
 					"not" "bsg wing colonial glass dead"
 					"not" "bsg wing colonial glass missing"
 					"not" "bsg wing colonial glass recovering"
-			"El puesto medico ha firmado el alta. Cubierta vuelve a incluir el distintivo en la lista de vuelo."
+			"The medical post has signed the discharge. Cover re-inserts the badge on the flight list."
 				"decline"
 
 "event" "BSG Colonial Wing match Recovery"
@@ -103,7 +103,7 @@
 	"clear" "bsg wing colonial match damaged"
 
 "mission" "BSG Colonial Wing match Return"
-	"name" "Estado del vuelo - Match"
+	"name" "Flight Status - Match"
 	"landing"
 	"non-blocking"
 	"repeat"
@@ -122,12 +122,12 @@
 			"action"
 				"clear" "bsg wing colonial match returned"
 				"clear" "bsg wing colonial match damaged"
-			`Match ha recibido autorizacion para volar. Un medico ha tachado la palabra afortunado y escrito recuperado. "No me obligues a presentar eso dos veces" dice el piloto.`
+			`Match has received permission to fly. A doctor has crossed out the lucky and written word recovered. "Don't force me to present that twice," says the pilot.`
 				"to" "display"
 					"not" "bsg wing colonial match dead"
 					"not" "bsg wing colonial match missing"
 					"not" "bsg wing colonial match recovering"
-			"El puesto medico ha firmado el alta. Cubierta vuelve a incluir el distintivo en la lista de vuelo."
+			"The medical post has signed the discharge. Cover re-inserts the badge on the flight list."
 				"decline"
 
 "event" "BSG Cylon Wing vector Recovery"
@@ -136,7 +136,7 @@
 	"clear" "bsg wing cylon vector damaged"
 
 "mission" "BSG Cylon Wing vector Return"
-	"name" "Estado del vuelo - Vector"
+	"name" "Flight Status - Vector"
 	"landing"
 	"non-blocking"
 	"repeat"
@@ -155,12 +155,12 @@
 			"action"
 				"clear" "bsg wing cylon vector returned"
 				"clear" "bsg wing cylon vector damaged"
-			`Vector se vuelve a conectar al canal de vuelo. "Mi ultimo diagnostico utilizo la palabra reemplazable. Envie una correccion. El casco era reemplazable. Me estaba recuperando".`
+			`Vector reconnects to the flight channel. "My last diagnosis used the word replaceable. Send a correction. The hull was replaceable. I was recovering."`
 				"to" "display"
 					"not" "bsg wing cylon vector dead"
 					"not" "bsg wing cylon vector missing"
 					"not" "bsg wing cylon vector recovering"
-			"Foundry confirma que el casco puede salir. La unidad ha pedido recuperar su turno."
+			"Foundry confirms the hull can leave."
 				"decline"
 
 "event" "BSG Cylon Wing murmur Recovery"
@@ -169,7 +169,7 @@
 	"clear" "bsg wing cylon murmur damaged"
 
 "mission" "BSG Cylon Wing murmur Return"
-	"name" "Estado del vuelo - Murmur"
+	"name" "Flight status - Murmur"
 	"landing"
 	"non-blocking"
 	"repeat"
@@ -188,12 +188,12 @@
 			"action"
 				"clear" "bsg wing cylon murmur returned"
 				"clear" "bsg wing cylon murmur damaged"
-			`Murmur se vuelve a conectar al canal de vuelo. "Mi ultimo diagnostico utilizo la palabra reemplazable. Envie una correccion. El casco era reemplazable. Me estaba recuperando".`
+			`Murmur reconnects to the flight channel. "My last diagnosis used the word replaceable. Send a correction. The hull was replaceable. I was recovering."`
 				"to" "display"
 					"not" "bsg wing cylon murmur dead"
 					"not" "bsg wing cylon murmur missing"
 					"not" "bsg wing cylon murmur recovering"
-			"Foundry confirma que el casco puede salir. La unidad ha pedido recuperar su turno."
+			"Foundry confirms the hull can leave."
 				"decline"
 
 "event" "BSG Cylon Wing facet Recovery"
@@ -202,7 +202,7 @@
 	"clear" "bsg wing cylon facet damaged"
 
 "mission" "BSG Cylon Wing facet Return"
-	"name" "Estado del vuelo - Facet"
+	"name" "Flight status - Facet"
 	"landing"
 	"non-blocking"
 	"repeat"
@@ -221,12 +221,12 @@
 			"action"
 				"clear" "bsg wing cylon facet returned"
 				"clear" "bsg wing cylon facet damaged"
-			`Facet se vuelve a conectar al canal de vuelo. "Mi ultimo diagnostico utilizo la palabra reemplazable. Envie una correccion. El casco era reemplazable. Me estaba recuperando".`
+			`Facet reconnects to the flight channel. "My last diagnosis used the word replaceable. Send a correction. The hull was replaceable. I was recovering."`
 				"to" "display"
 					"not" "bsg wing cylon facet dead"
 					"not" "bsg wing cylon facet missing"
 					"not" "bsg wing cylon facet recovering"
-			"Foundry confirma que el casco puede salir. La unidad ha pedido recuperar su turno."
+			"Foundry confirms the hull can leave."
 				"decline"
 
 "event" "BSG Cylon Wing ember Recovery"
@@ -235,7 +235,7 @@
 	"clear" "bsg wing cylon ember damaged"
 
 "mission" "BSG Cylon Wing ember Return"
-	"name" "Estado del vuelo - Ember"
+	"name" "Flight status - Ember"
 	"landing"
 	"non-blocking"
 	"repeat"
@@ -254,10 +254,10 @@
 			"action"
 				"clear" "bsg wing cylon ember returned"
 				"clear" "bsg wing cylon ember damaged"
-			`Ember se vuelve a conectar al canal de vuelo. "Mi ultimo diagnostico utilizo la palabra reemplazable. Envie una correccion. El casco era reemplazable. Me estaba recuperando".`
+			`Ember reconnects to the flight channel. "My last diagnosis used the word replaceable. Send a correction. The hull was replaceable. I was recovering."`
 				"to" "display"
 					"not" "bsg wing cylon ember dead"
 					"not" "bsg wing cylon ember missing"
 					"not" "bsg wing cylon ember recovering"
-			"Foundry confirma que el casco puede salir. La unidad ha pedido recuperar su turno."
+			"Foundry confirms the hull can leave."
 				"decline"

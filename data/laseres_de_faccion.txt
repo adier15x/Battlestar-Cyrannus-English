@@ -23,10 +23,10 @@
 		"shield damage" "116.5"
 		"hull damage" "116.5"
 		"phasing"
-	"description" "Torreta doble de escolta cylon."
+	"description" "Double turret Cylon escort."
 
 outfit "BC col Mining Laser Turret"
-	"display name" "Laser minero colonial"
+	"display name" "Colonial mining laser"
 	category "Turrets"
 	series "Turrets"
 	index 01060
@@ -55,10 +55,10 @@ outfit "BC col Mining Laser Turret"
 		"hull damage" 1.4
 		"minable damage" 1.9
 		"prospecting" 1
-	"description" "Una torreta de extraccion disenada para cortar asteroides."
+	"description" "An extraction turret designed to cut asteroids."
 
 outfit "BC cyl Mining Laser Turret"
-	"display name" "Laser minero cylon"
+	"display name" "Cylon mining laser"
 	category "Turrets"
 	series "Turrets"
 	index 01060
@@ -87,5 +87,5 @@ outfit "BC cyl Mining Laser Turret"
 		"hull damage" 1.4
 		"minable damage" 1.9
 		"prospecting" 1
-	"description" "Una torreta de extraccion disenada para cortar asteroides."
+	"description" "An extraction turret designed to cut asteroids."
 

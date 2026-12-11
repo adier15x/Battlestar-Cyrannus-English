@@ -7,10 +7,10 @@ news "BSG JU Colonial Brief"
 		not "bsg janus colonial proof"
 	name
 		word
-			"Boletin de la Flota"
+			"Fleet Newsletter"
 	message
 		word
-			"El parte colonial del armisticio documenta una patrulla cylon dentro del corredor fiscal. La comision de la Asamblea ha solicitado las ordenes de escolta anteriores al cruce."
+			"The colonial armistice side documents a Cylon patrol inside the fiscal corridor. The Assembly commission has requested the escort orders prior to the crossing."
 
 news "BSG JU Cylon Brief"
 	location
@@ -21,10 +21,10 @@ news "BSG JU Cylon Brief"
 		not "bsg janus cylon proof"
 	name
 		word
-			"Mesa de Senales"
+			"Signal Table"
 	message
 		word
-			"El informe del consejo registra una aproximacion colonial a la zona de inspeccion. Dos custodias solicitan las horas originales de la autorizacion de respuesta."
+			"The council report records a colonial approach to the inspection area. Two custodys request the original hours of the response authorization."
 
 news "BSG JU Sable Wages"
 	location
@@ -35,10 +35,10 @@ news "BSG JU Sable Wages"
 		not "bsg janus collapsed"
 	name
 		word
-			"Libro de turnos"
+			"Turnbook"
 	message
 		word
-			"La oficina de garantias paga turnos extra por calentamiento de los hornos. Las cuadrillas preguntan por que los sellos preceden al ultimo presupuesto de la Flota."
+			"The warranty office pays extra shifts for heating the furnaces. The crews ask why the stamps precede the last budget of the Fleet."
 
 news "BSG JU Cold Inventory"
 	location
@@ -49,10 +49,10 @@ news "BSG JU Cold Inventory"
 		not "bsg janus collapsed"
 	name
 		word
-			"Hoja de custodia"
+			"Custody sheet"
 	message
 		word
-			"Tres mangueras figuran en inventarios distintos. El almacenero retiene sus llaves hasta que la oficina que las solicito presente un sello local."
+			"Three hoses are listed in separate inventories. The storekeeper retains its keys until the office requesting them presents a local stamp."
 
 news "BSG JU Colonial Lead"
 	location
@@ -68,7 +68,7 @@ news "BSG JU Colonial Lead"
 			"Amara Dain"
 	message
 		word
-			"La comision de Sagittaron ha concluido su audiencia. El proximo expediente compara garantias industriales. Los testigos de los hornos pueden dejar su aviso en Forgewater."
+			"The Sagitton commission has concluded its hearing. The next file compares industrial guarantees. The witnesses of the furnaces can leave their notice in Forgewater."
 
 news "BSG JU Cylon Lead"
 	location
@@ -84,7 +84,7 @@ news "BSG JU Cylon Lead"
 			"Eir-3"
 	message
 		word
-			"La recomendacion de Axiom sigue vigente. Voy a cotejar otra copia del certificado de Oraculo. El operador de Murmur conserva la hora de la primera lectura."
+			"Axiom's recommendation remains valid. I'm going to cross-check another copy of Oracle's certificate. Murmur's operator retains the time of first reading."
 
 news "BSG JU Rebel Authority"
 	location
@@ -95,10 +95,10 @@ news "BSG JU Rebel Authority"
 		not "bsg janus sable recovered"
 	name
 		word
-			"Inspeccion de Sable"
+			"Inspection of Sable"
 	message
 		word
-			"La oficina de Sarn reclama los hornos en nombre del Directorio. El personal civil desmiente que hubiera una votacion. Los atraques de socorro siguen abiertos por la esclusa norte."
+			"Sarn's office claims the furnaces on behalf of the Board of Directors. Civilian personnel deny there was a vote. Relief dockings are still open by the northern airlock."
 
 news "BSG JU Rebel Shelter"
 	location
@@ -112,7 +112,7 @@ news "BSG JU Rebel Shelter"
 			"Amara Dain"
 	message
 		word
-			"El albergue de Vigil reserva literas para los tecnicos que salieron de los hornos. Por favor, declara pasajeros y medicinas por separado."
+			"The hostel of Vigil reserves bunk beds for technicians who came out of the ovens. Please declare passengers and medicines separately."
 
 news "BSG JU Rebel Valve"
 	location
@@ -123,10 +123,10 @@ news "BSG JU Rebel Valve"
 		not "bsg janus cold recovered"
 	name
 		word
-			"Mesa de operadores"
+			"Bureau of operators"
 	message
 		word
-			"Prisma-7 ha sellado la valvula principal con su reserva. La rampa civil sigue abierta. Tres operadores se negaron a certificar el cambio de custodia."
+			"Prisma-7 has sealed the main valve with its reserve. The civil ramp is still open. Three operators refused to certify the change of custody."
 
 news "BSG JU Rebel Three Fronts"
 	location
@@ -136,10 +136,10 @@ news "BSG JU Rebel Three Fronts"
 		has "bsg janus public"
 	name
 		word
-			"Despacho portuario"
+			"Port Dispatcher"
 	message
 		word
-			"Las patrullas de ambas flotas continuan disputando el paso. El Directorio ha marcado sus propios convoyes con una tercera clave. Control publica por separado las tres rutas."
+			"The patrols of both fleets continue to dispute the passage. The Board has marked its own convoys with a third key. Control publishes separately the three routes."
 
 news "BSG JU Sable Supply"
 	location
@@ -150,10 +150,10 @@ news "BSG JU Sable Supply"
 		not "bsg janus sable recovered"
 	name
 		word
-			"Registro de cuadrillas"
+			"Registration of crews"
 	message
 		word
-			"El consorcio ha perdido el aval de los remolcadores. Algunos capitanes han entregado sus ordenes a la junta para conservar el permiso civil."
+			"The consortium has lost the tugboats' endorsement, and some captains have given their orders to the board to retain the civil permit."
 
 news "BSG JU Cold Supply"
 	location
@@ -167,7 +167,7 @@ news "BSG JU Cold Supply"
 			"Eir-3"
 	message
 		word
-			"La valvula auxiliar despacha combustible solo a turno civil. Parte de la reserva del Directorio ha quedado varada a la entrada del sistema."
+			"The auxiliary valve dispatches fuel only on civilian shift. Part of the Directory reserve is stranded at the system input."
 
 news "BSG JU Sable Recovery"
 	location
@@ -178,10 +178,10 @@ news "BSG JU Sable Recovery"
 		not "bsg janus sable rebuilt"
 	name
 		word
-			"Junta de cuadrillas"
+			"Crew Junta"
 	message
 		word
-			"Sable vuelve a figurar en el registro colonial. La junta de trabajadores mantiene su propia lista de suministros. El taller reabre por turnos."
+			"Sable returns to the colonial register. The workers' board maintains its own supply list. The workshop reopens in turn."
 
 news "BSG JU Cold Recovery"
 	location
@@ -192,10 +192,10 @@ news "BSG JU Cold Recovery"
 		not "bsg janus cold rebuilt"
 	name
 		word
-			"Mesa de turnos"
+			"Office of the President"
 	message
 		word
-			"Cold Crucible responde de nuevo a las custodias cylon. Los relevos han jurado mantener una copia independiente de cada orden."
+			"Cold Crucible responds back to Cylon custody. Relays have vowed to maintain an independent copy of each order."
 
 news "BSG JU Public Findings"
 	location
@@ -206,10 +206,10 @@ news "BSG JU Public Findings"
 		has "bsg janus public findings"
 	name
 		word
-			"Secretaria del tribunal"
+			"Registrar of the court"
 	message
 		word
-			"Los contratos de la reserva ya se pueden consultar. Las ordenes de detencion siguen su curso. Cada Flota conserva sus patrullas de frontera."
+			"The reservation contracts can now be consulted. Arrest warrants are continuing. Each fleet retains its border patrols."
 
 news "BSG JU Protected Findings"
 	location
@@ -220,10 +220,10 @@ news "BSG JU Protected Findings"
 		has "bsg janus protected findings"
 	name
 		word
-			"Secretaria del tribunal"
+			"Registrar of the court"
 	message
 		word
-			"Dos custodias separadas conservan los originales. Los testigos pueden presentar sus recibos sin firmar una cesion general de la declaracion."
+			"Two separate custodys retain the originals. Witnesses may file their receipts without signing a general assignment of the statement."
 
 news "BSG JU Sable Rebuilt"
 	location
@@ -233,10 +233,10 @@ news "BSG JU Sable Rebuilt"
 		has "bsg janus sable rebuilt"
 	name
 		word
-			"Mesa civil"
+			"Civilian bureau"
 	message
 		word
-			"Se ha abierto una segunda mesa de trabajo para piezas de remolcador. Los antiguos cupos de Sarn siguen bajo investigacion."
+			"A second work table has been opened for tugs. Sarn's former quotas are still under investigation."
 
 news "BSG JU Cold Rebuilt"
 	location
@@ -246,7 +246,7 @@ news "BSG JU Cold Rebuilt"
 		has "bsg janus cold rebuilt"
 	name
 		word
-			"Sala de valvulas"
+			"Valve room"
 	message
 		word
-			"La red secundaria ya tiene guardia propia. Los dos depositos averiados permanecen aislados y la capacidad total sigue por debajo del turno de antes de la toma."
+			"The secondary network already has its own guard. The two damaged deposits remain isolated and the total capacity remains below the pre-take shift."

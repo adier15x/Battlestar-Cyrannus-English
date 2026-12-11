@@ -22,7 +22,7 @@
 	"astromechsocket capacity" "-1"
 	"astromech capacity" "1"
 	"unplunderable" "1"
-	"description" "El enchufe astromecanico o la ranura astromecanica es un componente de las naves espaciales en el que se puede cargar un droide astromecanico."
+	"description" "The astromecanic plug or astromechanical slot is a component of spaceships in which an astromekanic droid can be loaded."
 
 "outfit" "B2 Sublight Engine"
 	"category" "Engines"
@@ -64,7 +64,7 @@
 	"turn" "900"
 	"turning energy" "2"
 	"turning heat" "4"
-	"description" "Motor subluz Corvette B3"
+	"description" "Corvette B3 sublight engine"
 
 "outfit" "C1 Coolant System"
 	"category" "Systems"
@@ -142,7 +142,7 @@
 	"weapon capacity" "-1"
 	"concussion capacity" "5"
 	"ammo" "Concussion Missile"
-	"description" "El Concussion Missile Storage Rack se utiliza para almacenar municion adicional para los Concussion Missile Launcher."
+	"description" "The Concussion Missile Storage Rack is used to store additional munition for the Concussion Missile Launcher."
 
 "outfit" "D0 Shield Slot"
 	"category" "Shields"
@@ -153,7 +153,7 @@
 	"shieldslot capacity" "-1"
 	"t1shield capacity" "1"
 	"unplunderable" "1"
-	"description" "Ranura de escudo D1"
+	"description" "D1 shield slot"
 
 "outfit" "D1 Deflector Shield"
 	"category" "Shields"
@@ -164,7 +164,7 @@
 	"t1shield capacity" "-1"
 	"shield generation" "0.05"
 	"shield energy" ".2"
-	"description" "Un escudo deflector estandar que proporciona un buen equilibrio entre resistencia al dano y regeneracion de energia."
+	"description" "A standard deflector shield that provides a good balance between damage resistance and energy regeneration."
 
 "outfit" "D2 Deflector Shield"
 	"category" "Shields"
@@ -264,7 +264,7 @@
 		"cluster"
 		"phasing"
 	"description" "GI1 Laser Cannon"
-	"description" "Inflige un buen dano a un ritmo decente. Una excelente opcion en todos los aspectos. Pero no destaca en ninguna categoria."
+	"description" "Inflicts a good damage at a decent pace. An excellent choice in all aspects. But it does not stand out in any category."
 
 "outfit" "H1 Hyperspace Motivator"
 	"category" "Hyperdrive"
@@ -318,7 +318,7 @@
 	"outfit space" "0"
 	"t1hull capacity" "-1"
 	"hull" "90"
-	"description" "Sin bonificaciones ni desventajas. Una buena opcion en todos los aspectos. Pero no destaca en ninguna categoria."
+	"description" "No bonuses or disadvantages, a good choice in all aspects, but it does not stand out in any category."
 
 "outfit" "I1 Sublight Engine"
 	"category" "Engines"
@@ -336,7 +336,7 @@
 	"turn" "80"
 	"turning energy" ".5"
 	"turning heat" "1"
-	"description" "Sin bonificaciones ni desventajas. Una buena opcion en todos los aspectos. Pero no destaca en ninguna categoria."
+	"description" "No bonuses or disadvantages, a good choice in all aspects, but it does not stand out in any category."
 
 "outfit" "O3 Sublight Engine"
 	"category" "Engines"
@@ -357,7 +357,7 @@
 	"turn" "900"
 	"turning energy" "2"
 	"turning heat" "4"
-	"description" "Motor subluz de Corvette"
+	"description" "Corvette sublight engine"
 
 "outfit" "P1 Power Converter"
 	"category" "Power"
@@ -368,7 +368,7 @@
 	"energy generation" "2.6"
 	"heat generation" "2"
 	"energy capacity" "800"
-	"description" "Convertidor de potencia de combate"
+	"description" "Combat power converter"
 
 "outfit" "P1 Sublight Engine"
 	"category" "Engines"
@@ -386,7 +386,7 @@
 	"turn" "80"
 	"turning energy" ".5"
 	"turning heat" "1"
-	"description" "Sin bonificaciones ni desventajas. Una buena opcion en todos los aspectos. Pero no destaca en ninguna categoria."
+	"description" "No bonuses or disadvantages, a good choice in all aspects, but it does not stand out in any category."
 
 "outfit" "P2 Power Converter"
 	"category" "Power"
@@ -397,7 +397,7 @@
 	"energy generation" "11"
 	"heat generation" "8"
 	"energy capacity" "1400"
-	"description" "Convertidor de potencia de transporte"
+	"description" "Transport power converter"
 
 "outfit" "P3 Power Converter"
 	"category" "Power"
@@ -408,7 +408,7 @@
 	"energy generation" "17"
 	"heat generation" "12"
 	"energy capacity" "3500"
-	"description" "Convertidor de potencia Corbeta"
+	"description" "Corbeta Power Converter"
 
 "outfit" "Proton Torpedo"
 	"category" "Ammunition"
@@ -448,7 +448,7 @@
 		"hit force" "0"
 		"missile strength" "20"
 		"phasing"
-	"description" "Los torpedos de protones eran un tipo de artefacto explosivo utilizado en toda la galaxia. Al impactar con un objetivo la ojiva de energia liberaria nubes de particulas de protones de alta velocidad."
+	"description" "Proton torpedoes were a type of explosive device used throughout the galaxy. By impacting with a target the energy warhead would release clouds of high-speed proton particles."
 
 "outfit" "R1 Laser Cannon"
 	"category" "Guns"
@@ -475,7 +475,7 @@
 		"cluster"
 		"phasing"
 	"description" "R1 Laser Cannon"
-	"description" "Inflige un buen dano a un ritmo decente. Una excelente opcion en todos los aspectos. Pero no destaca en ninguna categoria."
+	"description" "Inflicts a good damage at a decent pace. An excellent choice in all aspects. But it does not stand out in any category."
 
 "outfit" "R2 Laser Cannon"
 	"category" "Guns"
@@ -608,7 +608,7 @@
 		"firing heat" "12"
 		"shield damage" "400"
 		"hull damage" "400"
-	"description" "Torreta turbolaser doble (R)"
+	"description" "Double turbolaser turret (R)"
 
 "ship" "T-65B X-Wing (Bay)"
 	"sprite" "ship/t65bxwing"
@@ -662,8 +662,8 @@
 	"gun" "36.666665" "-11.523809" "R1 Laser Cannon"
 	"gun" "-4.190476" "-5.238095" "Proton Torpedo Launcher"
 	"gun" "4.190476" "-5.238095" "Proton Torpedo Launcher"
-	"description" "El caza estelar T-65B X-wing mas comunmente conocido como X-Wing es una nave monoplaza fabricada por Incom Corporation. La nave mas famosa por la Alianza para Restaurar la Republica durante la Guerra Civil Galactica es famosa por su velocidad y maniobrabilidad en la batalla. Actuando como la columna vertebral del Cuerpo de Cazas Estelares de la Alianza Rebelde la nave golpea con mas fuerza y es mas resistente bajo el fuego que su principal adversario."
-	"description" "Obra de arte/modelo de Unusualsuspex"
+	"description" "The T-65B X-wing starhunt more commonly known as X-Wing is a single-seater craft manufactured by Incom Corporation. The most famous ship by the Alliance to Restore the Republic during the Galactic Civil War is famous for its speed and maneuverability in battle. Acting as the backbone of the Star Hunts Corps of the Rebel Alliance the ship strikes harder and is more resistant under fire than its main adversary."
+	"description" "Artwork and model by Unusualsuspex"
 	"explode" "tiny explosion" "3"
 	"explode" "small explosion" "5"
 	"explode" "medium explosion" "2"
@@ -726,8 +726,8 @@
 	"gun" "-19.234694" "-41.785714" "Proton Torpedo Launcher"
 	"gun" "19.234694" "-41.785714" "Proton Torpedo Launcher"
 	"turret" "0" "13.265306" "R2Dual Laser Turret"
-	"description" "El carguero ligero YT-1300 tambien conocido como carguero corelliano YT-1300 es un tipo de carguero ligero fabricado por Corellian Engineering Corporation que estuvo en funcionamiento en la galaxia durante los ultimos dias de la Republica Galactica y el reinado del Imperio Galactico. El Corellian YT-1300 se utiliza como carguero y transporte y algunos ven el servicio como remolcadores intermodales en patios de carga orbitales."
-	"description" "Obra de arte/modelo de FlyCasual"
+	"description" "The YT-1300 light freighter also known as the Corellian freighter YT-1300 is a type of light freighter manufactured by Corellian Engineering Corporation that was in operation in the galaxy during the last days of the Galactic Republic and the reign of the Galactic Empire. The Corellian YT-1400 is used as freighter and transport and some see the service as intermodal tugs in orbital cargo yards."
+	"description" "Artwork/Model by FlyCasual"
 	"explode" "tiny explosion" "4"
 	"explode" "small explosion" "8"
 	"explode" "medium explosion" "6"
@@ -744,4 +744,4 @@
 	"energy generation" "8.3"
 	"heat generation" "13"
 	"energy capacity" "1100"
-	"description" "Reactor de serie para naves ligeras y transportes de Cyrannus. Su fabricacion local reduce el coste de equipar una nave."
+	"description" "Serial reactor for light ships and transports of Cyrannus. Its local manufacture reduces the cost of equipping a ship."

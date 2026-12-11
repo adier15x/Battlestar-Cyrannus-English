@@ -1,4 +1,5 @@
 ship "Colonial Viper" "Colonial Viper (Guardia orbital)"
+	"display name" "Colonial Viper (Orbital Guard)"
 	outfits
 		"BSG Compact Reactor" "1"
 		"A120 Atomic Thruster" "1"
@@ -9,6 +10,7 @@ ship "Colonial Viper" "Colonial Viper (Guardia orbital)"
 		"Small Radar Jammer" "1"
 
 ship "Colonial Raptor" "Colonial Raptor (Enlace de patrulla)"
+	"display name" "Colonial Raptor (Patrol Liaison)"
 	outfits
 		"BSG Compact Reactor" "1"
 		"A120 Atomic Thruster" "1"
@@ -63,6 +65,7 @@ fleet "BC Suministros Colonial"
 		"BSG Fleet Tanker"
 
 ship "Cylon Raider" "Cylon Raider (Guardia orbital)"
+	"display name" "Cylon Raider (Orbital Guard)"
 	outfits
 		"BSG Compact Reactor" "1"
 		"A120 Atomic Thruster" "1"
@@ -73,6 +76,7 @@ ship "Cylon Raider" "Cylon Raider (Guardia orbital)"
 		"Small Radar Jammer" "1"
 
 ship "Cylon Heavy Raider" "Cylon Heavy Raider (Enlace de patrulla)"
+	"display name" "Cylon Heavy Raider (Patrol Liaison)"
 	outfits
 		"BSG Compact Reactor" "1"
 		"A120 Atomic Thruster" "1"

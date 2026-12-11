@@ -1,6 +1,6 @@
 "mission" "BSG Cylon 01 Reconnaissance"
-	"name" "Cylon I - Una custodia de confianza"
-	"description" "Traslada al custodio del archivo desde Bastion a Cylon Foundry. Aterriza en la fundicion y regresa con el custodio a Bastion."
+	"name" "Cylon I - A Trusted Custody"
+	"description" "Moved to the custodian of the archive from Bastion to Cylon Foundry. Land in the foundry and return with the custodian to Bastion."
 	"landing"
 	"non-blocking"
 	"repeat"
@@ -8,7 +8,7 @@
 	"waypoint" "Cylon Foundry"
 	"stopover" "Cylon Foundry"
 	"passengers" "1"
-	"blocked" "El custodio necesita una litera libre."
+	"blocked" "The custodian needs a free bunk."
 	"clearance"
 		"planet" "Cylon Foundry"
 	"destination" "Cylon Bastion"
@@ -21,41 +21,41 @@
 	"on" "offer"
 		"conversation"
 			"scene" "scene/living_ports/scene_lv_cockpit"
-			"Vigil-6: El consejo ha aceptado tu certificacion. Axiom solicita a Mnemosyne para su primera asignacion de servicio. Un custodio de los archivos de Bastion debe examinar el original conservado en Cylon Foundry y regresar con su copia. Viaja contigo."
-			"Oraculo-12: No confundas una orden con una certeza. El custodio respondera por su lectura del archivo. Tu respondes por su regreso."
-			"Vigil-6: Se conservaran por separado las copias que solicitaste durante la instruccion. El custodio cotejara el original sin sustituirlas."
+			"Vigil-6: The board has accepted your certification. Axiom requests Mnemosyne for his first service assignment. A custodian of Bastion's archives must examine the original preserved in Cylon Foundry and return with his copy. Travel with you."
+			"Oracle-12: Do not confuse an order with a certainty. The custodian will answer for his reading of the file. You answer for his return."
+			"Vigil-6: The copies you requested during the instruction will be kept separately. The custodian will cross-check the original without replacing them."
 				"to" "display"
 					"has" "bsg1212 cylon review recorded"
 					"has" "bsg1211 cylon independent"
-			"Vigil-6: Se mantendra el cotejo comun que elegiste durante la instruccion. El custodio aportara el original a la siguiente sesion."
+			"Vigil-6: The common comparison you chose during the instruction will be maintained. The custodian will contribute the original to the following session."
 				"to" "display"
 					"has" "bsg1212 cylon review recorded"
 					"not" "bsg1211 cylon independent"
-			"Vector: En el ejercicio de graduacion respondiamos ante Vigil-6. Hoy una conciencia ajena a Mnemosyne ha confiado en tu regreso."
+			"Vector: In the graduation exercise we responded to Vigil-6. Today a consciousness alien to Mnemosyne has trusted your return."
 				"to" "display"
 					"has" "bsg wing cylon assigned"
 					"not" "bsg wing cylon vector dead"
 					"not" "bsg wing cylon vector missing"
 					"not" "bsg wing cylon vector recovering"
-			"Facet: Que el custodio pueda explicar su propia lectura. Ningun registro habla por si solo."
+			"Facet: That the custodian can explain his own reading. No record speaks for itself."
 				"to" "display"
 					"has" "bsg wing cylon assigned"
 					"not" "bsg wing cylon facet dead"
 					"not" "bsg wing cylon facet missing"
 					"not" "bsg wing cylon facet recovering"
 			"choice"
-				"Acepto la asignacion."
+				"I accept the assignment."
 					"accept"
-				"Volvere cuando este listo."
+				"I'll be back when I'm ready."
 					"decline"
 	"on" "complete"
 		"bsg cylon military marks" "+=" "3"
 		"payment" "45000"
-		"dialog" "Vigil-6: El custodio confirma que la peticion de Armisticio no era una copia. Una unidad de enlace lleva el testimonio de una conciencia cuyo aviso fue descartado. Debemos escucharla antes de decidir quien responde por el incidente."
-		"log" "Cyrannus" "Servicio de Mnemosyne" "Traslade al custodio a Cylon Foundry y regrese con el. El archivo conserva una peticion de ayuda de Armisticio que habia sido descartada como duplicada."
+		"dialog" "Vigil-6: The Custos confirms that Armistice's petition was not a copy. A liaison unit bears the testimony of a conscience whose warning was dismissed. We must listen to it before deciding who is responsible for the incident."
+		"log" "Cyrannus" "Mnemosyne Service" "Transfer the custodian to Cylon Foundry and return with him. The file retains an Armistice request for help that had been discarded as duplicated."
 		"clear" "bsg wing cylon deployed"
 		"message"
-			"text" "Bastion: Registro recibido. Asignacion de servicio abonada: <payment>."
+			"text" "Bastion: Registration received. Assignment of service paid: <payment>."
 	"to" "accept"
 		"not" "bsg wing cylon deployed"
 	"on" "accept"
@@ -79,10 +79,10 @@
 		"on" "destroy"
 			"set" "bsg wing cylon vector dead"
 			"clear" "bsg wing cylon vector damaged"
-			"log" `Vuelo Mnemosyne: K-17 "Vector" murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight Mnemosyne: K-17 "Vector" died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing cylon vector missing"
-			"log" `Vuelo Mnemosyne: K-17 "Vector" esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Flight Mnemosyne: K-17 "Vector" is missing/captured. The squad is waiting for news before closing his file.`
 		"on" "disable"
 			"set" "bsg wing cylon vector recovering"
 			"event" "BSG Cylon Wing vector Recovery" "5"
@@ -103,10 +103,10 @@
 		"on" "destroy"
 			"set" "bsg wing cylon vector dead"
 			"clear" "bsg wing cylon vector damaged"
-			"log" `Vuelo Mnemosyne: K-17 "Vector" murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight Mnemosyne: K-17 "Vector" died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing cylon vector missing"
-			"log" `Vuelo Mnemosyne: K-17 "Vector" esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Flight Mnemosyne: K-17 "Vector" is missing/captured. The squad is waiting for news before closing his file.`
 		"on" "disable"
 			"set" "bsg wing cylon vector recovering"
 			"event" "BSG Cylon Wing vector Recovery" "5"
@@ -126,10 +126,10 @@
 		"on" "destroy"
 			"set" "bsg wing cylon vector dead"
 			"clear" "bsg wing cylon vector damaged"
-			"log" `Vuelo Mnemosyne: K-17 "Vector" murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight Mnemosyne: K-17 "Vector" died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing cylon vector missing"
-			"log" `Vuelo Mnemosyne: K-17 "Vector" esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Flight Mnemosyne: K-17 "Vector" is missing/captured. The squad is waiting for news before closing his file.`
 		"on" "disable"
 			"set" "bsg wing cylon vector recovering"
 			"event" "BSG Cylon Wing vector Recovery" "5"
@@ -149,10 +149,10 @@
 		"on" "destroy"
 			"set" "bsg wing cylon murmur dead"
 			"clear" "bsg wing cylon murmur damaged"
-			"log" `Vuelo Mnemosyne: R-04 "Murmur" murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight Mnemosyne: R-04 "Murmur" died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing cylon murmur missing"
-			"log" `Vuelo Mnemosyne: R-04 "Murmur" esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Flight Mnemosyne: R-04 "Murmur" is missing/captured. The squadron is waiting for news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing cylon murmur recovering"
 			"event" "BSG Cylon Wing murmur Recovery" "5"
@@ -172,10 +172,10 @@
 		"on" "destroy"
 			"set" "bsg wing cylon murmur dead"
 			"clear" "bsg wing cylon murmur damaged"
-			"log" `Vuelo Mnemosyne: R-04 "Murmur" murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight Mnemosyne: R-04 "Murmur" died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing cylon murmur missing"
-			"log" `Vuelo Mnemosyne: R-04 "Murmur" esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Flight Mnemosyne: R-04 "Murmur" is missing/captured. The squadron is waiting for news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing cylon murmur recovering"
 			"event" "BSG Cylon Wing murmur Recovery" "5"
@@ -194,10 +194,10 @@
 		"on" "destroy"
 			"set" "bsg wing cylon facet dead"
 			"clear" "bsg wing cylon facet damaged"
-			"log" `Vuelo Mnemosyne: S-09 "Facet" murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight Mnemosyne: S-09 "Facet" died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing cylon facet missing"
-			"log" `Vuelo Mnemosyne: S-09 "Facet" falta/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Flight Mnemosyne: S-09 "Facet" missing/captured. Squadron awaits news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing cylon facet recovering"
 			"event" "BSG Cylon Wing facet Recovery" "5"
@@ -217,10 +217,10 @@
 		"on" "destroy"
 			"set" "bsg wing cylon ember dead"
 			"clear" "bsg wing cylon ember damaged"
-			"log" `Vuelo Mnemosyne: T-12 "Ember" murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight Mnemosyne: T-12 "Ember" died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing cylon ember missing"
-			"log" `Vuelo Mnemosyne: T-12 "Ember" desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Flight Mnemosyne: T-12 "Ember" missing/captured. The squadron awaits news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing cylon ember recovering"
 			"event" "BSG Cylon Wing ember Recovery" "5"
@@ -240,10 +240,10 @@
 		"on" "destroy"
 			"set" "bsg wing cylon ember dead"
 			"clear" "bsg wing cylon ember damaged"
-			"log" `Vuelo Mnemosyne: T-12 "Ember" murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight Mnemosyne: T-12 "Ember" died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing cylon ember missing"
-			"log" `Vuelo Mnemosyne: T-12 "Ember" desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Flight Mnemosyne: T-12 "Ember" missing/captured. The squadron awaits news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing cylon ember recovering"
 			"event" "BSG Cylon Wing ember Recovery" "5"
@@ -251,14 +251,14 @@
 		"on" "assist"
 			"clear" "bsg wing cylon ember damaged"
 	"on" "visit"
-		"dialog" "El custodio aun debe examinar el archivo en Cylon Foundry antes de presentar su testimonio."
+		"dialog" "The custodian must still examine the file in Cylon Foundry before presenting his testimony."
 	"on" "stopover"
-		"dialog" "El custodio regresa del archivo con una peticion de ayuda remitida por una unidad de enlace en Armisticio. Alguien la habia clasificado como un mensaje duplicado. El consejo debe escuchar a quien la envio."
+		"dialog" "The custodian returns from the file with a request for help sent by a link unit in Armistice. Someone had classified it as a duplicate message. The advice must listen to the sender."
 
 
 "mission" "BSG Cylon 02 Sabotage"
-	"name" "Cylon II - Una voz desatendida"
-	"description" "Ve a Armisticio. Si elegiste custodias independientes en la academia auxilia a Custodia de Armisticio. En caso contrario regresa a Bastion con Enlace de Armisticio en el sistema. La unidad debe sobrevivir."
+	"name" "Cylon II - A voice neglected"
+	"description" "Go to Armistice. If you chose independent custody at the academy, help the Custody of Armistice. Otherwise return to Bastion with Armistice Link in the system. The unit must survive."
 	"landing"
 	"non-blocking"
 	"repeat"
@@ -275,24 +275,24 @@
 		"government" "BSG Cylon"
 		"system" "Armisticio"
 		"personality" "derelict" "staying"
-		"ship" "Cylon Heavy Raider" "Custodia de Armisticio"
+		"ship" "Cylon Heavy Raider" "Custody of Armistice"
 		"to" "spawn"
 			"has" "bsg1211 cylon independent"
 		"on" "assist"
 			"set" "bsg1214 cylon aid"
 			"message"
-				"text" "Custodia de Armisticio: El enlace vuelve a funcionar. Conservare mi testimonio hasta la audiencia."
+				"text" "Armistice Custody: The link is working again. I will keep my testimony until the hearing."
 	"npc" "save" "accompany"
 		"government" "BSG Cylon"
 		"system" "Armisticio"
 		"personality" "escort" "timid"
-		"ship" "Cylon Heavy Raider" "Enlace de Armisticio"
+		"ship" "Cylon Heavy Raider" "Armistice link"
 		"to" "spawn"
 			"not" "bsg1211 cylon independent"
 		"on" "encounter"
 			"set" "bsg1214 cylon link met"
 			"message"
-				"text" "Enlace de Armisticio: Te reconozco. Regresemos a Bastion para la audiencia."
+				"text" "Armistice Link: I recognize you. Let's go back to Bastion for the audience."
 	"to" "complete"
 		"or"
 			"and"
@@ -306,29 +306,29 @@
 	"on" "offer"
 		"conversation"
 			"scene" "scene/living_ports/scene_lv_intelligence"
-			"Vigil-6: La conciencia de Armisticio se nego a declarar ante una red que ya habia descartado su aviso. El consejo ha aceptado escucharla sin modificar sus recuerdos."
-			"La unidad Custodia de Armisticio ha perdido su enlace. Auxiliala. Su conciencia presentara un testimonio separado cuando se restablezcan las comunicaciones. Regresa a Bastion."
+			"Vigil-6: Armistice's conscience refused to declare before a network that had already ruled out his warning. The council has agreed to listen to it without changing its memories."
+			"The Armistice Custody unit has lost its link. Help her. Her conscience will present a separate testimony when communications are restored. Return to Bastion."
 				"to" "display"
 					"has" "bsg1211 cylon independent"
-			"Enlace de Armisticio acepta acudir a una audiencia comun. Pero no quiere viajar solo. Reunete con la unidad y regresa a Bastion con ella."
+			"Link Armistice agrees to go to a common audience but does not want to travel alone. Meet the unit and return to Bastion with her."
 				"to" "display"
 					"not" "bsg1211 cylon independent"
-			"Facet: No necesitamos que otra conciencia confirme nuestra version. Necesitamos que pueda contar la suya."
+			"Facet: We don't need another consciousness to confirm our version. We need you to be able to count yours."
 				"to" "display"
 					"has" "bsg wing cylon assigned"
 					"not" "bsg wing cylon facet dead"
 					"not" "bsg wing cylon facet missing"
 					"not" "bsg wing cylon facet recovering"
-			"Ember: No dejare que el aviso de otra unidad desaparezca de nuevo sin respuesta."
+			"Ember: I will not let the warning of another unit disappear again without an answer."
 				"to" "display"
 					"has" "bsg wing cylon assigned"
 					"not" "bsg wing cylon ember dead"
 					"not" "bsg wing cylon ember missing"
 					"not" "bsg wing cylon ember recovering"
 			"choice"
-				"Acepto la asignacion."
+				"I accept the assignment."
 					"accept"
-				"Volvere cuando este listo."
+				"I'll be back when I'm ready."
 					"decline"
 	"on" "accept"
 		"set" "bsg wing cylon deployed"
@@ -348,12 +348,12 @@
 		"clear" "bsg1214 cylon link met"
 		"bsg cylon military marks" "+=" "3"
 		"payment" "100000"
-		"dialog" "Vigil-6: La declaracion ha llegado al consejo. Una cuadrilla de Ragnar Belt espera apoyo desde antes de la peticion de Armisticio. La red confundio su aviso con el de otra unidad. Mnemosyne respondera por la cuadrilla no por la exactitud de un archivo."
-		"log" "Cyrannus" "Servicio de Mnemosyne" "El consejo recibio el testimonio de Armisticio. La cuadrilla de Ragnar habia quedado sin respuesta tras confundirse dos avisos."
+		"dialog" "Vigil-6: The statement has arrived at the council. A gang of Ragnar Belt expects support from before Armistice's petition. The network confused its warning with that of another unit. Mnemosyne will answer for the crew not for the accuracy of a file."
+		"log" "Cyrannus" "Mnemosyne Service" "The council received Armistice's testimony. Ragnar's gang was left unanswered after two warnings were confused."
 		"message"
-			"text" "Bastion: Audiencia concluida. Haberes: <payment>."
+			"text" "Bastion: Hearing completed. Haberes: <payment>."
 	"on" "visit"
-		"dialog" "Vigil-6: Aun falta la respuesta de Armisticio. Auxilia a Custodia si elegiste testimonios separados o regresa con Enlace si elegiste la audiencia comun."
+		"dialog" "Vigil-6: Armistice's response is still missing. Help Custody if you chose separate testimonies or return to Link if you chose the common audience."
 	"npc"
 		"government" "BSG Cylon"
 		"personality" "escort" "timid"
@@ -368,10 +368,10 @@
 		"on" "destroy"
 			"set" "bsg wing cylon vector dead"
 			"clear" "bsg wing cylon vector damaged"
-			"log" `Vuelo Mnemosyne: K-17 "Vector" murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight Mnemosyne: K-17 "Vector" died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing cylon vector missing"
-			"log" `Vuelo Mnemosyne: K-17 "Vector" esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Flight Mnemosyne: K-17 "Vector" is missing/captured. The squad is waiting for news before closing his file.`
 		"on" "disable"
 			"set" "bsg wing cylon vector recovering"
 			"event" "BSG Cylon Wing vector Recovery" "5"
@@ -392,10 +392,10 @@
 		"on" "destroy"
 			"set" "bsg wing cylon vector dead"
 			"clear" "bsg wing cylon vector damaged"
-			"log" `Vuelo Mnemosyne: K-17 "Vector" murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight Mnemosyne: K-17 "Vector" died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing cylon vector missing"
-			"log" `Vuelo Mnemosyne: K-17 "Vector" esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Flight Mnemosyne: K-17 "Vector" is missing/captured. The squad is waiting for news before closing his file.`
 		"on" "disable"
 			"set" "bsg wing cylon vector recovering"
 			"event" "BSG Cylon Wing vector Recovery" "5"
@@ -415,10 +415,10 @@
 		"on" "destroy"
 			"set" "bsg wing cylon vector dead"
 			"clear" "bsg wing cylon vector damaged"
-			"log" `Vuelo Mnemosyne: K-17 "Vector" murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight Mnemosyne: K-17 "Vector" died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing cylon vector missing"
-			"log" `Vuelo Mnemosyne: K-17 "Vector" esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Flight Mnemosyne: K-17 "Vector" is missing/captured. The squad is waiting for news before closing his file.`
 		"on" "disable"
 			"set" "bsg wing cylon vector recovering"
 			"event" "BSG Cylon Wing vector Recovery" "5"
@@ -438,10 +438,10 @@
 		"on" "destroy"
 			"set" "bsg wing cylon murmur dead"
 			"clear" "bsg wing cylon murmur damaged"
-			"log" `Vuelo Mnemosyne: R-04 "Murmur" murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight Mnemosyne: R-04 "Murmur" died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing cylon murmur missing"
-			"log" `Vuelo Mnemosyne: R-04 "Murmur" esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Flight Mnemosyne: R-04 "Murmur" is missing/captured. The squadron is waiting for news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing cylon murmur recovering"
 			"event" "BSG Cylon Wing murmur Recovery" "5"
@@ -461,10 +461,10 @@
 		"on" "destroy"
 			"set" "bsg wing cylon murmur dead"
 			"clear" "bsg wing cylon murmur damaged"
-			"log" `Vuelo Mnemosyne: R-04 "Murmur" murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight Mnemosyne: R-04 "Murmur" died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing cylon murmur missing"
-			"log" `Vuelo Mnemosyne: R-04 "Murmur" esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Flight Mnemosyne: R-04 "Murmur" is missing/captured. The squadron is waiting for news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing cylon murmur recovering"
 			"event" "BSG Cylon Wing murmur Recovery" "5"
@@ -483,10 +483,10 @@
 		"on" "destroy"
 			"set" "bsg wing cylon facet dead"
 			"clear" "bsg wing cylon facet damaged"
-			"log" `Vuelo Mnemosyne: S-09 "Facet" murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight Mnemosyne: S-09 "Facet" died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing cylon facet missing"
-			"log" `Vuelo Mnemosyne: S-09 "Facet" falta/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Flight Mnemosyne: S-09 "Facet" missing/captured. Squadron awaits news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing cylon facet recovering"
 			"event" "BSG Cylon Wing facet Recovery" "5"
@@ -506,10 +506,10 @@
 		"on" "destroy"
 			"set" "bsg wing cylon ember dead"
 			"clear" "bsg wing cylon ember damaged"
-			"log" `Vuelo Mnemosyne: T-12 "Ember" murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight Mnemosyne: T-12 "Ember" died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing cylon ember missing"
-			"log" `Vuelo Mnemosyne: T-12 "Ember" desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Flight Mnemosyne: T-12 "Ember" missing/captured. The squadron awaits news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing cylon ember recovering"
 			"event" "BSG Cylon Wing ember Recovery" "5"
@@ -529,10 +529,10 @@
 		"on" "destroy"
 			"set" "bsg wing cylon ember dead"
 			"clear" "bsg wing cylon ember damaged"
-			"log" `Vuelo Mnemosyne: T-12 "Ember" murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight Mnemosyne: T-12 "Ember" died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing cylon ember missing"
-			"log" `Vuelo Mnemosyne: T-12 "Ember" desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Flight Mnemosyne: T-12 "Ember" missing/captured. The squadron awaits news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing cylon ember recovering"
 			"event" "BSG Cylon Wing ember Recovery" "5"
@@ -541,8 +541,8 @@
 			"clear" "bsg wing cylon ember damaged"
 
 "mission" "BSG Cylon 03 Assault"
-	"name" "Cylon III - Las voces de Ragnar"
-	"description" "Protege al Ragnar Strike Heavy Raider en Ragnar Belt. Destruye o captura la patrulla colonial que retiene a la cuadrilla. Regresa al Bastion."
+	"name" "Cylon III - The Voices of Ragnar"
+	"description" "Protect Ragnar Strike Heavy Raider in Ragnar Belt. Destroy or capture the colonial patrol that holds the crew. Return to Bastion."
 	"landing"
 	"non-blocking"
 	"repeat"
@@ -575,34 +575,34 @@
 		"ship" "Colonial Viper Mk VII" "Response Wing Two"
 		"on" "encounter"
 			"message"
-				"text" "Mnemosyne: Los tres contactos del informe de Ragnar han sido identificados."
+				"text" "Mnemosyne: The three contacts in Ragnar's report have been identified."
 		"on" "kill"
 			"message"
-				"text" "Mnemosyne: La unidad de servicio sigue en contacto con Bastion."
+				"text" "Mnemosyne: The service unit is still in contact with Bastion."
 	"on" "offer"
 		"conversation"
 			"scene" "scene/living_ports/scene_lv_cylon_foundry"
-			"Vigil-6: La cuadrilla de Ragnar lleva demasiado tiempo esperando respuesta. Su Heavy Raider permanece en el sector y dos unidades locales lo acompanan. La presencia de tres naves coloniales impide que el servicio se reanude. Mnemosyne debe resolver la situacion y conservar al Heavy Raider. El consejo espera tu regreso a Bastion."
-			"Murmur: Una red que no escucha a sus propias unidades no puede exigirles confianza. Ragnar espera nuestra respuesta."
+			"Vigil-6: Ragnar's crew has been waiting for a response for too long. His Heavy Raider remains in the sector and two local units accompany him. The presence of three colonial ships prevents the service from resuming. Mnemosyne must resolve the situation and keep the Heavy Raider. The council awaits your return to Bastion."
+			"Murmur: A network that does not listen to its own units cannot demand trust. Ragnar awaits our response."
 				"to" "display"
 					"has" "bsg wing cylon assigned"
 					"not" "bsg wing cylon murmur dead"
 					"not" "bsg wing cylon murmur missing"
 					"not" "bsg wing cylon murmur recovering"
 			"choice"
-				"Acepto la asignacion."
+				"I accept the assignment."
 					"accept"
-				"Volvere cuando este listo."
+				"I'll be back when I'm ready."
 					"decline"
 	"on" "complete"
 		"bsg cylon military marks" "+=" "3"
 		"payment" "225000"
 		"reputation: BSG Cylon" "+=" "3"
-		"dialog" "Vigil-6: El Heavy Raider de Ragnar ha sobrevivido. La cuadrilla puede reanudar su servicio. Foundry ha ofrecido revisar las comunicaciones de Mnemosyne para que ninguna peticion quede sin respuesta por el mismo error."
-		"log" "Cyrannus" "Servicio de Mnemosyne" "Regrese de Ragnar tras completar la asignacion y preservar la unidad de servicio. El consejo recibio el parte."
+		"dialog" "Vigil-6: Ragnar's Heavy Raider has survived. The crew can resume its service. Foundry has offered to review Mnemosyne's communications so that no petition is left unanswered by the same mistake."
+		"log" "Cyrannus" "Mnemosyne Service" "Return from Ragnar after completing the assignment and preserving the service unit. The council received the part."
 		"clear" "bsg wing cylon deployed"
 		"message"
-			"text" "Bastion: Parte de servicio recibido. Asignacion abonada: <payment>."
+			"text" "Bastion: Part of service received. Assigned: <payment>."
 	"to" "accept"
 		"not" "bsg wing cylon deployed"
 	"on" "accept"
@@ -625,10 +625,10 @@
 		"on" "destroy"
 			"set" "bsg wing cylon vector dead"
 			"clear" "bsg wing cylon vector damaged"
-			"log" `Vuelo Mnemosyne: K-17 "Vector" murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight Mnemosyne: K-17 "Vector" died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing cylon vector missing"
-			"log" `Vuelo Mnemosyne: K-17 "Vector" esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Flight Mnemosyne: K-17 "Vector" is missing/captured. The squad is waiting for news before closing his file.`
 		"on" "disable"
 			"set" "bsg wing cylon vector recovering"
 			"event" "BSG Cylon Wing vector Recovery" "5"
@@ -649,10 +649,10 @@
 		"on" "destroy"
 			"set" "bsg wing cylon vector dead"
 			"clear" "bsg wing cylon vector damaged"
-			"log" `Vuelo Mnemosyne: K-17 "Vector" murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight Mnemosyne: K-17 "Vector" died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing cylon vector missing"
-			"log" `Vuelo Mnemosyne: K-17 "Vector" esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Flight Mnemosyne: K-17 "Vector" is missing/captured. The squad is waiting for news before closing his file.`
 		"on" "disable"
 			"set" "bsg wing cylon vector recovering"
 			"event" "BSG Cylon Wing vector Recovery" "5"
@@ -672,10 +672,10 @@
 		"on" "destroy"
 			"set" "bsg wing cylon vector dead"
 			"clear" "bsg wing cylon vector damaged"
-			"log" `Vuelo Mnemosyne: K-17 "Vector" murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight Mnemosyne: K-17 "Vector" died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing cylon vector missing"
-			"log" `Vuelo Mnemosyne: K-17 "Vector" esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Flight Mnemosyne: K-17 "Vector" is missing/captured. The squad is waiting for news before closing his file.`
 		"on" "disable"
 			"set" "bsg wing cylon vector recovering"
 			"event" "BSG Cylon Wing vector Recovery" "5"
@@ -695,10 +695,10 @@
 		"on" "destroy"
 			"set" "bsg wing cylon murmur dead"
 			"clear" "bsg wing cylon murmur damaged"
-			"log" `Vuelo Mnemosyne: R-04 "Murmur" murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight Mnemosyne: R-04 "Murmur" died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing cylon murmur missing"
-			"log" `Vuelo Mnemosyne: R-04 "Murmur" esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Flight Mnemosyne: R-04 "Murmur" is missing/captured. The squadron is waiting for news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing cylon murmur recovering"
 			"event" "BSG Cylon Wing murmur Recovery" "5"
@@ -718,10 +718,10 @@
 		"on" "destroy"
 			"set" "bsg wing cylon murmur dead"
 			"clear" "bsg wing cylon murmur damaged"
-			"log" `Vuelo Mnemosyne: R-04 "Murmur" murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight Mnemosyne: R-04 "Murmur" died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing cylon murmur missing"
-			"log" `Vuelo Mnemosyne: R-04 "Murmur" esta desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Flight Mnemosyne: R-04 "Murmur" is missing/captured. The squadron is waiting for news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing cylon murmur recovering"
 			"event" "BSG Cylon Wing murmur Recovery" "5"
@@ -740,10 +740,10 @@
 		"on" "destroy"
 			"set" "bsg wing cylon facet dead"
 			"clear" "bsg wing cylon facet damaged"
-			"log" `Vuelo Mnemosyne: S-09 "Facet" murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight Mnemosyne: S-09 "Facet" died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing cylon facet missing"
-			"log" `Vuelo Mnemosyne: S-09 "Facet" falta/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Flight Mnemosyne: S-09 "Facet" missing/captured. Squadron awaits news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing cylon facet recovering"
 			"event" "BSG Cylon Wing facet Recovery" "5"
@@ -763,10 +763,10 @@
 		"on" "destroy"
 			"set" "bsg wing cylon ember dead"
 			"clear" "bsg wing cylon ember damaged"
-			"log" `Vuelo Mnemosyne: T-12 "Ember" murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight Mnemosyne: T-12 "Ember" died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing cylon ember missing"
-			"log" `Vuelo Mnemosyne: T-12 "Ember" desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Flight Mnemosyne: T-12 "Ember" missing/captured. The squadron awaits news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing cylon ember recovering"
 			"event" "BSG Cylon Wing ember Recovery" "5"
@@ -786,10 +786,10 @@
 		"on" "destroy"
 			"set" "bsg wing cylon ember dead"
 			"clear" "bsg wing cylon ember damaged"
-			"log" `Vuelo Mnemosyne: T-12 "Ember" murio en accion. El registro de vuelo permanecera abierto hasta el informe.`
+			"log" `Flight Mnemosyne: T-12 "Ember" died in action. Flight log will remain open until report.`
 		"on" "capture"
 			"set" "bsg wing cylon ember missing"
-			"log" `Vuelo Mnemosyne: T-12 "Ember" desaparecido/capturado. El escuadron espera noticias antes de cerrar su expediente.`
+			"log" `Flight Mnemosyne: T-12 "Ember" missing/captured. The squadron awaits news before closing its file.`
 		"on" "disable"
 			"set" "bsg wing cylon ember recovering"
 			"event" "BSG Cylon Wing ember Recovery" "5"
@@ -797,4 +797,4 @@
 		"on" "assist"
 			"clear" "bsg wing cylon ember damaged"
 	"on" "visit"
-		"dialog" "Vigil-6: Aun esperamos la confirmacion sobre el Heavy Raider y los tres contactos de Ragnar."
+		"dialog" "Vigil-6: We are still waiting for confirmation on the Heavy Raider and Ragnar's three contacts."

@@ -2,7 +2,7 @@
 # fleets and installations through the exposure event.
 
 government "BSG Janus Directorate"
-	"display name" "Directorio de Jano"
+	"display name" "Directory of Jano"
 	color .83 .46 .18
 	reputation
 		"player reputation" -50
@@ -27,7 +27,7 @@ ship "Cylon Spectre" "BSG JU Spectre Refit"
 		"Liquid Nitrogen Cooler" 1
 		"Biter Medium Cannon Battery" 6
 		"Anti-Missile Turret" 2
-	description "La custodia intercambio el lector integrado por un DRADIS colonial. Sacrifica la lectura de carga a cambio de identificar equipos desde mas lejos."
+	description "Custody exchanges the reader composed of a colonial DRADIS. It sacrifices load reading in exchange for identifying equipment from further away."
 
 fleet "BSG JU Sable Patrol"
 	government "BSG Janus Directorate"
@@ -130,7 +130,7 @@ event "BSG JU Public Uprising"
 		"required reputation" -100
 		bribe 0
 		remove outfitter "BSG Industrial Equipment"
-		description "La oficina militar controla los hornos y ha embargado la tienda de piezas. Las cuadrillas civiles mantienen abierto el atraque bajo un acuerdo de paso. Los transportes de socorro usan la esclusa norte."
+		description "The military office controls the furnaces and has seized the parts store. Civilian gangs keep the berth open under a passage agreement. Relief transports use the north airlock."
 	system "Cold Crucible"
 		government "BSG Janus Directorate"
 		trade "Equipment" 850
@@ -148,7 +148,7 @@ event "BSG JU Public Uprising"
 		"required reputation" -100
 		bribe 0
 		remove outfitter "BSG Industrial Equipment"
-		description "El Directorio ha ocupado la valvula principal y el almacen de piezas. La custodia civil conserva la rampa de mantenimiento y permite atraques para los transportes de servicio."
+		description "The Directory has occupied the main valve and the storage of parts. The civil guard retains the maintenance ramp and allows docking for service transports."
 	system "Vigil Narrows"
 		add fleet "BSG JU Vigil Relief" 8400
 	system "Foundry Road"
@@ -188,7 +188,7 @@ event "BSG JU Sable Recovery"
 		"required reputation" 0
 		bribe .05
 		add outfitter "BSG Industrial Equipment"
-		description "Una junta de cuadrillas y enlaces coloniales controla el atraque. El taller vende repuestos civiles. La mitad de los hornos sigue apagada y quedan dormitorios precarios en la esclusa norte."
+		description "A set of colonial gang and links controls the berth. The workshop sells civilian spare parts. Half of the furnaces are still out and there are precarious bedrooms in the north airlock."
 
 event "BSG JU Cold Recovery"
 	set "bsg janus cold recovered"
@@ -210,7 +210,7 @@ event "BSG JU Cold Recovery"
 		"required reputation" 0
 		bribe .05
 		add outfitter "BSG Industrial Equipment"
-		description "Tres operadores mantienen abierta la red de combustible. El almacen vende repuestos civiles y la mitad de las conexiones sigue aislada. Cada unidad firma por separado sus relevos."
+		description "Three operators keep the fuel network open. The warehouse sells civilian spare parts and half of the connections remain isolated. Each unit signs separately its relays."
 
 event "BSG JU Collapse"
 	set "bsg janus collapsed"
@@ -227,11 +227,11 @@ event "BSG JU Sable Reconstruction"
 	system "Sable Mill"
 		trade "Equipment" 325
 	planet "Sable Mill Anchorage"
-		description "Dos hornos nuevos abastecen a los remolcadores. La esclusa norte conserva las literas de emergencia y la junta publica que lineas siguen sin recuperar capacidad."
+		description "Two new furnaces supply tugboats. The north airlock retains emergency bunks and the public board that lines still do not recover capacity."
 
 event "BSG JU Cold Reconstruction"
 	set "bsg janus cold rebuilt"
 	system "Cold Crucible"
 		trade "Equipment" 680
 	planet "Cold Crucible Anchorage"
-		description "La red secundaria ya distribuye combustible. Las conexiones siguen bajo custodia rotativa, con trazas publicas de cada relevo. Dos depositos averiados esperan ser reemplazados."
+		description "The secondary network already distributes fuel. Connections are still in rotary custody, with public traces of each relay. Two damaged deposits await replacement."

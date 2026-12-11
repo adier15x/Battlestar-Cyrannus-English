@@ -10,7 +10,7 @@ news "BF tauron lead"
 			"Leda Quill"
 	message
 		word
-			"Tengo un vale abierto en la Bolsa de Tauron. Si alguien puede llevar una copia a Pelagos, una familia podra conservar sus filtros."
+			"I have an open voucher in Tauron's Bag. If anyone can take a copy to Pelagos, a family can keep their filters."
 
 news "BF tauron settlement"
 	location
@@ -20,10 +20,10 @@ news "BF tauron settlement"
 		has "bf tauron settlement"
 	name
 		word
-			"Boletin de la cooperativa"
+			"Cooperative newsletter"
 	message
 		word
-			"La Casa Varda ha aceptado una garantia civil. Los filtros del proximo turno ya tienen destinatario."
+			"The Varda House has accepted a civil guarantee. The filters of the next turn have already been received."
 
 news "BF tauron public"
 	location
@@ -33,10 +33,10 @@ news "BF tauron public"
 		has "bf tauron public"
 	name
 		word
-			"Registro del arbitro"
+			"Register of arbitrator"
 	message
 		word
-			"Las facturas de los mayoristas estan a disposicion del muelle. La Casa Varda presentara sus apelaciones en tierra."
+			"The bills of the wholesalers are at the disposal of the dock. Varda House will file its appeals on the ground."
 
 news "BF convoy lead"
 	location
@@ -50,7 +50,7 @@ news "BF convoy lead"
 			"Amalia Korr"
 	message
 		word
-			"Un registrador emite todavia en Alecto. Si alguien pregunta por el cuarto carguero, que venga a verme a Harvest Road."
+			"A registrar still issues in Alecto. If anyone asks about the fourth freighter, come see me on Harvest Road."
 
 news "BF convoy private"
 	location
@@ -60,10 +60,10 @@ news "BF convoy private"
 		has "bf convoy sealed"
 	name
 		word
-			"Oficina de arribos"
+			"Arrivals office"
 	message
 		word
-			"Las familias del convoy ya pueden presentar una solicitud en persona. La lista de los tres testigos queda en el archivo reservado."
+			"The families of the convoy can now file an application in person. The list of the three witnesses is in the archive reserved."
 
 news "BF convoy names"
 	location
@@ -73,10 +73,10 @@ news "BF convoy names"
 		has "bf convoy named"
 	name
 		word
-			"Oficina de arribos"
+			"Arrivals office"
 	message
 		word
-			"Los tres testigos han autorizado la lista del convoy. Las familias pueden comprobar sus propias solicitudes por escrito."
+			"All three witnesses have authorized the convoy's list, and families can verify their own written requests."
 
 news "BF vigil lead"
 	location
@@ -90,7 +90,7 @@ news "BF vigil lead"
 			"Daria Ren"
 	message
 		word
-			"Necesito una litera para las mediciones de la pista vieja de Vigil. Pregunta en Sable Mill por la que trae un metro de carpintero."
+			"I need a spare bunk for a survey of Vigil's old runway. At Sable Mill, ask for the woman with the carpenter's tape."
 
 news "BF vigil record"
 	location
@@ -100,10 +100,10 @@ news "BF vigil record"
 		has "bf vigil plaque"
 	name
 		word
-			"Registro del muelle"
+			"Pier registration"
 	message
 		word
-			"La placa nueva recoge a las cuadrillas que guiaron los aterrizajes de Vigil. Junto a cada horario figura la medicion sellada por Daria."
+			"The new plate collects the crews that guided the landings of Vigil. Next to each schedule is the measurement sealed by Daria."
 
 news "BF demeter lead"
 	location
@@ -117,7 +117,7 @@ news "BF demeter lead"
 			"Nela"
 	message
 		word
-			"Solo tengo aire para el turno de superficie. Si vas a Pelagos busco un remolcador que aguanta con un solo banco."
+			"I only have air for the surface shift. If you're going to Pelagos, I'm looking for a tugboat that can hold one bank."
 
 news "BF demeter repaired"
 	location
@@ -127,10 +127,10 @@ news "BF demeter repaired"
 		has "bf demeter pump repaired"
 	name
 		word
-			"Cooperativa de Demeter"
+			"Demeter Cooperative"
 	message
 		word
-			"El banco de repuesto ya esta conectado. La cooperativa puede volver a prestar aire a los transportes pequenos."
+			"The spare bank is already connected. The cooperative can re-allocate air to small transports."
 
 news "BF eco lead"
 	location
@@ -144,7 +144,7 @@ news "BF eco lead"
 			"Orison"
 	message
 		word
-			"Hay tres recibos incompatibles en Cold Crucible. Sus propietarios quieren que podamos leerlos en Murmur Shelf."
+			"There are three incompatible receipts at Cold Crucible. Their owners want us to be able to read them at Murmur Shelter."
 
 news "BF eco archive"
 	location
@@ -154,10 +154,10 @@ news "BF eco archive"
 		has "bf eco settlement"
 	name
 		word
-			"Mesa de revision"
+			"Review bureau"
 	message
 		word
-			"El indice de cotejos queda disponible. Las memorias originales siguen selladas y su traslado exige consentimiento."
+			"The index of checks is available. The original memories are still sealed and their transfer requires consent."
 
 news "BF eco custody"
 	location
@@ -167,10 +167,10 @@ news "BF eco custody"
 		has "bf eco public"
 	name
 		word
-			"Mesa de revision"
+			"Review bureau"
 	message
 		word
-			"La mesa ha devuelto las copias de memoria. La autorizacion comun de la Custodia se revoco."
+			"The table has returned the copies of memory. The common authorization of the Custody is revoked."
 
 news "BF node lead"
 	location
@@ -184,7 +184,7 @@ news "BF node lead"
 			"Orison"
 	message
 		word
-			"Faro-12 dejo una orden de mantenimiento sin confirmar. Busco quien pueda asistirlo en Foundry Road."
+			"Faro-12 left an unconfirmed maintenance order. I'm looking for anyone who can assist you on Foundry Road."
 
 news "BF node temporary"
 	location
@@ -194,10 +194,10 @@ news "BF node temporary"
 		has "bf node review"
 	name
 		word
-			"Foro de Cold Crucible"
+			"Cold Crucible Forum"
 	message
 		word
-			"Una frecuencia del Silo atendera las solicitudes hasta que concluya la revision del sello."
+			"A Silo frequency will meet the requests until the seal revision is completed."
 
 news "BF node two replies"
 	location
@@ -207,10 +207,10 @@ news "BF node two replies"
 		has "bf node narrow"
 	name
 		word
-			"Foro de Cold Crucible"
+			"Cold Crucible Forum"
 	message
 		word
-			"El relevo recupero su registro. A partir de hoy hacen falta dos respuestas para ejecutar una orden individual."
+			"The relay will recover your record. Starting today, two responses are needed to execute an individual order."
 
 news "BF fragments lead"
 	location
@@ -224,7 +224,7 @@ news "BF fragments lead"
 			"Quilla-17"
 	message
 		word
-			"Mi reloj registra un apagado que se atribuyo a otra unidad. Si visitas Nocturne puedo darte la posicion de la caja."
+			"My watch records a shutdown that is attributed to another unit. If you visit Night I can give you the position of the box."
 
 news "BF fragments filed"
 	location
@@ -234,10 +234,10 @@ news "BF fragments filed"
 		has "bf fragments filed"
 	name
 		word
-			"Foro de Last Lantern"
+			"Last Lantern Forum"
 	message
 		word
-			"Ya constan dos declaraciones sobre el apagado. La tercera permanece bajo custodia de su firmante."
+			"Two statements about the shutdown have already been made. The third one remains in the custody of its signatory."
 
 news "BF slag blockade"
 	location
@@ -248,10 +248,10 @@ news "BF slag blockade"
 		has "bsg evolution obsidian shortage"
 	name
 		word
-			"Control de carga"
+			"Load Control"
 	message
 		word
-			"La falta de equipo impide devolver todos los vagones. Los lotes calientes y frios tienen turnos de descarga distintos."
+			"Lack of equipment prevents returning all wagons. Hot and cold lots have different unloading shifts."
 
 news "BF slag opened"
 	location
@@ -262,10 +262,10 @@ news "BF slag opened"
 		not "bsg evolution obsidian shortage"
 	name
 		word
-			"Control de carga"
+			"Load Control"
 	message
 		word
-			"Hay una cuna de reserva operativa en Broken Halo. Admitira los equipos que no requieren mesa termica."
+			"There's an operational reserve cot in Broken Halo. Admit equipment that does not require a thermal table."
 
 news "BF lantern colonial lead"
 	location
@@ -279,7 +279,7 @@ news "BF lantern colonial lead"
 			"Iria Solan"
 	message
 		word
-			"Siete Campanas no ha respondido desde Asterion. Si puedes auxiliar un carguero, la mesa civil tiene su ultima posicion."
+			"Seven campaigns hasn't responded since Asterion. If you can help a freighter, the civilian table has its last position."
 
 news "BF lantern cylon lead"
 	location
@@ -293,7 +293,7 @@ news "BF lantern cylon lead"
 			"Iria Solan"
 	message
 		word
-			"Tengo dos recibos para un solo emisor. Si tu DRADIS puede leer equipos, ven a la oficina de Lantern."
+			"I have two receipts for a single transmitter. If your DRADIS can read equipment, come to Lantern's office."
 
 news "BF lantern civil"
 	location
@@ -303,10 +303,10 @@ news "BF lantern civil"
 		has "bf lantern civil berths"
 	name
 		word
-			"Mesa de traslado"
+			"Transfer bureau"
 	message
 		word
-			"Los cuatro primeros vecinos ya tienen alta. La siguiente camilla seguira reservada para el turno civil."
+			"The first four neighbors are already high. The next stretcher will remain reserved for the civil shift."
 
 news "BF lantern joint"
 	location
@@ -316,10 +316,10 @@ news "BF lantern joint"
 		has "bf lantern joint custody"
 	name
 		word
-			"Mesa de cotejo"
+			"Check table"
 	message
 		word
-			"El emisor tiene dos firmas. La oficina de Lantern puede comprobar el turno de Ferrum antes de abrir su corredor."
+			"The issuer has two signatures. Lantern's office can check Ferrum's turn before opening his broker."
 
 news "BF lantern local"
 	location
@@ -329,10 +329,10 @@ news "BF lantern local"
 		has "bf lantern local custody"
 	name
 		word
-			"Mesa de cotejo"
+			"Check table"
 	message
 		word
-			"Ferrum custodia el emisor y fecha los avisos. Las peticiones pueden consultarse desde Lantern."
+			"Ferrum guards the issuer and dates the notices. Petitions can be consulted from Lantern."
 
 news "BF chalk chart"
 	location
@@ -345,7 +345,7 @@ news "BF chalk chart"
 			"Capitania de Needle"
 	message
 		word
-			"Tres balizas antiguas salen de la lista de rescates. Un registro de la pista de sal permitio comprobar sus nombres."
+			"Three old beacons come out of the rescue list. A record of the salt trail allowed them to check their names."
 
 news "BF lantern window"
 	location
@@ -355,7 +355,7 @@ news "BF lantern window"
 		has "bf discovered lantern relay"
 	name
 		word
-			"Oficina de atraques"
+			"Hostage office"
 	message
 		word
-			"Los remolcadores lentos ya tienen una ventana de entrada que pueden leer desde la baliza del corredor."
+			"Slow tugs already have an input window that you can read from the corridor beacon."
