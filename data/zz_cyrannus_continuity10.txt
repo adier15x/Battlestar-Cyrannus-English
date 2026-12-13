@@ -68,7 +68,7 @@
 
 "mission" "BSG10 Colonial Hera Commission"
 	"name" "The count of every drop"
-	"description" "Scan the load of the Meridian inspection transport in Hera Threshold. Presents the inventory in Tethys Ice Anchorage. It carries a load scanner installed."
+	"description" "Use a cargo scanner on the Meridian of inspection in Hera Gateway. Deliver the cargo manifest to Tethys Ice Anchorage."
 	"landing"
 	"non-blocking"
 	"repeat"
@@ -103,7 +103,7 @@
 		"on" "scan cargo"
 			"dialog" "Meridian: Our inventory is at the disposal of the council."
 	"on" "visit"
-		"dialog" "Scan the load of the Meridian inspection transport in Hera Threshold. Presents the inventory in Tethys Ice Anchorage. It carries a load scanner installed."
+		"dialog" "Use a cargo scanner on the Meridian of inspection in Hera Gateway. Deliver the cargo manifest to Tethys Ice Anchorage."
 	"on" "complete"
 		"event" "BSG10 Colonial Hera Port Open" "0"
 		"payment" "51000"
@@ -594,7 +594,7 @@
 
 "mission" "BSG10 Cylon Ragnar Mining Alternate"
 	"name" "Inventory of the vein"
-	"description" "Scan the sampler Veta Nine in Vector Quarry and deliver two tons of titanium in Vector Quary Anchorage. It carries a load scanner."
+	"description" "Use a cargo scanner on Veta Nueve in Vector Quarry. Deliver two tons of Titanium to Vector Quarry Anchorage."
 	"job"
 	"repeat"
 	"source" "Vector Quarry Anchorage"
@@ -626,7 +626,7 @@
 		"payment" "54000"
 		"dialog" "Mneme-47: The sample and inventory match. Ragnar units receive a new reservation."
 	"on" "visit"
-		"dialog" "Scan the sampler Veta Nine in Vector Quarry and deliver two tons of titanium in Vector Quary Anchorage. It carries a load scanner."
+		"dialog" "Use a cargo scanner on Veta Nueve in Vector Quarry. Deliver two tons of Titanium to Vector Quarry Anchorage."
 
 
 "mission" "BSG10 Cylon Hera Maintenance Alternate"

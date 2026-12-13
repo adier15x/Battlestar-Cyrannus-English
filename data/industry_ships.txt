@@ -14,7 +14,7 @@
 		"drag" "100"
 		"heat dissipation" "1"
 		"cargo space" "1"
-	"description" "A large rock marked for a mineral study. Aim and use a load scanner to register your inspection signature."
+	"description" "A large rock marked for a mineral survey. Target it and use a cargo scanner to record the results."
 
 "outfitter" "BSG Industrial Equipment"
 	"Cargo Scanner"

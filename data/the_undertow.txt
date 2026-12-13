@@ -504,7 +504,7 @@
 
 "mission" "BSG Colonial Undertow 24"
 	"name" "Colonial XXIV - The Lost Century"
-	"description" "Disable and address the auxiliary retransmission shipment captured in Blackglass Drift. Bring your target records intact. Pay: 235,000 credits."
+	"description" "Disable and board the Recolector de Blackglass in Blackglass Drift. Bring its records back intact to Port Mercy. Payment: 235,000 credits."
 	"landing"
 	"non-blocking"
 	"repeat"
@@ -549,7 +549,7 @@
 		"message"
 			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "visit"
-		"dialog" "Colonial XXIV - The Lost Century: Disable and address the auxiliary retransmission shipment captured in Blackglass Drift. Bring your objective records intact. Pay: 235,000 credits."
+		"dialog" "Colonial XXIV: The Lost Century. Disable and board the Recolector de Blackglass in Blackglass Drift. Bring its records back intact to Port Mercy. Payment: 235,000 credits."
 
 "mission" "BSG Colonial Undertow 25"
 	"name" "Colonial XXV - The last light of the palimpsest"
@@ -1204,7 +1204,7 @@
 
 "mission" "BSG Cylon Undertow 24"
 	"name" "Cylon XXIV - The Lost Century"
-	"description" "Disable and address the auxiliary retransmission shipment captured in Blackglass Drift. Bring your target records intact. Pay: 235,000 credits."
+	"description" "Disable and board the Recolector de Blackglass in Blackglass Drift. Bring its records back intact to Port Mercy. Payment: 235,000 credits."
 	"landing"
 	"non-blocking"
 	"repeat"
@@ -1249,7 +1249,7 @@
 		"message"
 			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "visit"
-		"dialog" "Cylon XXIV - The Lost Century: Disable and address the auxiliary retransmission shipment captured in Blackglass Drift. Bring your objective records intact. Pay: 235,000 credits."
+		"dialog" "Cylon XXIV: The Lost Century. Disable and board the Recolector de Blackglass in Blackglass Drift. Bring its records back intact to Port Mercy. Payment: 235,000 credits."
 
 "mission" "BSG Cylon Undertow 25"
 	"name" "Cylon XXV - The Last Light of the Palimpsest"

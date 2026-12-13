@@ -1,6 +1,6 @@
 "mission" "BSG Colonial Mineral Survey"
 	"name" "Colonial Mining - Ragnar Belt Survey"
-	"description" "Scan the Survey asteroid marked on Ragnar Belt with a load scanner. Return to the base to send a miner. Payment: 20,000 credits. Merits of service: +2 in case of success."
+	"description" "Use a cargo scanner on the marked Survey Asteroid in Ragnar Belt. Return to Caprica so a miner can be dispatched. Payment: 20,000 credits. Service merits on success: +2."
 	"job"
 	"repeat"
 	"source" "Caprica (BSG)"
@@ -25,7 +25,7 @@
 		"message"
 			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "visit"
-		"dialog" "Colonial Mining - Ragnar Belt Survey: Scan the Survey asteroid marked Ragnar Belt with a load scanner. Return to base to send a miner."
+		"dialog" "Colonial Mining: Ragnar Belt Survey. Use a cargo scanner on the marked Survey Asteroid in Ragnar Belt. Return to Caprica so a miner can be dispatched."
 
 "mission" "BSG Colonial Protect Miner"
 	"name" "Colonial Mining - Defend the Extraction"
@@ -174,7 +174,7 @@
 
 "mission" "BSG Cylon Mineral Survey"
 	"name" "Cylon Mineria - Hera Threshold Survey"
-	"description" "Scan the Survey asteroid marked on Hera Threshold with a load scanner. Return to the base to send a miner. Payment: 20,000 credits. Merits of service: +2 in case of success."
+	"description" "Use a cargo scanner on the marked Survey Asteroid in Hera Gateway. Return to Cylon Bastion so a miner can be dispatched. Payment: 20,000 credits. Service merits on success: +2."
 	"job"
 	"repeat"
 	"source" "Cylon Bastion"
@@ -199,7 +199,7 @@
 		"message"
 			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "visit"
-		"dialog" "Cylon Mining - Hera Threshold Survey: Scan the Survey asteroid marked on Hera Threshold with a load scanner. Return to base to send a miner."
+		"dialog" "Cylon Mining: Hera Gateway Survey. Use a cargo scanner on the marked Survey Asteroid in Hera Gateway. Return to Cylon Bastion so a miner can be dispatched."
 
 "mission" "BSG Cylon Protect Miner"
 	"name" "Cylon Mineria - Defend the extraction"

@@ -3,7 +3,7 @@ planet "BC Forgewater Repair Dock"
 	attributes station
 	government "BSG Colonial"
 	landscape "land/space5"
-	"description" "Three berthing arms hold the escorts that arrive with mishaps. Pass freighters can refuel while the teams check their anchors."
+	"description" "Three docking arms secure damaged escorts. Passing freighters can refuel while crews inspect their moorings."
 	port
 		recharges all
 		services trading "hire crew"

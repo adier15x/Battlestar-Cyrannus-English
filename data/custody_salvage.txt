@@ -378,7 +378,7 @@
 
 "mission" "BSG Colonial Custody Exchange Personnel"
 	"name" "Exchange of Custody - Personnel"
-	"description" "Scan the Accord Medical Cutter in Armistice and land at Armistice Station to retrieve two members of the fleet. You need a load scanner, a free bunk and a prisoner for the exchange."
+	"description" "Use a cargo scanner on the Accord Medical Cutter in Armistice. Keep it alive, then land at Armistice Station to recover two fleet personnel. You need a free bunk and a prisoner for the exchange."
 	"job"
 	"non-blocking"
 	"repeat"
@@ -433,7 +433,7 @@
 		"clear" "bsg logistics colonial custody busy"
 		"bsg logistics colonial prisoners" "+=" "1"
 	"on" "visit"
-		"dialog" "Scan the Accord Medical Cutter in Armistice and land at Armistice Station to retrieve two members of the fleet. You need a load scanner, a free bunk and a prisoner for the exchange."
+		"dialog" "Use a cargo scanner on the Accord Medical Cutter in Armistice. Keep it alive, then land at Armistice Station to recover two fleet personnel. You need a free bunk and a prisoner for the exchange."
 
 "mission" "BSG Colonial Custody Proof kestrel"
 	"name" "Custody: Kestrel's proof of life"
@@ -686,7 +686,7 @@
 
 "mission" "BSG Colonial Custody Exchange Kestrel"
 	"name" "Exchange of custody - Kestrel"
-	"description" "Scan the Accord Medical Cutter in Armistice and land at Armistice Station to get Kestrel back. You need a load scanner, a free bunk and a prisoner for the exchange."
+	"description" "Use a cargo scanner on the Accord Medical Cutter in Armistice. Keep it alive, then land at Armistice Station to recover Kestrel. You need a free bunk and a prisoner for the exchange."
 	"job"
 	"non-blocking"
 	"repeat"
@@ -762,7 +762,7 @@
 		"clear" "bsg logistics colonial custody busy"
 		"bsg logistics colonial prisoners" "+=" "1"
 	"on" "visit"
-		"dialog" "Scan the Accord Medical Cutter in Armistice and land at Armistice Station to get Kestrel back. You need a load scanner, a free bunk and a prisoner for the exchange."
+		"dialog" "Use a cargo scanner on the Accord Medical Cutter in Armistice. Keep it alive, then land at Armistice Station to recover Kestrel. You need a free bunk and a prisoner for the exchange."
 
 "mission" "BSG Colonial Custody Proof patch"
 	"name" "Custody: Path's proof of life"
@@ -1015,7 +1015,7 @@
 
 "mission" "BSG Colonial Custody Exchange Patch"
 	"name" "Exchange of custody - Patch"
-	"description" "Scan the Accord Medical Cutter at Armistice and land at Armistice Station to retrieve Patch. You need a load scanner, a free bunk and a prisoner for the exchange."
+	"description" "Use a cargo scanner on the Accord Medical Cutter in Armistice. Keep it alive, then land at Armistice Station to recover Patch. You need a free bunk and a prisoner for the exchange."
 	"job"
 	"non-blocking"
 	"repeat"
@@ -1091,7 +1091,7 @@
 		"clear" "bsg logistics colonial custody busy"
 		"bsg logistics colonial prisoners" "+=" "1"
 	"on" "visit"
-		"dialog" "Scan the Accord Medical Cutter at Armistice and land at Armistice Station to retrieve Patch. You need a load scanner, a free bunk and a prisoner for the exchange."
+		"dialog" "Use a cargo scanner on the Accord Medical Cutter in Armistice. Keep it alive, then land at Armistice Station to recover Patch. You need a free bunk and a prisoner for the exchange."
 
 "mission" "BSG Colonial Custody Proof glass"
 	"name" "Custody: Glass Life Test"
@@ -1344,7 +1344,7 @@
 
 "mission" "BSG Colonial Custody Exchange Glass"
 	"name" "Exchange of custody - Glass"
-	"description" "Scan the Accord Medical Cutter at Armistice and land at Armistice Station to retrieve Glass. You need a load scanner, a free bunk and a prisoner for the exchange."
+	"description" "Use a cargo scanner on the Accord Medical Cutter in Armistice. Keep it alive, then land at Armistice Station to recover Glass. You need a free bunk and a prisoner for the exchange."
 	"job"
 	"non-blocking"
 	"repeat"
@@ -1420,7 +1420,7 @@
 		"clear" "bsg logistics colonial custody busy"
 		"bsg logistics colonial prisoners" "+=" "1"
 	"on" "visit"
-		"dialog" "Scan the Accord Medical Cutter at Armistice and land at Armistice Station to retrieve Glass. You need a load scanner, a free bunk and a prisoner for the exchange."
+		"dialog" "Use a cargo scanner on the Accord Medical Cutter in Armistice. Keep it alive, then land at Armistice Station to recover Glass. You need a free bunk and a prisoner for the exchange."
 
 "mission" "BSG Colonial Custody Proof match"
 	"name" "Custody: Match's proof of life"
@@ -1673,7 +1673,7 @@
 
 "mission" "BSG Colonial Custody Exchange Match"
 	"name" "Exchange of custody - Match"
-	"description" "Scan the Accord Medical Cutter in Armistice and land at Armistice Station to get Match back. You need a load scanner, a free bunk and a prisoner for the exchange."
+	"description" "Use a cargo scanner on the Accord Medical Cutter in Armistice. Keep it alive, then land at Armistice Station to recover Match. You need a free bunk and a prisoner for the exchange."
 	"job"
 	"non-blocking"
 	"repeat"
@@ -1749,7 +1749,7 @@
 		"clear" "bsg logistics colonial custody busy"
 		"bsg logistics colonial prisoners" "+=" "1"
 	"on" "visit"
-		"dialog" "Scan the Accord Medical Cutter in Armistice and land at Armistice Station to get Match back. You need a load scanner, a free bunk and a prisoner for the exchange."
+		"dialog" "Use a cargo scanner on the Accord Medical Cutter in Armistice. Keep it alive, then land at Armistice Station to recover Match. You need a free bunk and a prisoner for the exchange."
 
 "mission" "BSG Colonial Lost Freight Register"
 	"name" "Rescue: the names between lines"
@@ -2408,7 +2408,7 @@
 
 "mission" "BSG Cylon Custody Exchange Personnel"
 	"name" "Exchange of Custody - Personnel"
-	"description" "Scan the Accord Medical Cutter in Armistice and land at Armistice Station to retrieve two members of the fleet. You need a load scanner, a free bunk and a prisoner for the exchange."
+	"description" "Use a cargo scanner on the Accord Medical Cutter in Armistice. Keep it alive, then land at Armistice Station to recover two fleet personnel. You need a free bunk and a prisoner for the exchange."
 	"job"
 	"non-blocking"
 	"repeat"
@@ -2463,7 +2463,7 @@
 		"clear" "bsg logistics cylon custody busy"
 		"bsg logistics cylon prisoners" "+=" "1"
 	"on" "visit"
-		"dialog" "Scan the Accord Medical Cutter in Armistice and land at Armistice Station to retrieve two members of the fleet. You need a load scanner, a free bunk and a prisoner for the exchange."
+		"dialog" "Use a cargo scanner on the Accord Medical Cutter in Armistice. Keep it alive, then land at Armistice Station to recover two fleet personnel. You need a free bunk and a prisoner for the exchange."
 
 "mission" "BSG Cylon Custody Proof vector"
 	"name" "Custody: Vector Life Test"
@@ -2716,7 +2716,7 @@
 
 "mission" "BSG Cylon Custody Exchange Vector"
 	"name" "Exchange of custody - Vector"
-	"description" "Scan the Accord Medical Cutter in Armistice and land at Armistice Station to retrieve Vector. You need a load scanner, a free bunk and a prisoner for the exchange."
+	"description" "Use a cargo scanner on the Accord Medical Cutter in Armistice. Keep it alive, then land at Armistice Station to recover Vector. You need a free bunk and a prisoner for the exchange."
 	"job"
 	"non-blocking"
 	"repeat"
@@ -2792,7 +2792,7 @@
 		"clear" "bsg logistics cylon custody busy"
 		"bsg logistics cylon prisoners" "+=" "1"
 	"on" "visit"
-		"dialog" "Scan the Accord Medical Cutter in Armistice and land at Armistice Station to retrieve Vector. You need a load scanner, a free bunk and a prisoner for the exchange."
+		"dialog" "Use a cargo scanner on the Accord Medical Cutter in Armistice. Keep it alive, then land at Armistice Station to recover Vector. You need a free bunk and a prisoner for the exchange."
 
 "mission" "BSG Cylon Custody Proof murmur"
 	"name" "Custody: Murmur's proof of life"
@@ -3045,7 +3045,7 @@
 
 "mission" "BSG Cylon Custody Exchange Murmur"
 	"name" "Exchange of custody - Murmur"
-	"description" "Scan the Accord Medical Cutter in Armistice and land at Armistice Station to recover Murmur. You need a load scanner, a free bunk and a prisoner for the exchange."
+	"description" "Use a cargo scanner on the Accord Medical Cutter in Armistice. Keep it alive, then land at Armistice Station to recover Murmur. You need a free bunk and a prisoner for the exchange."
 	"job"
 	"non-blocking"
 	"repeat"
@@ -3121,7 +3121,7 @@
 		"clear" "bsg logistics cylon custody busy"
 		"bsg logistics cylon prisoners" "+=" "1"
 	"on" "visit"
-		"dialog" "Scan the Accord Medical Cutter in Armistice and land at Armistice Station to recover Murmur. You need a load scanner, a free bunk and a prisoner for the exchange."
+		"dialog" "Use a cargo scanner on the Accord Medical Cutter in Armistice. Keep it alive, then land at Armistice Station to recover Murmur. You need a free bunk and a prisoner for the exchange."
 
 "mission" "BSG Cylon Custody Proof facet"
 	"name" "Custody: Facet's proof of life"
@@ -3374,7 +3374,7 @@
 
 "mission" "BSG Cylon Custody Exchange Facet"
 	"name" "Exchange of custody - Facet"
-	"description" "Scan the Accord Medical Cutter in Armistice and land at Armistice Station to retrieve Facet. You need a load scanner, a free bunk and a prisoner for the exchange."
+	"description" "Use a cargo scanner on the Accord Medical Cutter in Armistice. Keep it alive, then land at Armistice Station to recover Facet. You need a free bunk and a prisoner for the exchange."
 	"job"
 	"non-blocking"
 	"repeat"
@@ -3450,7 +3450,7 @@
 		"clear" "bsg logistics cylon custody busy"
 		"bsg logistics cylon prisoners" "+=" "1"
 	"on" "visit"
-		"dialog" "Scan the Accord Medical Cutter in Armistice and land at Armistice Station to retrieve Facet. You need a load scanner, a free bunk and a prisoner for the exchange."
+		"dialog" "Use a cargo scanner on the Accord Medical Cutter in Armistice. Keep it alive, then land at Armistice Station to recover Facet. You need a free bunk and a prisoner for the exchange."
 
 "mission" "BSG Cylon Custody Proof ember"
 	"name" "Custody: proof of Ember's life"
@@ -3703,7 +3703,7 @@
 
 "mission" "BSG Cylon Custody Exchange Ember"
 	"name" "Exchange of custody - Ember"
-	"description" "Scan the Accord Medical Cutter in Armistice and land at Armistice Station to retrieve Ember. You need a load scanner, a free bunk and a prisoner for the exchange."
+	"description" "Use a cargo scanner on the Accord Medical Cutter in Armistice. Keep it alive, then land at Armistice Station to recover Ember. You need a free bunk and a prisoner for the exchange."
 	"job"
 	"non-blocking"
 	"repeat"
@@ -3779,7 +3779,7 @@
 		"clear" "bsg logistics cylon custody busy"
 		"bsg logistics cylon prisoners" "+=" "1"
 	"on" "visit"
-		"dialog" "Scan the Accord Medical Cutter in Armistice and land at Armistice Station to retrieve Ember. You need a load scanner, a free bunk and a prisoner for the exchange."
+		"dialog" "Use a cargo scanner on the Accord Medical Cutter in Armistice. Keep it alive, then land at Armistice Station to recover Ember. You need a free bunk and a prisoner for the exchange."
 
 "mission" "BSG Cylon Lost Freight Register"
 	"name" "Rescue: the names between lines"
