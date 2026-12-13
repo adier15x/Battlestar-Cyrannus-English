@@ -75,7 +75,7 @@
 			"Forgewater Quartermaster"
 	"message"
 		"word"
-			"The workshops await the next fuel relay. Civil freight that does not carry passengers can avoid the stretch monitored by the direct jump from tylium Steps."
+			"The workshops are waiting for the next fuel shipment. Civilian freighters without passengers can bypass the monitored stretch by jumping directly from Tylium Steps."
 
 "news" "BSG Port State obsidian_recovery"
 	"location"
@@ -116,7 +116,7 @@
 			"Ring warning"
 	"message"
 		"word"
-			"The inspectors have closed down the workshop. The emergency fuel service is still operational and the resident table receives warnings from those in need of assistance."
+			"Inspectors have closed access to the workshop. Emergency refueling is still available, and the residents' desk is taking requests for assistance."
 
 "news" "BSG Port State mercy_emergency"
 	"location"
@@ -169,7 +169,7 @@
 			"Test bench"
 	"message"
 		"word"
-			"The two tylium Steps handpieces are already in the bench. The first essay has left an uneven reading that the next refining shift can check."
+			"The two Tylium Steps handpieces are already in the bench. The first essay has left an uneven reading that the next refining shift can check."
 
 "news" "BSG Port State needle_oxygen"
 	"location"

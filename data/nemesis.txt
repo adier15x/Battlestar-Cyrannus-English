@@ -66,7 +66,7 @@
 		"dialog" "The freighter came to safety. His recorder shows that the fighter received the same authorization code as you."
 		"log" "Cyrannus" "Colonial A Ship on the Wrong Chart" "The freighter came to safety. His recorder shows that the fighter received the same authorization code as you."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "visit"
 		"dialog" "The unregistered freighter remains the priority. Check to see if he stays with you when he leaves Hera Threshold."
 
@@ -159,7 +159,7 @@
 		"dialog" "The messenger came home. His records contain the original order: both pilots were sent to destroy the same evidence."
 		"log" "Cyrannus" "Colonial A Debt in Vacuum" "The messenger came home. His records contain the original order: both pilots were sent to destroy the same evidence."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "visit"
 		"dialog" "Armistice's messenger must survive and the identified challenger must be out of combat."
 
@@ -251,7 +251,7 @@
 		"dialog" "The original orders name an unregistered place beyond Hera. The freighter was one of the many boats redirected there. The landing is still receiving arrivals."
 		"log" "Cyrannus" "Colonial The Original Order" "The original orders name an unregistered place beyond Hera. The freighter was one of the many boats redirected there. The landing is still receiving arrivals."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "visit"
 		"dialog" "Colonial XX - The original order: Meet the rival in Ragnar Belt. Challenge the liner or accept a cease-fire and defend it from the ships sent to silence them both."
 
@@ -323,7 +323,7 @@
 		"dialog" "The freighter came to safety. His recorder shows that the fighter received the same authorization code as you."
 		"log" "Cyrannus" "Cylon A Ship on the Wrong Chart" "The freighter came to safety. His recorder shows that the fighter received the same authorization code as you."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "visit"
 		"dialog" "The transport unit must leave Hera Threshold with you. Confirm your position before returning."
 
@@ -416,7 +416,7 @@
 		"dialog" "The messenger came home. His records contain the original order: both pilots were sent to destroy the same evidence."
 		"log" "Cyrannus" "Cylon A Debt in Vacuum" "The messenger came home. His records contain the original order: both pilots were sent to destroy the same evidence."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "visit"
 		"dialog" "Keep Armistice's messenger and confirm the challenger's situation before reporting."
 
@@ -508,6 +508,6 @@
 		"dialog" "The original orders name an unregistered place beyond Hera. The freighter was one of the many boats redirected there. The landing is still receiving arrivals."
 		"log" "Cyrannus" "Cylon The Original Order" "The original orders name an unregistered place beyond Hera. The freighter was one of the many boats redirected there. The landing is still receiving arrivals."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "visit"
 		"dialog" "Cylon XX - The original order: Meet the rival in Ragnar Belt. Challenge the liner or accept a cease-fire and defend it from the ships sent to silence them both."

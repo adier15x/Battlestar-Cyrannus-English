@@ -328,7 +328,7 @@
 		"dialog" "The captain of the port reads the record without asking what fleet it serves. Your lost ship was here. So were six others. So Blackglass started listening to our jump traffic."
 		"log" "Cyrannus" "Port Mercy" "I found a neutral port beyond Hera Threshold. Their records link the Blackglass to six other missing ships."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "mission" "BSG Cylon Lost Routes 21"
 	"name" "Cylon XXI - A post for the missing"
@@ -365,7 +365,7 @@
 		"dialog" "The captain of the port reads the record without asking what fleet it serves. Your lost ship was here. So were six others. So Blackglass started listening to our jump traffic."
 		"log" "Cyrannus" "Port Mercy" "I found a neutral port beyond Hera Threshold. Their records link the Blackglass to six other missing ships."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "mission" "BSG Free Berths Medical Cargo"
 	"name" "Coldwell Supply - Medicina de emergencia"
@@ -381,7 +381,7 @@
 	"on" "complete"
 		"payment" "55000"
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "mission" "BSG Free Berths Mining Escort"
 	"name" "Coldwell Watch - Escort the Prospector"
@@ -406,6 +406,6 @@
 		"payment" "115000"
 		"dialog" "The search engine docked, the docking captain removes another crew from the missing persons list."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "visit"
 		"dialog" "El prospector debe llegar contigo a Port Mercy. Su ruta pasa por Needle Crossing."

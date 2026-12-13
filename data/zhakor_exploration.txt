@@ -1,6 +1,6 @@
 mission "BSG ZK Echo Survey"
 	name "Two Minutes Apart"
-	description "He brings two technicians from Vigil Listening Post to Silent Meridian Anchorage with his reference watches."
+	description "Carry two technicians and their reference clocks from Vigil Listening Post to Silent Meridian Anchorage."
 	landing
 	non-blocking
 	repeat
@@ -161,7 +161,7 @@ mission "BSG ZK Silent Receiver"
 
 mission "BSG ZK Observer Inspection"
 	name "A Signature Without a Name"
-	description "Inspect the equipment of Coldwell's inert probe from your ship and deliver the reading at Coldwell Exchange."
+	description "Scan the outfits on the inert Coldwell probe from your ship. Take the readings to Coldwell Exchange."
 	landing
 	non-blocking
 	repeat

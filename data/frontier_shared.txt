@@ -108,7 +108,7 @@ mission "BF Lantern Cylon Verify"
 
 mission "BF Lantern Cylon Key"
 	name "Custody of the issuer"
-	description "The check table is waiting for Lantern's receipt."
+	description "Take the custody key to Ferrum Relay. The verification desk is waiting for Lantern's receipt."
 	landing
 	minor
 	repeat

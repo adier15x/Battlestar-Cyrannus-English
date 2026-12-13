@@ -74,7 +74,7 @@
 		"Colonial HD-M50 Thunderbolt Tube (Shield)" "1"
 		"BSG Medium Hull Warhead" "16"
 		"BSG Medium Shield Warhead" "16"
-	"description" "A multifunctional reconditioning that emphasizes an additional offensive station greater integrity of the hull and better management of the energy. The boat shares the design of the original hull."
+	"description" "A multirole refit with an extra offensive mount, stronger hull integrity, and improved power management. It uses the original hull design."
 	"explode" "tiny explosion" "6"
 	"explode" "small explosion" "10"
 	"explode" "medium explosion" "8"

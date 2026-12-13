@@ -1,6 +1,6 @@
 mission "BSG JU Cylon Archive"
 	name "The duplicate permit"
-	description "It transports an operator and their consent record from Ferrum to Foundry Road."
+	description "Transport an operator and her consent record from Ferrum to Foundry Road."
 	landing
 	minor
 	repeat

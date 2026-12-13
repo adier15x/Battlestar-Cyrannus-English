@@ -1,5 +1,5 @@
 "mission" "BSG Colonial Wing Existing Pilot Assignment"
-	"name" "Pilgrim Recognition Flight - Assignation"
+	"name" "Pilgrim Reconnaissance Flight - Assignation"
 	"landing"
 	"non-blocking"
 	"repeat"
@@ -90,7 +90,7 @@
 						"and"
 							"not" "bsg wing colonial match dead"
 							"not" "bsg wing colonial match missing"
-			"The waiting room is lighted, but the flight benches are empty, the ledger is on the table."
+			"The waiting room is lit, but the flight benches are empty. The ledger is still on the table."
 				"to" "display"
 					"or"
 						"has" "bsg wing colonial kestrel dead"
@@ -207,7 +207,7 @@
 			"branch" "wing_mid_patch" "wing_early_patch"
 				"has" "BSG Colonial Development 07: done"
 			"label" "wing_early_patch"
-			"Patch is adjusting the clock on top of the maintenance bench."
+			"Patch is setting the clock above the maintenance bench. It's running eleven seconds fast."
 			`"My father repaired kitchen timers. He said that if someone burned the dinner a machine had made a promise that I could not fulfill. I entered military engineering. Apparently I didn't understand the point."`
 			"goto" "wing_answer_patch"
 			"label" "wing_mid_patch"
@@ -937,7 +937,7 @@
 			"The file retains a separate recognition of this absence. Consensus does not close the file."
 			"action"
 				"log" "Flight Memorial" `K-17 "Vector"`
-					"Killed in action while assigned to Flight Mnemosyne, the flight retains this name and survival record."
+					"Killed in action while assigned to Mnemosyne Flight. The flight preserves the pilot's name and the surviving record."
 			"The formation is recalculated. The absent pattern remains empty."
 				"decline"
 
@@ -965,7 +965,7 @@
 			"The file retains a separate recognition of this absence. Consensus does not close the file."
 			"action"
 				"log" "Flight Memorial" `R-04 "Murmur"`
-					"Killed in action while assigned to Flight Mnemosyne, the flight retains this name and survival record."
+					"Killed in action while assigned to Mnemosyne Flight. The flight preserves the pilot's name and the surviving record."
 			"The formation is recalculated. The absent pattern remains empty."
 				"decline"
 
@@ -993,7 +993,7 @@
 			"The file retains a separate recognition of this absence. Consensus does not close the file."
 			"action"
 				"log" "Flight Memorial" `S-09 "Facet"`
-					"Killed in action while assigned to Flight Mnemosyne, the flight retains this name and survival record."
+					"Killed in action while assigned to Mnemosyne Flight. The flight preserves the pilot's name and the surviving record."
 			"The formation is recalculated. The absent pattern remains empty."
 				"decline"
 
@@ -1021,6 +1021,6 @@
 			"The file retains a separate recognition of this absence. Consensus does not close the file."
 			"action"
 				"log" "Flight Memorial" `T-12 "Ember"`
-					"Killed in action while assigned to Flight Mnemosyne, the flight retains this name and survival record."
+					"Killed in action while assigned to Mnemosyne Flight. The flight preserves the pilot's name and the surviving record."
 			"The formation is recalculated. The absent pattern remains empty."
 				"decline"

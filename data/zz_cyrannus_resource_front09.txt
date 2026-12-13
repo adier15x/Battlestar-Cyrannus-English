@@ -132,7 +132,7 @@
 
 "mission" "BSG09 Colonial Ragnar Freight"
 	"name" "Ragnar - Water reserve"
-	"description" "It transports 2 tons of industrial water from Forgewater Anchorage to Picon Orbital Yards with stopover in Ragnar Belt. The consortium will use the reserve to supply its route."
+	"description" "Carry 2 tons of industrial water from Forgewater Anchorage to Picon Orbital Yards, stopping in Ragnar Belt. The consortium will use the reserve to supply its route."
 	"job"
 	"repeat"
 	"source" "Forgewater Anchorage"
@@ -316,7 +316,7 @@
 
 "mission" "BSG09 Colonial Hera Freight"
 	"name" "Hera - Water reserve"
-	"description" "It transports 2 tons of industrial water from Tethys Ice Anchorage to Picon Orbital Yards with stopover in Hera Threshold. The consortium will use the reserve to supply its route."
+	"description" "Carry 2 tons of industrial water from Tethys Ice Anchorage to Picon Orbital Yards, stopping in Hera Threshold. The consortium will use the reserve to supply its route."
 	"job"
 	"repeat"
 	"source" "Tethys Ice Anchorage"

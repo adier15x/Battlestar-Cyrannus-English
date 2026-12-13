@@ -1127,7 +1127,7 @@
 		"piercing" ".15"
 		"fire effect" "BSG colonial cannon flash"
 		"hardpoint offset" "4"
-	"description" "Colonial heavy cannon for ultra-short range combats. The fire of large-caliber turrets threatens ships and line structures. Slow tracking and dispersal of projectiles reduce precision against small fighters. The perforating munition better groups the shots and crosses part of the shield. Each impact is less and the mechanism consumes more energy."
+	"description" "A Colonial heavy cannon for point-blank combat. Its large-caliber turrets threaten ships and structures on the line of battle. Slow tracking and shot spread make it less accurate against small fighters. Armor-piercing ammunition groups more tightly and bypasses part of the target's shields, at the cost of lower damage per hit and higher energy use."
 
 "outfit" "Tempest Heavy Cannon Battery"
 	"plural" "Tempest Heavy Cannon Battery Units"
@@ -1190,7 +1190,7 @@
 		"piercing" ".15"
 		"fire effect" "BSG colonial cannon flash"
 		"hardpoint offset" "4"
-	"description" "Colonial heavy cannon for short-range combats. The fire of large-caliber turrets threatens ships and line structures. Slow tracking and dispersal of projectiles reduce precision against small fighters. The perforating munition better groups the shots and crosses part of the shield. Each impact is less and the mechanism consumes more energy."
+	"description" "A Colonial heavy cannon for close-range combat. Its large-caliber turrets threaten ships and structures on the line of battle. Slow tracking and shot spread make it less accurate against small fighters. Armor-piercing ammunition groups more tightly and bypasses part of the target's shields, at the cost of lower damage per hit and higher energy use."
 
 "outfit" "Cyclone Heavy Cannon Battery"
 	"plural" "Cyclone Heavy Cannon Battery Units"
@@ -1412,7 +1412,7 @@
 		"piercing" ".15"
 		"fire effect" "BSG cylon cannon flash"
 		"hardpoint offset" "4"
-	"description" "Cylon heavy gun for ultra short range combats. The fire of large calibre turrets threatens ships and line structures. Slow tracking and dispersal of projectiles reduce precision against small fighters. The perforating munition better groups the shots and crosses part of the shield. Each impact is less and the mechanism consumes more energy."
+	"description" "A Cylon heavy cannon for point-blank combat. Its large-caliber turrets threaten ships and structures on the line of battle. Slow tracking and shot spread make it less accurate against small fighters. Armor-piercing ammunition groups more tightly and bypasses part of the target's shields, at the cost of lower damage per hit and higher energy use."
 
 "outfit" "Jugulator Heavy Cannon Battery"
 	"plural" "Jugulator Heavy Cannon Battery Units"

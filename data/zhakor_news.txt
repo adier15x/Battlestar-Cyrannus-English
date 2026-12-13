@@ -87,7 +87,7 @@ news "BSG ZK Miners Assembled"
 			"Cooperativa minera"
 	message
 		word
-			"The ore ring was lost. Gangs that arrived in barges can register at the Exchange. The cooperative dock has separated another room for those who need to spend the night."
+			"The ore ring was lost. Crews that arrived by barge can register at the Exchange. The cooperative dock has set aside another room for anyone who needs to stay overnight."
 
 news "BSG ZK Needle Restrictions"
 	location
@@ -152,7 +152,7 @@ news "BSG ZK Coldwell Repairs"
 			"Cooperativa minera"
 	message
 		word
-			"The crews have opened the airlocks of the port of mineral. At the moment there is capacity to attend to mishaps, but the machines of the workshop remain in list of repositioning."
+			"Crews have opened the ore port's airlocks. They can handle breakdowns for now, but the workshop machinery is still awaiting replacement."
 
 news "BSG ZK Public Roll"
 	location
@@ -165,7 +165,7 @@ news "BSG ZK Public Roll"
 			"Reunion bureau"
 	message
 		word
-			"The pier has published the names of the evacuees, without shelter addresses. Families can request full transfer parts at the private office."
+			"The dock has published the evacuees' names, holding back shelter addresses. Families can request the full transfer records at the private office."
 
 news "BSG ZK Sealed Roll"
 	location

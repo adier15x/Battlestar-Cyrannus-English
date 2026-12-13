@@ -1,6 +1,6 @@
 mission "BC Revived Colonial Silent Wake"
 	name "The silent trail"
-	description "Scan the load of the Threshold Resurrection Ship in Armistice. Keep the record to the Wayfarer anchorer. Payment agreed: <payment>."
+	description "Scan the cargo of the resurrection ship Threshold in Armistice. Deliver the record to Wayfarer Anchorage. Agreed payment: <payment>."
 	job
 	source "Caprica (BSG)"
 	destination "Wayfarer Anchorage"
@@ -20,7 +20,7 @@ mission "BC Revived Colonial Silent Wake"
 
 mission "BC Revived Cylon Continuity"
 	name "Transfer Window"
-	description "Pick up the Vigil at the Cylon Nexus and escort the ship of resurrection to Cylon Bastion. You must arrive with you to synchronize your cameras. Payment agreed: <payment>."
+	description "Rendezvous with Vigilia at Cylon Nexus and escort the resurrection ship to Cylon Bastion. Vigilia must arrive with you so its chambers can synchronize. Agreed payment: <payment>."
 	job
 	source "Nexus Logistics Ring"
 	destination "Cylon Bastion"
@@ -33,4 +33,4 @@ mission "BC Revived Cylon Continuity"
 		ship "Cylon Resurrection Ship" "Vigilia"
 	on complete
 		payment 165000
-		dialog "The Watch Cameras respond one after another. One of the voices repeats the last order I heard before losing his body. The Nexus transmits the current time and waits for him to recover the orientation."
+		dialog "Vigilia's chambers respond one by one. A voice repeats the last order it heard before losing its body. The Nexus transmits the current time and waits for the voice to regain its bearings."

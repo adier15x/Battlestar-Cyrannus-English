@@ -1,6 +1,6 @@
 "mission" "BSG Cylon 01 Reconnaissance"
 	"name" "Cylon I - A Trusted Custody"
-	"description" "Moved to the custodian of the archive from Bastion to Cylon Foundry. Land in the foundry and return with the custodian to Bastion."
+	"description" "Ferry the archive custodian from Bastion to Cylon Foundry. Land at the Foundry, then bring the custodian back to Bastion."
 	"landing"
 	"non-blocking"
 	"repeat"

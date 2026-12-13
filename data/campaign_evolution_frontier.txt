@@ -63,7 +63,7 @@
 			"Forgewater Workshop Bulletin"
 	"message"
 		"word"
-			"Forgewater is paying more for the tylium while waiting for the relief. Mercants can take the direct jump from tylium Steps. In Vigil Narrows the civil service has opened an emergency route."
+			"Forgewater is paying more for tylium while it waits for the relief shipment. Merchant ships can make the direct jump from Tylium Steps. Civil authorities have opened an emergency route through Vigil Narrows."
 
 "news" "BSG Evolution Obsidian Market Notice"
 	"location"
@@ -89,7 +89,7 @@
 			"Forgewater Help Desk"
 	"message"
 		"word"
-			"The families of the Guard List have already docked. The workshop has made room for the relay of the refinery. The managers of the dock can re-organise the deliveries of fuel."
+			"The families aboard Guard List have a berth. The workshop has made room for the refinery's relief crew. Dock staff can start scheduling fuel deliveries again."
 
 "news" "BSG Evolution Obsidian Shared Notice"
 	"location"
@@ -101,7 +101,7 @@
 			"Workshop verification table"
 	"message"
 		"word"
-			"The workshops published their verification of the duplicate orders of Broken Halo. Copies arrived at the free ports. The following order can be verified at both ends of the route."
+			"The workshops published their findings on the duplicate orders from Broken Halo. Copies reached the free ports. The next order can be verified at both ends of the route."
 
 "news" "BSG Evolution Obsidian Restricted Notice"
 	"location"

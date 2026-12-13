@@ -2,7 +2,7 @@
 # fleets and installations through the exposure event.
 
 government "BSG Janus Directorate"
-	"display name" "Directory of Jano"
+	"display name" "Janus Directorate"
 	color .83 .46 .18
 	reputation
 		"player reputation" -50

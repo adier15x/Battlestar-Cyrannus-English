@@ -79,7 +79,7 @@
 			"Sena Aster"
 	"message"
 		"word"
-			"A laboratory label has been replaced by a simple fabric loop from Sagitton. Sena does not explain it right away. Then she says that the crop has survived a transport without perfect cooling. Sometimes progress is not to discover something new but to get it to work where it really needs to."
+			"A laboratory label has been replaced by a simple fabric loop from Sagittaron. Sena does not explain it right away. Then she says that the crop has survived a transport without perfect cooling. Sometimes progress is not to discover something new but to get it to work where it really needs to."
 	"portrait" "portart/portrait/thumbnail_b31_sena"
 
 "news" "B31 Voice sable"
@@ -540,7 +540,7 @@
 			"Muelle de Caprica"
 	"message"
 		"word"
-			"The civil manifests are contrasted with Sagitton before grouping families in a transport. A free seat does not always amount to an assigned position."
+			"The civil manifests are contrasted with Sagittaron before grouping families in a transport. A free seat does not always amount to an assigned position."
 
 "news" "B31 Practical 1"
 	"location"
@@ -681,7 +681,7 @@
 		"has" "bsg jano colonial outcome relief"
 	"name"
 		"word"
-			"Sagitton Assembly"
+			"Sagittaron Assembly"
 	"message"
 		"word"
 			"The cooperatives published their first budget of their own. The defense of the colony continues to be coordinated with the Colonial Fleet."

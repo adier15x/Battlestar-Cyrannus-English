@@ -10,11 +10,11 @@ mission "BF Discovery Frost"
 	on offer
 		conversation
 			"Under the frost there are arrows painted on three service covers. Follow the points where a ship can see the two position lights of the relay."
-			"The last arrow is lost at the edge of the ice. From there you can see the old light of Cinder and the new Asterion in the same direction. The flight part retains the observation."
+			"The last arrow disappears at the ice's edge. From there, the old light at Cinder and the new one at Asterion line up on the same bearing. The observation goes into the flight report."
 				decline
 	on decline
 		set "bf discovered frost"
-		log "Cyrannus - Frontera" "The arrows of frost" "The last arrow is lost at the edge of the ice. From there you can see the old light of Cinder and the new Asterion in the same direction. The flight part retains the observation."
+		log "Cyrannus - Frontera" "The arrows of frost" "The last arrow disappears at the ice's edge. From there, the old light at Cinder and the new one at Asterion line up on the same bearing. The observation goes into the flight report."
 
 mission "BF Discovery Chalk"
 	name "The return mark"
@@ -46,11 +46,11 @@ mission "BF Discovery Silence"
 	on offer
 		conversation
 			"The silence of the broken deposit is interrupted every time a loaded ship passes. The echo exits from an opening at the end of the platform."
-			"There are leftover berth plates in the opening, and their serials explain a gap in Coldwell's record, where a docker had counted a catwalk as a lost hull."
+			"Spare docking plates remain in the opening. Their serial numbers explain a gap in Coldwell's records: a dockworker had counted a gangway as a missing hull."
 				decline
 	on decline
 		set "bf discovered silence"
-		log "Cyrannus - Frontera" "Under Coldwell's track" "There are leftover berth plates in the opening, and their serials explain a gap in Coldwell's record, where a docker had counted a catwalk as a lost hull."
+		log "Cyrannus - Frontera" "Under Coldwell's track" "Spare docking plates remain in the opening. Their serial numbers explain a gap in Coldwell's records: a dockworker had counted a gangway as a missing hull."
 
 mission "BF Discovery Shard"
 	name "Three strokes of workshop"
@@ -72,7 +72,7 @@ mission "BF Discovery Shard"
 
 mission "BF Discovery Lantern Relay"
 	name "A light between two shifts"
-	description "Delivers the sequence of Lantern beacon to the port office."
+	description "Deliver the Lantern beacon sequence to the port office."
 	entering
 	minor
 	repeat
@@ -96,7 +96,7 @@ mission "BF Discovery Lantern Relay"
 
 mission "BF Discovery Dark"
 	name "The echo between two bars"
-	description "Board Compas Box at Nocturne Well and take the reading to Last Lantern docking."
+	description "Board Compas Box in Nocturne Well and take its reading to the dock at Last Lantern."
 	entering
 	minor
 	repeat

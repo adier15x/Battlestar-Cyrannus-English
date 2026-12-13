@@ -46,7 +46,7 @@
 
 "mission" "BSG Trial Strike"
 	"name" "Observe - Attack Fleet Test"
-	"description" "The referees have reserved the sector. Observe from outside the combat. Land in Skirmish Control when one of the groups has fallen. If you intervene the table will cancel the round."
+	"description" "The officials have reserved the sector. Watch from outside the combat area. Land at Skirmish Control once one of the groups has been defeated. The officials will void the round if you intervene."
 	"job"
 	"repeat"
 	"source" "Skirmish Control"
@@ -139,11 +139,11 @@
 	"on" "fail"
 		"clear" "bsg test exercise active"
 	"on" "visit"
-		"dialog" "The referees have reserved the sector. Observe from outside the combat. Land in Skirmish Control when one of the groups has fallen. If you intervene the table will cancel the round."
+		"dialog" "The officials have reserved the sector. Watch from outside the combat area. Land at Skirmish Control once one of the groups has been defeated. The officials will void the round if you intervene."
 
 "mission" "BSG Trial Escort"
 	"name" "Watch: Escort fleet test"
-	"description" "The referees have reserved the sector. Observe from outside the combat. Land in Skirmish Control when one of the groups has fallen. If you intervene the table will cancel the round."
+	"description" "The officials have reserved the sector. Watch from outside the combat area. Land at Skirmish Control once one of the groups has been defeated. The officials will void the round if you intervene."
 	"job"
 	"repeat"
 	"source" "Skirmish Control"
@@ -232,7 +232,7 @@
 	"on" "fail"
 		"clear" "bsg test exercise active"
 	"on" "visit"
-		"dialog" "The referees have reserved the sector. Observe from outside the combat. Land in Skirmish Control when one of the groups has fallen. If you intervene the table will cancel the round."
+		"dialog" "The officials have reserved the sector. Watch from outside the combat area. Land at Skirmish Control once one of the groups has been defeated. The officials will void the round if you intervene."
 
 "mission" "BSG Trial Line"
 	"name" "Observe: line fleet test"
@@ -448,7 +448,7 @@
 
 "mission" "BSG Trial Advanced Strike"
 	"name" "Observe: Advanced attack fleet test"
-	"description" "The referees have reserved the sector. Observe from outside the combat. Land in Skirmish Control when one of the groups has fallen. If you intervene the table will cancel the round."
+	"description" "The officials have reserved the sector. Watch from outside the combat area. Land at Skirmish Control once one of the groups has been defeated. The officials will void the round if you intervene."
 	"job"
 	"repeat"
 	"source" "Skirmish Control"
@@ -541,11 +541,11 @@
 	"on" "fail"
 		"clear" "bsg test exercise active"
 	"on" "visit"
-		"dialog" "The referees have reserved the sector. Observe from outside the combat. Land in Skirmish Control when one of the groups has fallen. If you intervene the table will cancel the round."
+		"dialog" "The officials have reserved the sector. Watch from outside the combat area. Land at Skirmish Control once one of the groups has been defeated. The officials will void the round if you intervene."
 
 "mission" "BSG Trial Advanced Escort"
 	"name" "Observe: advanced escort fleet test"
-	"description" "The referees have reserved the sector. Observe from outside the combat. Land in Skirmish Control when one of the groups has fallen. If you intervene the table will cancel the round."
+	"description" "The officials have reserved the sector. Watch from outside the combat area. Land at Skirmish Control once one of the groups has been defeated. The officials will void the round if you intervene."
 	"job"
 	"repeat"
 	"source" "Skirmish Control"
@@ -634,7 +634,7 @@
 	"on" "fail"
 		"clear" "bsg test exercise active"
 	"on" "visit"
-		"dialog" "The referees have reserved the sector. Observe from outside the combat. Land in Skirmish Control when one of the groups has fallen. If you intervene the table will cancel the round."
+		"dialog" "The officials have reserved the sector. Watch from outside the combat area. Land at Skirmish Control once one of the groups has been defeated. The officials will void the round if you intervene."
 
 "mission" "BSG Trial Advanced Line"
 	"name" "Observe: Advanced Line Fleet Test"

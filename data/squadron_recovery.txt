@@ -28,7 +28,7 @@
 					"not" "bsg wing colonial kestrel dead"
 					"not" "bsg wing colonial kestrel missing"
 					"not" "bsg wing colonial kestrel recovering"
-			"The medical post has signed the discharge. Cover re-inserts the badge on the flight list."
+			"The medical post has signed the discharge. Cover re-inserts the badge on the flight roster."
 				"decline"
 
 "event" "BSG Colonial Wing patch Recovery"
@@ -61,7 +61,7 @@
 					"not" "bsg wing colonial patch dead"
 					"not" "bsg wing colonial patch missing"
 					"not" "bsg wing colonial patch recovering"
-			"The medical post has signed the discharge. Cover re-inserts the badge on the flight list."
+			"The medical post has signed the discharge. Cover re-inserts the badge on the flight roster."
 				"decline"
 
 "event" "BSG Colonial Wing glass Recovery"
@@ -94,7 +94,7 @@
 					"not" "bsg wing colonial glass dead"
 					"not" "bsg wing colonial glass missing"
 					"not" "bsg wing colonial glass recovering"
-			"The medical post has signed the discharge. Cover re-inserts the badge on the flight list."
+			"The medical post has signed the discharge. Cover re-inserts the badge on the flight roster."
 				"decline"
 
 "event" "BSG Colonial Wing match Recovery"
@@ -127,7 +127,7 @@
 					"not" "bsg wing colonial match dead"
 					"not" "bsg wing colonial match missing"
 					"not" "bsg wing colonial match recovering"
-			"The medical post has signed the discharge. Cover re-inserts the badge on the flight list."
+			"The medical post has signed the discharge. Cover re-inserts the badge on the flight roster."
 				"decline"
 
 "event" "BSG Cylon Wing vector Recovery"
@@ -155,7 +155,7 @@
 			"action"
 				"clear" "bsg wing cylon vector returned"
 				"clear" "bsg wing cylon vector damaged"
-			`Vector reconnects to the flight channel. "My last diagnosis used the word replaceable. Send a correction. The hull was replaceable. I was recovering."`
+			`Vector rejoins the flight channel. "My last diagnosis used the word replaceable. I sent a correction. The hull was replaceable. I was recovering."`
 				"to" "display"
 					"not" "bsg wing cylon vector dead"
 					"not" "bsg wing cylon vector missing"
@@ -188,7 +188,7 @@
 			"action"
 				"clear" "bsg wing cylon murmur returned"
 				"clear" "bsg wing cylon murmur damaged"
-			`Murmur reconnects to the flight channel. "My last diagnosis used the word replaceable. Send a correction. The hull was replaceable. I was recovering."`
+			`Murmur rejoins the flight channel. "My last diagnosis used the word replaceable. I sent a correction. The hull was replaceable. I was recovering."`
 				"to" "display"
 					"not" "bsg wing cylon murmur dead"
 					"not" "bsg wing cylon murmur missing"
@@ -221,7 +221,7 @@
 			"action"
 				"clear" "bsg wing cylon facet returned"
 				"clear" "bsg wing cylon facet damaged"
-			`Facet reconnects to the flight channel. "My last diagnosis used the word replaceable. Send a correction. The hull was replaceable. I was recovering."`
+			`Facet rejoins the flight channel. "My last diagnosis used the word replaceable. I sent a correction. The hull was replaceable. I was recovering."`
 				"to" "display"
 					"not" "bsg wing cylon facet dead"
 					"not" "bsg wing cylon facet missing"
@@ -254,7 +254,7 @@
 			"action"
 				"clear" "bsg wing cylon ember returned"
 				"clear" "bsg wing cylon ember damaged"
-			`Ember reconnects to the flight channel. "My last diagnosis used the word replaceable. Send a correction. The hull was replaceable. I was recovering."`
+			`Ember rejoins the flight channel. "My last diagnosis used the word replaceable. I sent a correction. The hull was replaceable. I was recovering."`
 				"to" "display"
 					"not" "bsg wing cylon ember dead"
 					"not" "bsg wing cylon ember missing"

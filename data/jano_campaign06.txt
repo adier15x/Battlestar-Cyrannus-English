@@ -1,6 +1,6 @@
 "mission" "BSG Jano Colonial 01"
 	"name" "The price of bread"
-	"description" "The ship must arrive with you."
+	"description" "Escort the transport Espiga to Sagittaron Grain Exchange. The ship must arrive with you."
 	"landing"
 	"non-blocking"
 	"repeat"
@@ -51,7 +51,7 @@
 	"on" "offer"
 		"conversation"
 			"Rell: Before you ask about the pilot grain transports, listen to this. My sister lives in Sagittaron. I don't need anyone to explain to me what an empty pantry costs."
-			"Sorel: Iason was the mayor of our squadron during the retreat. If you have asked Peregrine for this departure, it is because he expects more than a greeting."
+			"Sorel: Iason was our squadron quartermaster during the retreat. If he asked Peregrine for this sortie, he wants more than a greeting. Escort Espiga to his port."
 			"Rell: When you see Amara, tell her that the shipments will arrive. Tell her that this time I will not forget my promise."
 			"choice"
 				"I accept the order."
@@ -74,8 +74,8 @@
 		"clear" "bsg32 sortie active"
 		"payment" "35000"
 		"bsg colonial military marks" "+=" "2"
-		"dialog" "Amara Dain shows you a receipt dated before the Espiga came out. According to Rell's accounts the grain was already in the warehouses. Outside a line of families awaits their ratio. Amara does not ask you to arrest anyone: ask you to find out where the food ends."
-		"log" "Cyrannus" "The price of bread" "Amara Dain shows you a receipt dated before the Espiga came out. According to Rell's accounts the grain was already in the warehouses. Outside a line of families awaits their ratio. Amara does not ask you to arrest anyone: ask you to find out where the food ends."
+		"dialog" "Amara Dain shows you a receipt dated before Espiga even left. According to Rell's books, the grain was already in storage. Outside, families stand in line for their rations. Amara asks you to find out where the food is going."
+		"log" "Cyrannus" "The price of bread" "Amara Dain shows you a receipt dated before Espiga even left. According to Rell's books, the grain was already in storage. Outside, families stand in line for their rations. Amara asks you to find out where the food is going."
 
 "mission" "BSG Jano Colonial 02"
 	"name" "Turn without return"
@@ -125,7 +125,7 @@
 
 "mission" "BSG Jano Colonial 03"
 	"name" "The two-faced seal"
-	"description" "Board the abandoned Raptor Grey Seal at tylium Steps. Consult the refinery and finish at Forgewater Anchorage."
+	"description" "Board the abandoned Raptor Grey Seal at Tylium Steps. Consult the refinery and finish at Forgewater Anchorage."
 	"landing"
 	"non-blocking"
 	"repeat"
@@ -170,8 +170,8 @@
 		"clear" "bsg32 sortie active"
 		"payment" "35000"
 		"bsg colonial military marks" "+=" "2"
-		"dialog" "Iria compared the seal with an order from Picon. Jano has received payments while the docks were empty. On the last page there is a list of colonies that according to the consortium would stop obeying the government. Sagitton heads the list."
-		"log" "Cyrannus" "The two-faced seal" "Iria compared the seal with an order from Picon. Jano has received payments while the docks were empty. On the last page there is a list of colonies that according to the consortium would stop obeying the government. Sagitton heads the list."
+		"dialog" "Iria compared the seal with an order from Picon. Jano has received payments while the docks were empty. On the last page there is a list of colonies that according to the consortium would stop obeying the government. Sagittaron heads the list."
+		"log" "Cyrannus" "The two-faced seal" "Iria compared the seal with an order from Picon. Jano has received payments while the docks were empty. On the last page there is a list of colonies that according to the consortium would stop obeying the government. Sagittaron heads the list."
 
 "mission" "BSG Jano Colonial 04"
 	"name" "Janus IV - The burden of the Vigilant"
@@ -322,7 +322,7 @@
 
 "mission" "BSG Jano Colonial 06A"
 	"name" "Jano VI - A colony heard"
-	"description" "Join Alba de Sagittaron and Espiga Libre to Caprica. Both ships must arrive with you."
+	"description" "Escort both relief transports to Caprica. Alba and Espiga Libre must both arrive with you."
 	"landing"
 	"non-blocking"
 	"repeat"
@@ -350,7 +350,7 @@
 	"on" "offer"
 		"conversation"
 			"Amara: The assembly has chosen two delegations of workers and one of families. None will accept that the other will speak for her."
-			"Neris: Vigilant recognizes the authority of representatives to negotiate. If the council accepts the agreement / Sagitton will retain its own administration and continue to supply the Colonies. The enemy remains outside our borders."
+			"Neris: Vigilant recognizes the authority of representatives to negotiate. If the council accepts the agreement / Sagittaron will retain its own administration and continue to supply the Colonies. The enemy remains outside our borders."
 			"choice"
 				"I accept the order."
 					"accept"
@@ -370,8 +370,8 @@
 		"bsg colonial military marks" "+=" "3"
 		"set" "bsg jano colonial resolved"
 		"event" "BSG Jano Colonial Relief" "0"
-		"dialog" "The council recognizes Sagitton's autonomous board. Amara signs the restoration of deliveries. Rell loses his position and will appear before a court. In his file there are payments of Jano made outside the colonial space. Neris gives you the service badge of Peregrine: you have defended something more than an order."
-		"log" "Cyrannus" "Jano VI - A colony heard" "The council recognizes Sagitton's autonomous board. Amara signs the restoration of deliveries. Rell loses his position and will appear before a court. In his file there are payments of Jano made outside the colonial space. Neris gives you the service badge of Peregrine: you have defended something more than an order."
+		"dialog" "The council recognizes Sagittaron's autonomous board. Amara signs the restoration of deliveries. Rell loses his position and will appear before a court. In his file there are payments of Jano made outside the colonial space. Neris gives you the service badge of Peregrine: you have defended something more than an order."
+		"log" "Cyrannus" "Jano VI - A colony heard" "The council recognizes Sagittaron's autonomous board. Amara signs the restoration of deliveries. Rell loses his position and will appear before a court. In his file there are payments of Jano made outside the colonial space. Neris gives you the service badge of Peregrine: you have defended something more than an order."
 
 "mission" "BSG Jano Colonial 06B"
 	"name" "Jano VI - The signature of witnesses"
@@ -1093,7 +1093,7 @@
 
 
 "government" "BSG Jano Cell"
-	"display name" "Commands without registration"
+	"display name" "Unregistered Commanders"
 	"color" ".78" ".55" ".22"
 	"player reputation" "-40"
 	"attitude toward"
@@ -1103,7 +1103,7 @@
 		"BSG Red Silo Custody" "-1"
 
 "government" "BSG Sagittaron Assembly"
-	"display name" "Sagitton Board"
+	"display name" "Sagittaron Board"
 	"color" ".32" ".72" ".72"
 	"player reputation" "25"
 	"attitude toward"
@@ -1113,7 +1113,7 @@
 		"BSG Red Silo Custody" "-1"
 
 "government" "BSG Red Silo Custody"
-	"display name" "Custody of Red Silo"
+	"display name" "Red Silo Custody"
 	"color" ".75" ".40" ".65"
 	"player reputation" "25"
 	"attitude toward"

@@ -23,7 +23,7 @@
 		"dialog" "The readings confirm a deposit of tylium. Caprica Command has published a removal escort in the work bag."
 		"log" "Cyrannus" "The Tylium Run" "Confirm a tylium deposit at Ragnar Belt while the fleet was running out of fuel."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "visit"
 		"dialog" "The tylium Run I: a fuel crisis: Scan the tylium-marked reconnaissance asteroid in Ragnar Belt with a cargo scanner. Return to Caprica with readings. Pay: 35,000 credits."
 
@@ -61,7 +61,7 @@
 		"payment" "125000"
 		"dialog" "The ship of extraction survived. His shipment is on board a freighter in Ragnar Belt. He accepts the escort of the convoy in the bag of work of Caprica."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "visit"
 		"dialog" "Tylium Run II: Hold the belt: Protect the colonial miner in Ragnar Belt and eliminate the two Cylon attackers. Report to Caprica. Pay: 125,000 credits."
 
@@ -95,13 +95,13 @@
 		"dialog" "The tylium has arrived in Caprica. Additional colonial patrols can be deployed in Ragnar Belt for the next eight days."
 		"log" "Cyrannus" "The Tylium Run" "Escort the tylium freighter to Caprica. The financial shipment provided eight days of additional patrols in Ragnar Belt."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "visit"
 		"dialog" "The tylium freighter must continue with you from Ragnar Belt along the Cyrannus corridor to Caprica."
 
 "mission" "BSG Tylium Cylon Interception"
 	"name" "The tylium Run - Cut the fuel line"
-	"description" "Destroy or capture the colonial freighter tylium on the Cyrannus corridor. Return to Cylon Bastion within 12 days to obtain 165 000 credits. This convoy is a unique target."
+	"description" "Destroy or capture the Colonial tylium freighter in the Cyrannus Corridor. Return to Cylon Bastion within 12 days to receive 165,000 credits. This convoy is a one-time target."
 	"job"
 	"source" "Cylon Bastion"
 	"destination" "Cylon Bastion"
@@ -138,7 +138,7 @@
 		"dialog" "The shipment of tylium was stopped. Colonial reinforcements for Ragnar Belt have been denied."
 		"log" "Cyrannus" "The Tylium Run" "I stopped sending colonial tylium before I could handle new patrols at Ragnar Belt."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "visit"
 		"dialog" "The tylium Run - Cut the fuel line: Destroy or capture the colonial freighter tylium on the Cyrannus corridor. Return to Cylon Bastion within twelve days to obtain 165 000 credits. This convoy is a unique target."
 

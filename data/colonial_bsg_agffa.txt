@@ -494,7 +494,7 @@
 		"O3 Sublight Engine" "1"
 		"H3 Hyperspace Motivator" "1"
 		"Liquid Helium Cooler" "1"
-	"description" "Colonial escort aircraft carrier. Its armored central section holds the gun decks and a small flight wing."
+	"description" "Colonial escort carrier. Its armored central section holds the gun decks and a small flight wing."
 	"explode" "tiny explosion" "6"
 	"explode" "small explosion" "10"
 	"explode" "medium explosion" "8"
