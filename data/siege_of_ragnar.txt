@@ -534,7 +534,7 @@
 		"on" "assist"
 			"clear" "bsg wing colonial match damaged"
 	"on" "visit"
-		"dialog" "Colonial XIV - A shot in the dark: Disable and approach the command repeater in Armistice before it can retransmit the attack order. Pay: 155,000 credits."
+		"dialog" "Colonial XIV: A Shot in the Dark. Disable and board the Command Repeater in Armistice before it can retransmit the attack order. Payment: 155,000 credits."
 
 "mission" "BSG Colonial Siege 15"
 	"name" "Colonial XV - The siege of Ragnar"
@@ -1592,7 +1592,7 @@
 		"on" "assist"
 			"clear" "bsg wing cylon ember damaged"
 	"on" "visit"
-		"dialog" "Cylon XIV - A shot in the dark: Deactivate and board the command repeater in Armistice before you can retransmit the attack order. Pay: 155,000 credits."
+		"dialog" "Cylon XIV: A Shot in the Dark. Disable and board the Command Repeater in Armistice before it can retransmit the attack order. Payment: 155,000 credits."
 
 "mission" "BSG Cylon Siege 15"
 	"name" "Cylon XV - The siege of Ragnar"
