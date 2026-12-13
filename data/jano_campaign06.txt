@@ -462,7 +462,7 @@
 
 "mission" "BSG Jano Cylon 01"
 	"name" "A Memory Without an Author"
-	"description" "Address the Silence-17 link at Ferrum Relay and present your records on Foundry Road Anchorage."
+	"description" "Board Silence-17 in Ferrum Relay and deliver its records to Foundry Road Anchorage."
 	"landing"
 	"non-blocking"
 	"repeat"

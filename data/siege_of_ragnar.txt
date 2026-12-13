@@ -289,7 +289,7 @@
 
 "mission" "BSG Colonial Siege 14"
 	"name" "Colonial XIV - A shot in the dark"
-	"description" "Disable and approach the command repeater in Armistice before you can retransmit the attack order. Pay: 155,000 credits."
+	"description" "Disable and board the Command Repeater in Armistice before it can retransmit the attack order. Payment: 155,000 credits."
 	"landing"
 	"non-blocking"
 	"repeat"
@@ -306,7 +306,7 @@
 		"conversation"
 			"scene" "scene/living_ports/scene_lv_colonial_command"
 			"The order of attack is already signed, the repeater will make it sound like it's coming from a captain who trusts the blockade."
-			"Get on board the repeater and cut his transmission key. Leave it intact until you have the key. If you already tracked the relay quietly you know where to approach."
+			"Board the Command Repeater and recover its transmission key. Leave the ship intact until you have the key. If you tracked the relay without being detected, you already know where to approach it."
 			`Patch: "I'll make one last pass on deck. If you change the meeting point, let me know before you take off."`
 				"to" "display"
 					"has" "bsg wing colonial assigned"
@@ -534,7 +534,7 @@
 		"on" "assist"
 			"clear" "bsg wing colonial match damaged"
 	"on" "visit"
-		"dialog" "Colonial XIV - A shot in the dark: Disable and approach the command repeater in Armistice before it can retransmit the attack order. Pay: 155,000 credits."
+		"dialog" "Colonial XIV: A Shot in the Dark. Disable and board the Command Repeater in Armistice before it can retransmit the attack order. Payment: 155,000 credits."
 
 "mission" "BSG Colonial Siege 15"
 	"name" "Colonial XV - The siege of Ragnar"
@@ -1347,7 +1347,7 @@
 
 "mission" "BSG Cylon Siege 14"
 	"name" "Cylon XIV - A shot in the dark"
-	"description" "Disable and approach the command repeater in Armistice before you can retransmit the attack order. Pay: 155,000 credits."
+	"description" "Disable and board the Command Repeater in Armistice before it can retransmit the attack order. Payment: 155,000 credits."
 	"landing"
 	"non-blocking"
 	"repeat"
@@ -1364,7 +1364,7 @@
 		"conversation"
 			"scene" "scene/living_ports/scene_lv_cylon_foundry"
 			"The order of attack is already signed, the repeater will make it sound like it's coming from a captain who trusts the blockade."
-			"Get on board the repeater and cut his transmission key. Leave it intact until you have the key. If you already tracked the relay quietly you know where to approach."
+			"Board the Command Repeater and recover its transmission key. Leave the ship intact until you have the key. If you tracked the relay without being detected, you already know where to approach it."
 			`Murmur: "I keep your frequency. If you change the order wait for my answer before breaking the formation."`
 				"to" "display"
 					"has" "bsg wing cylon assigned"
@@ -1592,7 +1592,7 @@
 		"on" "assist"
 			"clear" "bsg wing cylon ember damaged"
 	"on" "visit"
-		"dialog" "Cylon XIV - A shot in the dark: Deactivate and board the command repeater in Armistice before you can retransmit the attack order. Pay: 155,000 credits."
+		"dialog" "Cylon XIV: A Shot in the Dark. Disable and board the Command Repeater in Armistice before it can retransmit the attack order. Payment: 155,000 credits."
 
 "mission" "BSG Cylon Siege 15"
 	"name" "Cylon XV - The siege of Ragnar"

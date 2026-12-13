@@ -1,13 +1,13 @@
 mission "BSG JU Colonial Contracts"
 	name "The accounts of the furnace"
-	description "Scan the cargo holds of Sable's Cartular and take a copy of the manifest to Alecto."
+	description "Scan the cargo hold of Sable's Cartular in Sable Mill, then take a copy of the manifest to Alecto Fields Anchorage."
 	landing
 	minor
 	repeat
 	source "Vigil Listening Post"
 	destination "Alecto Fields Anchorage"
 	clearance
-	blocked "Install a load scanner before accepting in Vigil Listening Post."
+	blocked "Install a cargo scanner before accepting this assignment at Vigil Listening Post."
 	to offer
 		has "bsg start colonial"
 		not "bsg start test"
@@ -25,10 +25,10 @@ mission "BSG JU Colonial Contracts"
 		ship "BSG Colonial Bulk Freighter" "Sable's Cartular"
 		on "scan cargo"
 			message
-				text "Sable's letterbox: The invoice box is shown in a spare parts batch. Reading is enough."
+				text "Sable's Cartular: The invoice box is listed in a shipment of spare parts. The scan is enough."
 	on offer
 		conversation
-			"Amara: The Cartel carries the inventory of the committed lots. Read your cellar without boarding it. If your inspectors deliver the receipt, families can claim the boxes that were diverted."
+			"Amara: Sable's Cartular is carrying the inventory of the compromised shipments. Scan its cargo hold without boarding it. If its inspectors provide the receipt, families can claim the diverted crates."
 			choice
 				"I accept the operation."
 					accept
@@ -70,7 +70,7 @@ mission "BSG JU Cylon Counterfeit"
 				text "Murmur: We identified two manufacturing records. Keep that result."
 	on offer
 		conversation
-			"Eir-3: The colonial shipyard claims to have recycled a fleet emitter. Custody has seen it transmitting from a Cylon hull. Scans the equipment and identifies its manufacturing firm."
+			"Eir-3: The Colonial shipyard claims it recycled a fleet transmitter. Custody detected it transmitting from a Cylon hull. Scan the ship's outfits and identify the transmitter's manufacturing signature."
 			choice
 				"I accept the operation."
 					accept

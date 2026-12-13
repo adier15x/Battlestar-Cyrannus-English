@@ -394,7 +394,7 @@
 
 "mission" "BSG Colonial Front 3"
 	"name" "Colonial Front 3: Take the Command Deck"
-	"description" "Disable and address the command invitation in Cinder Gate. Return to the base with your authentication keys. Payment: 210,000 credits."
+	"description" "Disable and board the Dock Control Tender in Cinder Gate. Bring its authentication keys back to Caprica. Payment: 210,000 credits."
 	"landing"
 	"non-blocking"
 	"repeat"
@@ -410,7 +410,7 @@
 	"on" "offer"
 		"conversation"
 			"scene" "scene/living_ports/scene_lv_colonial_command"
-			"We can put a fleet on the docks. That doesn't tell batteries who to shoot. The command invitation can."
+			"We can put a fleet on the docks. The batteries still need targeting orders. Those come from the Dock Control Tender."
 			"Disable the ship and board it. The port crews are listening. Give them a reason to believe they'll still have a dock when this is over."
 			"choice"
 				"Take the task."
@@ -438,7 +438,7 @@
 		"message"
 			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "visit"
-		"dialog" "Colonial Front 3: Take command deck: Disable and address the command invitation in Cinder Gate. Return to base with your authentication keys."
+		"dialog" "Colonial Front 3: Take the Command Deck. Disable and board the Dock Control Tender in Cinder Gate. Bring its authentication keys back to Caprica."
 
 "mission" "BSG Colonial Front 4"
 	"name" "Colonial Front 4 - What we have"
@@ -1093,7 +1093,7 @@
 
 "mission" "BSG Cylon Front 3"
 	"name" "Cylon Front 3: Take command platform"
-	"description" "Disable and address the command invitation in Vigil Narrows. Return to the base with your authentication keys. Payment: 210,000 credits."
+	"description" "Disable and board the Dock Control Tender in Vigil Narrows. Bring its authentication keys back to Cylon Bastion. Payment: 210,000 credits."
 	"landing"
 	"non-blocking"
 	"repeat"
@@ -1109,7 +1109,7 @@
 	"on" "offer"
 		"conversation"
 			"scene" "scene/living_ports/scene_lv_cylon_foundry"
-			"We can put a fleet on the docks. That doesn't tell batteries who to shoot. The command invitation can."
+			"We can put a fleet on the docks. The batteries still need targeting orders. Those come from the Dock Control Tender."
 			"Disable the ship and board it. The port crews are listening. Give them a reason to believe they'll still have a dock when this is over."
 			"choice"
 				"Take the task."
@@ -1137,7 +1137,7 @@
 		"message"
 			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "visit"
-		"dialog" "Cylon Front 3: Take the command platform: Disable and address the command invitation in Vigil Narrows. Return to the base with your authentication keys."
+		"dialog" "Cylon Front 3: Take the Command Platform. Disable and board the Dock Control Tender in Vigil Narrows. Bring its authentication keys back to Cylon Bastion."
 
 "mission" "BSG Cylon Front 4"
 	"name" "Cylon Front 4 - What we have"

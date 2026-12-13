@@ -782,7 +782,7 @@
 
 "mission" "BSG Colonial Deadlock Escort Tender"
 	"name" "Logistica Colonial - Escorta invitation to tender"
-	"description" "Protects the service invitation in Armistice and eliminates rescue assailants. The invitation is a mandatory survivor. Your escort is expendable. Return to Caprica to obtain 155 000 credits and 6 service marks."
+	"description" "Keep the Route Tender alive in Armistice and destroy or capture the Salvage Interceptor and Salvage Cutter. The escort can be lost. Return to Caprica for 155,000 credits and 6 service marks."
 	"job"
 	"repeat"
 	"source" "Caprica (BSG)"
@@ -843,9 +843,9 @@
 		"message"
 			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "fail"
-		"dialog" "He lost the bidding service."
+		"dialog" "The Route Tender was lost. No reward will be paid."
 	"on" "visit"
-		"dialog" "Logistica Colonial - Escorta invitation: Protects the service invitation in Armistice and eliminates rescue assailants. The invitation is a mandatory survivor. Your escort is expendable. Return to Caprica to obtain 155 000 credits and 6 service marks."
+		"dialog" "Colonial Logistics: Escort the Route Tender. Keep the Route Tender alive in Armistice and destroy or capture the Salvage Interceptor and Salvage Cutter. The escort can be lost. Return to Caprica for 155,000 credits and 6 service marks."
 
 "mission" "BSG Colonial Deadlock Raid Tender"
 	"name" "Logistica Colonial - Incursion invitation"
@@ -1212,7 +1212,7 @@
 
 "mission" "BSG Cylon Deadlock Escort Tender"
 	"name" "Cylon Logistica - Accompanying invitation"
-	"description" "Protects the service invitation in Armistice and eliminates rescue assailants. The invitation is a mandatory survivor. Your escort is expendable. Return to Cylon Bastion to obtain 155 000 credits and 6 service marks."
+	"description" "Keep the Route Tender alive in Armistice and destroy or capture the Salvage Interceptor and Salvage Cutter. The escort can be lost. Return to Cylon Bastion for 155,000 credits and 6 service marks."
 	"job"
 	"repeat"
 	"source" "Cylon Bastion"
@@ -1273,9 +1273,9 @@
 		"message"
 			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "fail"
-		"dialog" "He lost the bidding service."
+		"dialog" "The Route Tender was lost. No reward will be paid."
 	"on" "visit"
-		"dialog" "Cylon Logistica - Accompanying invitation: Protects the service invitation in Armistice and eliminates rescue assailants. The invitation is a mandatory survivor. Your escort is expendable. Return to Cylon Bastion to obtain 155 000 credits and 6 service marks."
+		"dialog" "Cylon Logistics: Escort the Route Tender. Keep the Route Tender alive in Armistice and destroy or capture the Salvage Interceptor and Salvage Cutter. The escort can be lost. Return to Cylon Bastion for 155,000 credits and 6 service marks."
 
 "mission" "BSG Cylon Deadlock Raid Tender"
 	"name" "Cylon Logistica - Incursion invitation"

@@ -22,7 +22,7 @@
 	"astromechsocket capacity" "-1"
 	"astromech capacity" "1"
 	"unplunderable" "1"
-	"description" "The astromecanic plug or astromechanical slot is a component of spaceships in which an astromekanic droid can be loaded."
+	"description" "An astromech socket is a spacecraft component that accommodates an astromech droid."
 
 "outfit" "B2 Sublight Engine"
 	"category" "Engines"
