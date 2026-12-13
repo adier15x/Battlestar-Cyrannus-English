@@ -59,7 +59,7 @@
 	"final explode" "final explosion small"
 	"display name" "Colonial Raptor - Command/reconnaissance"
 	"plural" "Colonial Raptor - Squadron Units"
-	"description" "The Raptor goes out with a second person next to the pilot. From the dorsal post covers the return of a patrol and carries the link when the rest of the wing is silent."
+	"description" "The Raptor flies with a second crew member alongside the pilot. From the dorsal station, that crew member covers the patrol's return and keeps the tactical link open when the rest of the wing goes silent."
 
 "ship" "BSG33 Colonial Command Advanced Flight"
 	"swizzle" "0"
@@ -135,7 +135,7 @@
 	"final explode" "final explosion small"
 	"display name" "Colonial Raptor (Advanced) - Command/reconnaissance"
 	"plural" "Colonial Raptor (Advanced) - Squadron Units"
-	"description" "The Raptor leaves with a second person next to the pilot. From the dorsal post covers the return of a patrol and carries the link when the rest of the wing is silent. Reconditioning extends the reactor reserve for prolonged exits."
+	"description" "The Raptor flies with a second crew member alongside the pilot. From the dorsal station, that crew member covers the patrol's return and keeps the tactical link open when the rest of the wing goes silent. The refit boosts reactor reserves for longer sorties."
 
 "ship" "BSG33 Colonial Assault Flight"
 	"sprite" "ship/bsg_user_rhino"
@@ -319,7 +319,7 @@
 	"final explode" "final explosion small"
 	"display name" "Cylon Heavy Raider - Command/reconnaissance"
 	"plural" "Cylon Heavy Raider - Squadron Units"
-	"description" "Cylon Squad Unit. reconnaissance/scanners and link support. Your crew maintains the tactical link and checks contacts."
+	"description" "A Cylon squadron craft with reconnaissance scanners and communications support. Its crew maintains the tactical link and verifies contacts."
 
 "ship" "BSG33 Cylon Command Advanced Flight"
 	"swizzle" "0"
@@ -395,7 +395,7 @@
 	"final explode" "final explosion small"
 	"display name" "Cylon Heavy Raider (Advanced) - Command/reconnaissance"
 	"plural" "Cylon Heavy Raider (Advanced) - Squadron Units"
-	"description" "Cylon Squad Unit. reconnaissance/scanners and link support. Your crew maintains the tactical link and checks contacts."
+	"description" "A Cylon squadron craft with reconnaissance scanners and communications support. Its crew maintains the tactical link and verifies contacts."
 
 "ship" "BSG33 Cylon Assault Flight"
 	"sprite" "ship/bsg_user_marauder"

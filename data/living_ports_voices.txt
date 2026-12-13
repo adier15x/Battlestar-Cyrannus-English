@@ -8,7 +8,7 @@
 			"Mara Ellison"
 	"message"
 		"word"
-			"The captains usually deliver the manifest before they greet. I want to know first if there is anyone waiting on the surface. That doesn't always come out in the manifest."
+			"Captains usually hand over the manifest before they say hello. The first thing I want to know is whether anybody's still waiting on the surface. That doesn't always make it onto the manifest."
 	"portrait" "portart/portrait/mara"
 
 "news" "BSG Port Voice tarek_cadets"
@@ -138,7 +138,7 @@
 			"Jonas"
 	"message"
 		"word"
-			"Stop timing the hose when a tugboat came in with air and no fuel. Since then I count how many ships we can pull out of the next jam."
+			"I stopped timing the fuel hose after a tug came in with air to spare and no fuel. Now I count how many ships we can get out of the next jam."
 	"portrait" "portart/portrait/thumbnail_b31_jonas"
 
 "news" "BSG Port Voice ada_samples"

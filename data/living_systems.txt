@@ -101,14 +101,14 @@
 	"add" "outfitter" "BSG Colonial Electronic Systems"
 
 "planet" "BSG Drydock Moon"
-	"display name" "Dry dike moon"
+	"display name" "Drydock Moon"
 	"landscape" "land/geonosis"
 	"description" "From this moon the movements of the Picon hulls were calibrated. The stakes are seen even on the edge of the crater, outside of all towing routes."
 
 "planet" "Sagittaron Grain Exchange"
 	"government" "BSG Colonial"
 	"landscape" "land/lothal"
-	"description" "Refrigerated grain cellars occupy most of the berth ring. The crews of the merchants discuss the prices of the harvests while empty medical containers await the next ferry."
+	"description" "Refrigerated grain holds occupy most of the berth ring. The crews of the merchants discuss the prices of the harvests while empty medical containers await the next ferry."
 	"port"
 		"recharges" "all"
 		"services" "trading" "hire crew" "job board" "offers missions"
@@ -129,7 +129,7 @@
 	"add" "outfitter" "BSG Colonial Missile Arsenal"
 
 "planet" "BSG Harvest Moon"
-	"display name" "Harvest moon"
+	"display name" "Harvest Moon"
 	"landscape" "land/hoth"
 	"description" "The surveyors of Sagitta did measure the light of their first greenhouses here. The dry platform still retains an antenna, but has no staff or services."
 
@@ -155,7 +155,7 @@
 	"add" "outfitter" "BSG Colonial Missile Arsenal"
 
 "planet" "BSG Cyrannus Ash"
-	"display name" "Cyrannus ash"
+	"display name" "Cyrannus Ash"
 	"landscape" "land/geonosis"
 	"description" "The rocks of the corridor cover an ancient beacon. There is a firm surface to land away from the stakes, with the last empty deposit."
 
@@ -254,7 +254,7 @@
 	"add" "outfitter" "BSG Cylon Missile Arsenal"
 
 "planet" "BSG Armistice White"
-	"display name" "Armistice White"
+	"display name" "White Armistice"
 	"landscape" "land/hoth"
 	"description" "What remains of the old observation post marks the two faces of an ice strip. None of the controls keeps a turn on the surface."
 
@@ -336,7 +336,7 @@
 	"add" "outfitter" "BSG Cylon Missile Arsenal"
 
 "planet" "BSG Nexus Umbra"
-	"display name" "Nexus Threshold"
+	"display name" "Nexus Umbra"
 	"landscape" "land/geonosis"
 	"description" "Passive reflectors return the signals of the Nexus. The last maintenance team withdraws its batteries and leaves free a inspection platform."
 
@@ -363,7 +363,7 @@
 	"add" "outfitter" "BSG Cylon Missile Arsenal"
 
 "planet" "BSG Foundry Shard"
-	"display name" "Fragment of foundry"
+	"display name" "Foundry Shard"
 	"landscape" "land/geonosis"
 	"description" "The moon cut the test field of the Foundry. The technicians left two supports to measure vibration in the ground, with sealed sockets."
 
@@ -383,7 +383,7 @@
 	"add" "outfitter" "BSG Cylon Missile Arsenal"
 
 "planet" "BSG Cinder Frost"
-	"display name" "Ash frost"
+	"display name" "Ash Frost"
 	"landscape" "land/hoth"
 	"description" "The old shifts in the deposit took measurements of the ice before laying a beacon. The cable was removed when the platform was used in orbit."
 
@@ -422,7 +422,7 @@
 	"outfitter" "BSG Industrial Equipment"
 
 "planet" "BSG Needle Chalk"
-	"display name" "Needle hoop"
+	"display name" "Needle Chalk"
 	"landscape" "land/geonosis"
 	"description" "The white ridges are seen from the exit of the crossing. Trailer crews take them as reference; the surface does not store fuel."
 
@@ -463,7 +463,7 @@
 	"outfitter" "BSG Industrial Equipment"
 
 "planet" "BSG Coldwell Silence"
-	"display name" "Coldwell's silence"
+	"display name" "Coldwell's Silence"
 	"landscape" "land/hoth"
 	"description" "A group of prospectors left marks next to the ice trawls. Their tilt is moved to the exchange port and the well remains closed."
 
@@ -483,12 +483,12 @@
 	"outfitter" "BSG Industrial Equipment"
 
 "planet" "BSG Blackglass Rime"
-	"display name" "Black crystal frost"
+	"display name" "Blackglass Frost"
 	"landscape" "land/hoth"
 	"description" "The old relay was looking towards Coldwell. There are only antenna bases and ice that covers the inspection track."
 
 "planet" "BSG Ledger Moon"
-	"display name" "Moon of the general ledger"
+	"display name" "Ledger Moon"
 	"landscape" "land/geonosis"
 	"description" "The row of pits where the instruments were lined up is preserved before transmitting to the archive. No one has claimed the work of those surveyors."
 

@@ -13,7 +13,7 @@
 			"Civil Service Network"
 	"message"
 		"word"
-			"The terminals of Vigil Narrows and Cyrannus Corridor maintain civil services. Check the loading and assistance schedules before continuing the trip."
+			"Vigil Narrows and the Cyrannus Corridor still offer civilian services. Check cargo and assistance schedules before continuing your trip."
 
 "news" "LW06 BSG Colonial Lines Shift 2"
 	"location"
@@ -62,7 +62,7 @@
 			"Civil Service Network"
 	"message"
 		"word"
-			"Ragnar operators maintain attendance and transportation shifts. Crews can consult the services available in the warehouse and the anchorage."
+			"Ragnar's operators maintain assistance and transport shifts. Crews can check which services are available at the depot and the anchorage."
 
 "news" "LW06 BSG Colonial Lines Shift 5"
 	"location"

@@ -7,7 +7,7 @@
 	"on" "offer"
 		"conversation"
 			"scene" "scene/living_ports/scene_lv_colonial_command"
-			"The Operations Officer checks your transponder. The contract retains the two signatures: Tauron Raider and Tauron Escort. An immobilized ship is not a confirmed discharge. If the coordinates of your order have become obsolete I can file it without sanction and issue a new one. I cannot grant casualties that the record does not retain."
+			"The operations officer checks your transponder. The contract still lists two signatures: Tauron Raider and Tauron Escort. A disabled ship doesn't count as a confirmed kill. If your orders list obsolete coordinates, I can file them without penalty and issue new ones. I can't credit kills that aren't in the record."
 			"choice"
 				"Reissue the order. I agree to repeat the two objectives."
 					"accept"

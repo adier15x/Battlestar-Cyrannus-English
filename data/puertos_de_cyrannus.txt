@@ -1,5 +1,5 @@
 planet "BC Forgewater Repair Dock"
-	"display name" "Forgewater Carrey Dike"
+	"display name" "Forgewater Repair Dock"
 	attributes station
 	government "BSG Colonial"
 	landscape "land/space5"
@@ -11,7 +11,7 @@ planet "BC Forgewater Repair Dock"
 		"description" "At the workshop counter a mechanic distributes the spare gaskets according to the convoys' departure order."
 
 planet "BC Obsidian Separation Plant"
-	"display name" "Obsidian separation plant"
+	"display name" "Obsidian Separation Plant"
 	attributes station
 	government "BSG Cylon"
 	landscape "land/space2"

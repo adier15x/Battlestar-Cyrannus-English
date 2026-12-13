@@ -793,7 +793,7 @@
 	"on" "complete"
 		"payment" "32000"
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "mission" "BSG Contrato Escolta"
 	"name" "Colonial Escort - The Virgon freighter"
@@ -817,6 +817,6 @@
 	"on" "complete"
 		"payment" "110000"
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "visit"
 		"dialog" "The civil freighter must arrive with you to Caprica. Check his position during the stopover in Virgon."

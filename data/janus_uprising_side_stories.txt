@@ -1,6 +1,6 @@
 mission "BSG JU Colonial Contracts"
 	name "The accounts of the furnace"
-	description "Scan the Sable Cartulario winery and take a copy of the manifesto to Alecto."
+	description "Scan the cargo holds of Sable's Cartular and take a copy of the manifest to Alecto."
 	landing
 	minor
 	repeat
@@ -42,7 +42,7 @@ mission "BSG JU Colonial Contracts"
 
 mission "BSG JU Cylon Counterfeit"
 	name "An issuer of two workshops"
-	description "Scan the equipment of the connection Empalme in Cold Crucible and deliver the reading to Murmur Shelter."
+	description "Use your outfit scanner on the liaison ship Empalme in Cold Crucible, then take the readings to Murmur Shelf."
 	landing
 	minor
 	repeat
@@ -84,7 +84,7 @@ mission "BSG JU Cylon Counterfeit"
 
 mission "BSG JU Colonial Silence"
 	name "A pulse out of turn"
-	description "Pass Tethys Ice and keep the pulse without an indication for the cartography table."
+	description "Pass through Tethys Ice and save the unidentified pulse for the charting team."
 	landing
 	minor
 	repeat

@@ -345,14 +345,14 @@
 		"description" "Workers label the tested bombs before the direct jump to Forgewater is opened. Vigil's relay has its own list."
 		"description" "The pressure personnel return the stained sheets to the exit turn. A carrier labels the relief bags before loading the next batch."
 		"description" "Tylium freighters use the direct jump to Forgewater. The shuttles passing through Vigil Narrows are recorded separately at the relay table."
-		"description" "The manager has separated the pumps from the assist boxes. Shuttles with passengers can cross through the short sleeve."
+		"description" "The supervisor has separated the pumps from the aid crates. Passenger shuttles can take the short passage."
 			"to" "display"
 				"has" "bsg undertow invasion active"
 	"required reputation" "0"
 	"bribe" "0.05"
 	"security" "0.5"
 	"outfitter" "BSG Industrial Equipment"
-	"description" "The tylium Steps ring separates fuel into successive pressure sections. Residential blocks take advantage of some of the excess heat. Forgewater depends on short relays so that its dam can work between convoys."
+	"description" "The Tylium Steps ring separates fuel into successive pressure sections. Residential blocks take advantage of some of the excess heat. Forgewater depends on short relays so that its dam can work between convoys."
 
 "planet" "Forgewater Anchorage"
 	"government" "BSG Colonial"
@@ -392,7 +392,7 @@
 	"bribe" "0.05"
 	"security" "0.5"
 	"outfitter" "BSG Industrial Equipment"
-	"description" "Forgewater cranes were installed to move hulls between dikes that belonged to different workshops. Turns continue to depend on the same loading bridge. tylium Steps supplies benches and Asterion calibrates inspection equipment."
+	"description" "Forgewater cranes were installed to move hulls between dikes that belonged to different workshops. Turns continue to depend on the same loading bridge. Tylium Steps supplies benches and Asterion calibrates inspection equipment."
 
 "planet" "Asterion Rim Anchorage"
 	"government" "BSG Colonial"
@@ -593,7 +593,7 @@
 		"recharges" "all"
 		"services" "all"
 		"news"
-		"description" "The transport guides arrive at the control table before the coils. Each workshop unit signs its individual tolerance."
+		"description" "The shipping manifests reach the control desk before the coils. Each workshop unit signs off on its own tolerances."
 		"description" "The inspectors fit one piece of each batch into a test frame. Carriers wait next to the frames marked for Ferrum."
 		"description" "Foundry Road workshops are supported by registration support and serve instruction and industrial units."
 		"description" "The support service collects tools from inactive workshops. Parts are sent first to those who can repair suits."
@@ -756,7 +756,7 @@
 		"payment" "24000"
 		"bsg lv deliveries" "+=" "1"
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "mission" "LV Exploracion 00"
 	"name" "Survey: Demeter Reach"
@@ -773,7 +773,7 @@
 		"payment" "22000"
 		"bsg lv service" "+=" "1"
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "mission" "LV Freight 01"
 	"name" "Supplies for Pelagos"
@@ -790,7 +790,7 @@
 		"payment" "24000"
 		"bsg lv deliveries" "+=" "1"
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "mission" "LV Pasajeros 01"
 	"name" "Passengers: Pelagos"
@@ -807,7 +807,7 @@
 		"payment" "22000"
 		"bsg lv service" "+=" "1"
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "mission" "LV Freight 02"
 	"name" "Supplies: Alecto Fields"
@@ -824,7 +824,7 @@
 		"payment" "24000"
 		"bsg lv deliveries" "+=" "1"
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "mission" "LV Mantenimiento 02"
 	"name" "Maintenance: Alecto Fields"
@@ -841,7 +841,7 @@
 		"payment" "22000"
 		"bsg lv service" "+=" "1"
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "mission" "LV Freight 03"
 	"name" "Supplies: Sable Mill"
@@ -858,7 +858,7 @@
 		"payment" "30000"
 		"bsg lv deliveries" "+=" "1"
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "mission" "LV Exploracion 03"
 	"name" "Exploration: Sable Mill"
@@ -875,7 +875,7 @@
 		"payment" "22000"
 		"bsg lv service" "+=" "1"
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "mission" "LV Freight 04"
 	"name" "Supplies: Tethys Ice"
@@ -892,7 +892,7 @@
 		"payment" "36000"
 		"bsg lv deliveries" "+=" "1"
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "mission" "LV Pasajeros 04"
 	"name" "Passengers: Tethys Ice"
@@ -909,7 +909,7 @@
 		"payment" "22000"
 		"bsg lv service" "+=" "1"
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "mission" "LV Freight 05"
 	"name" "Supplies: Silent Meridian"
@@ -926,7 +926,7 @@
 		"payment" "48000"
 		"bsg lv deliveries" "+=" "1"
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "mission" "LV Mantenimiento 05"
 	"name" "Maintenance: Silent Meridian"
@@ -943,7 +943,7 @@
 		"payment" "22000"
 		"bsg lv service" "+=" "1"
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "mission" "LV Freight 06"
 	"name" "Supplies for Harvest Road"
@@ -960,7 +960,7 @@
 		"payment" "24000"
 		"bsg lv deliveries" "+=" "1"
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "mission" "LV Exploracion 06"
 	"name" "Survey: Harvest Road"
@@ -977,11 +977,11 @@
 		"payment" "22000"
 		"bsg lv service" "+=" "1"
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "mission" "LV Freight 07"
 	"name" "Supplies: Kestrel Basin"
-	"description" "Take supplies to tylium Steps Anchorage. Reward: 24,000 credits. Risk 1/5."
+	"description" "Take supplies to Tylium Steps Anchorage. Reward: 24,000 credits. Risk 1/5."
 	"job"
 	"repeat"
 	"source" "Kestrel Basin Anchorage"
@@ -994,11 +994,11 @@
 		"payment" "24000"
 		"bsg lv deliveries" "+=" "1"
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "mission" "LV Pasajeros 07"
 	"name" "Passengers: Kestrel Basin"
-	"description" "Visit tylium Steps Anchorage and hand over the passenger register. Work supports the civilian route outside of military operations."
+	"description" "Visit Tylium Steps Anchorage and hand over the passenger register. Work supports the civilian route outside of military operations."
 	"job"
 	"repeat"
 	"source" "Kestrel Basin Anchorage"
@@ -1011,7 +1011,7 @@
 		"payment" "22000"
 		"bsg lv service" "+=" "1"
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "mission" "LV Freight 08"
 	"name" "Suministros: Tylium Steps"
@@ -1028,10 +1028,10 @@
 		"payment" "24000"
 		"bsg lv deliveries" "+=" "1"
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "mission" "LV Mantenimiento 08"
-	"name" "Maintenance: tylium Steps"
+	"name" "Maintenance: Tylium Steps"
 	"description" "Visit Forgewater Anchorage and hand over the maintenance log. The work holds the civilian route outside of military operations."
 	"job"
 	"repeat"
@@ -1045,7 +1045,7 @@
 		"payment" "22000"
 		"bsg lv service" "+=" "1"
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "mission" "LV Freight 09"
 	"name" "Suministros: Forgewater"
@@ -1062,7 +1062,7 @@
 		"payment" "30000"
 		"bsg lv deliveries" "+=" "1"
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "mission" "LV Exploracion 09"
 	"name" "Exploracion: Forgewater"
@@ -1079,7 +1079,7 @@
 		"payment" "22000"
 		"bsg lv service" "+=" "1"
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "mission" "LV Freight 10"
 	"name" "Supplies: Asterion Rim"
@@ -1096,7 +1096,7 @@
 		"payment" "36000"
 		"bsg lv deliveries" "+=" "1"
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "mission" "LV Pasajeros 10"
 	"name" "Passengers: Asterion Rim"
@@ -1113,7 +1113,7 @@
 		"payment" "22000"
 		"bsg lv service" "+=" "1"
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "mission" "LV Freight 11"
 	"name" "Supplies: Unlit Archive"
@@ -1130,7 +1130,7 @@
 		"payment" "48000"
 		"bsg lv deliveries" "+=" "1"
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "mission" "LV Mantenimiento 11"
 	"name" "Maintenance: Unlit Archive"
@@ -1147,7 +1147,7 @@
 		"payment" "22000"
 		"bsg lv service" "+=" "1"
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "mission" "LV Freight 12"
 	"name" "Supplies: Ferrum Relay"
@@ -1164,7 +1164,7 @@
 		"payment" "24000"
 		"bsg lv deliveries" "+=" "1"
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "mission" "LV Exploracion 12"
 	"name" "Exploration: Ferrum Relay"
@@ -1181,7 +1181,7 @@
 		"payment" "22000"
 		"bsg lv service" "+=" "1"
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "mission" "LV Freight 13"
 	"name" "Supplies: Silo Network"
@@ -1198,7 +1198,7 @@
 		"payment" "24000"
 		"bsg lv deliveries" "+=" "1"
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "mission" "LV Pasajeros 13"
 	"name" "Passengers: Red Silo"
@@ -1215,7 +1215,7 @@
 		"payment" "22000"
 		"bsg lv service" "+=" "1"
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "mission" "LV Freight 14"
 	"name" "Supplies: Vector Quarry"
@@ -1232,7 +1232,7 @@
 		"payment" "24000"
 		"bsg lv deliveries" "+=" "1"
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "mission" "LV Mantenimiento 14"
 	"name" "Maintenance: Vector Quarry"
@@ -1249,7 +1249,7 @@
 		"payment" "22000"
 		"bsg lv service" "+=" "1"
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "mission" "LV Freight 15"
 	"name" "Suministros: Ash Refinery"
@@ -1266,7 +1266,7 @@
 		"payment" "30000"
 		"bsg lv deliveries" "+=" "1"
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "mission" "LV Exploracion 15"
 	"name" "Exploracion: Ash Refinery"
@@ -1283,7 +1283,7 @@
 		"payment" "22000"
 		"bsg lv service" "+=" "1"
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "mission" "LV Freight 16"
 	"name" "Supplies: Broken Halo"
@@ -1300,7 +1300,7 @@
 		"payment" "48000"
 		"bsg lv deliveries" "+=" "1"
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "mission" "LV Pasajeros 16"
 	"name" "Passengers: Broken Halo"
@@ -1317,7 +1317,7 @@
 		"payment" "22000"
 		"bsg lv service" "+=" "1"
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "mission" "LV Freight 17"
 	"name" "Supplies: Night Well"
@@ -1334,7 +1334,7 @@
 		"payment" "48000"
 		"bsg lv deliveries" "+=" "1"
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "mission" "LV Mantenimiento 17"
 	"name" "Maintenance: Night Well"
@@ -1351,7 +1351,7 @@
 		"payment" "22000"
 		"bsg lv service" "+=" "1"
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "mission" "LV Freight 18"
 	"name" "Suministros: Foundry Road"
@@ -1368,7 +1368,7 @@
 		"payment" "24000"
 		"bsg lv deliveries" "+=" "1"
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "mission" "LV Exploracion 18"
 	"name" "Exploracion: Foundry Road"
@@ -1385,7 +1385,7 @@
 		"payment" "22000"
 		"bsg lv service" "+=" "1"
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "mission" "LV Freight 19"
 	"name" "Supplies: Cold Crucible"
@@ -1402,7 +1402,7 @@
 		"payment" "24000"
 		"bsg lv deliveries" "+=" "1"
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "mission" "LV Pasajeros 19"
 	"name" "Passengers: Cold Crucible"
@@ -1419,7 +1419,7 @@
 		"payment" "22000"
 		"bsg lv service" "+=" "1"
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "mission" "LV Freight 20"
 	"name" "Supplies: Murmur Shelter"
@@ -1436,7 +1436,7 @@
 		"payment" "24000"
 		"bsg lv deliveries" "+=" "1"
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "mission" "LV Mantenimiento 20"
 	"name" "Maintenance: Murmur Shelf"
@@ -1453,7 +1453,7 @@
 		"payment" "22000"
 		"bsg lv service" "+=" "1"
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "mission" "LV Freight 21"
 	"name" "Supplies: Obsidian Works"
@@ -1470,7 +1470,7 @@
 		"payment" "30000"
 		"bsg lv deliveries" "+=" "1"
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "mission" "LV Exploracion 21"
 	"name" "Exploration: Obsidian Works"
@@ -1487,7 +1487,7 @@
 		"payment" "22000"
 		"bsg lv service" "+=" "1"
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "mission" "LV Freight 22"
 	"name" "Supplies: Last Lantern"
@@ -1504,7 +1504,7 @@
 		"payment" "36000"
 		"bsg lv deliveries" "+=" "1"
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "mission" "LV Pasajeros 22"
 	"name" "Passengers: Last Lantern"
@@ -1521,7 +1521,7 @@
 		"payment" "22000"
 		"bsg lv service" "+=" "1"
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "mission" "LV Freight 23"
 	"name" "Supplies for Dark Sound"
@@ -1538,7 +1538,7 @@
 		"payment" "48000"
 		"bsg lv deliveries" "+=" "1"
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "mission" "LV Mantenimiento 23"
 	"name" "Maintenance: Dark Sound"
@@ -1555,7 +1555,7 @@
 		"payment" "22000"
 		"bsg lv service" "+=" "1"
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "trade"
 	"commodity" "Tylium" "300" "1000"
@@ -4711,7 +4711,7 @@
 
 "mission" "LV Colonial Supply Arc 1"
 	"name" "The veto and the invoice"
-	"description" "The exploitation loses operators every time a route becomes uncompromising. It carries the records of concessions to the refinery. No one asks for heroism: they ask someone to come in their turn. Destination: tylium Steps Anchorage."
+	"description" "The exploitation loses operators every time a route becomes uncompromising. It carries the records of concessions to the refinery. No one asks for heroism: they ask someone to come in their turn. Destination: Tylium Steps Anchorage."
 	"landing"
 	"repeat"
 	"source" "Kestrel Basin Anchorage"
@@ -4735,7 +4735,7 @@
 		"bsg lv colonial supply" "+=" "1"
 		"dialog" "The staff records the delivery and communicates the manifest to the next port. The supply chain is back on track."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "news" "LV Colonial Supply Arc 1 bulletin"
 	"location"
@@ -4776,7 +4776,7 @@
 		"bsg lv colonial supply" "+=" "1"
 		"dialog" "The staff records the delivery and communicates the manifest to the next port. The supply chain is back on track."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "news" "LV Colonial Supply Arc 2 bulletin"
 	"location"
@@ -4817,7 +4817,7 @@
 		"bsg lv colonial supply" "+=" "1"
 		"dialog" "The staff records the delivery and communicates the manifest to the next port. The supply chain is back on track."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "news" "LV Colonial Supply Arc 3 bulletin"
 	"location"
@@ -4857,7 +4857,7 @@
 		"bsg lv cylon supply" "+=" "1"
 		"dialog" "The staff records the delivery and communicates the manifest to the next port. The supply chain is back on track."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "news" "LV Cylon Supply Arc 1 bulletin"
 	"location"
@@ -4898,7 +4898,7 @@
 		"bsg lv cylon supply" "+=" "1"
 		"dialog" "The staff records the delivery and communicates the manifest to the next port. The supply chain is back on track."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "news" "LV Cylon Supply Arc 2 bulletin"
 	"location"
@@ -4939,7 +4939,7 @@
 		"bsg lv cylon supply" "+=" "1"
 		"dialog" "The staff records the delivery and communicates the manifest to the next port. The supply chain is back on track."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "news" "LV Cylon Supply Arc 3 bulletin"
 	"location"

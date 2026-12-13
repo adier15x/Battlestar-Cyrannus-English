@@ -469,7 +469,7 @@
 	"on" "offer"
 		"conversation"
 			"scene" "scene/b31/sena"
-			"A laboratory label has been replaced by a simple fabric loop from Sagitton. Sena does not explain it right away. Then she says that the crop has survived a transport without perfect cooling. Sometimes progress is not to discover something new but to get it to work where it really needs to."
+			"A laboratory label has been replaced by a simple fabric loop from Sagittaron. Sena does not explain it right away. Then she says that the crop has survived a transport without perfect cooling. Sometimes progress is not to discover something new but to get it to work where it really needs to."
 			"Your interlocutor remembers that before you offered your support, the conversation begins from a trust that you will still have to take care of."
 				"to" "display"
 					"bsg31 trust sena" ">=" "1"

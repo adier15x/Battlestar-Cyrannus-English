@@ -10,7 +10,7 @@ news "BF tauron lead"
 			"Leda Quill"
 	message
 		word
-			"I have an open voucher in Tauron's Bag. If anyone can take a copy to Pelagos, a family can keep their filters."
+			"I've got an outstanding voucher at Tauron Ore Exchange. If someone can take a copy to Pelagos, one family can keep its filters."
 
 news "BF tauron settlement"
 	location
@@ -36,7 +36,7 @@ news "BF tauron public"
 			"Register of arbitrator"
 	message
 		word
-			"The bills of the wholesalers are at the disposal of the dock. Varda House will file its appeals on the ground."
+			"The dock office can review the wholesalers' invoices. House Varda will file its appeals in person on the ground."
 
 news "BF convoy lead"
 	location
@@ -345,7 +345,7 @@ news "BF chalk chart"
 			"Capitania de Needle"
 	message
 		word
-			"Three old beacons come out of the rescue list. A record of the salt trail allowed them to check their names."
+			"Three old beacons have been removed from the rescue list. A record from the salt trail confirmed their names."
 
 news "BF lantern window"
 	location

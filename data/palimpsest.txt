@@ -1,5 +1,5 @@
 "government" "BSG Archive Wardens"
-	"display name" "File Guardians"
+	"display name" "Archive Wardens"
 	"color" ".53" ".36" ".79"
 	"player reputation" "-100"
 
@@ -226,7 +226,7 @@
 		"event" "BSG Palimpsest Vault Open" "0"
 		"dialog" "The sentry network is down. The route to Palimpsest Vault is open. The file continues to transmit an evacuation order to a fleet that stopped responding centuries ago."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "visit"
 		"dialog" "Colonial Palimpsest I - The War Before: Break the sentry line in Palimpsist Approach and return to base. The jump link opens when you accept."
 
@@ -276,7 +276,7 @@
 		"event" "BSG Colonial Archive Certified" "14"
 		"dialog" "The engineering team has the hull plans and equipment patterns. You can keep the spear and the carbines recovered. The production starts in fourteen days."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "visit"
 		"dialog" "Colonial Palimpsest II - The Buried Century: Defeat internal guardians lands in Palimpsist Archive and delivers the recovered records to your engineers."
 
@@ -410,7 +410,7 @@
 		"event" "BSG Palimpsest Vault Open" "0"
 		"dialog" "The sentry network is down. The route to Palimpsest Vault is open. The file continues to transmit an evacuation order to a fleet that stopped responding centuries ago."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "visit"
 		"dialog" "Cylon Palimpsest I - The war before: Break the sentry line in Palimpsist Approach and return to the base. The jump link opens when you accept."
 
@@ -460,6 +460,6 @@
 		"event" "BSG Cylon Archive Certified" "14"
 		"dialog" "The engineering team has the hull plans and equipment patterns. You can keep the spear and the carbines recovered. The production starts in fourteen days."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "visit"
 		"dialog" "Cylon Palimpsest II - The buried century: Defeat the internal guardians land on Palimpsist Archive and deliver the recovered records to your engineers."

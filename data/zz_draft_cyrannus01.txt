@@ -24,7 +24,7 @@
 
 "mission" "BSG Draft Colonial Freight Escort"
 	"name" "Convoy - Supply relief"
-	"description" "Join Relevo 12 freighter from Picon Orbital Yards to tylium Steps Anchorage. It must arrive with you."
+	"description" "Join Relevo 12 freighter from Picon Orbital Yards to Tylium Steps Anchorage. It must arrive with you."
 	"job"
 	"repeat"
 	"source" "Picon Orbital Yards"
@@ -47,7 +47,7 @@
 
 "mission" "BSG Draft Colonial Spare Parts"
 	"name" "Logistica - Spare parts"
-	"description" "Delivery 2 tons of industrial spare parts to tylium Steps Anchorage."
+	"description" "Delivery 2 tons of industrial spare parts to Tylium Steps Anchorage."
 	"job"
 	"repeat"
 	"source" "Picon Orbital Yards"
@@ -171,7 +171,7 @@
 
 "mission" "BSG Draft Colonial Regional Service 2"
 	"name" "Memory of Refinery"
-	"description" "On board Pressure memory at tylium Steps and retains the recorder intact. Delivers the reading at Forgewater Anchorage."
+	"description" "On board Pressure memory at Tylium Steps and retains the recorder intact. Delivers the reading at Forgewater Anchorage."
 	"job"
 	"repeat"
 	"source" "Tylium Steps Anchorage"
@@ -257,7 +257,7 @@
 
 "mission" "BSG Draft Cylon Regional Service 2"
 	"name" "Separation file"
-	"description" "It addresses Separation Memory at Obsidian Works and keeps the recorder intact. It delivers the reading on Foundry Road Anchorage."
+	"description" "Board Separation Memory in Obsidian Works and keep the recorder intact. Deliver the readings to Foundry Road Anchorage."
 	"job"
 	"repeat"
 	"source" "Obsidian Works Anchorage"

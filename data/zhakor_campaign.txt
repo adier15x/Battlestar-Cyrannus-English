@@ -105,7 +105,7 @@ mission "BSG ZK Colonial Evacuation"
 
 mission "BSG ZK Cylon Separation"
 	name "Two Independent Copies"
-	description "Move the isolated memories from Nexus Logistics Ring to Port Mercy. Pass Cinder Gate to leave your route part."
+	description "Carry the isolated memory units from Nexus Logistics Ring to Port Mercy. Stop at Cinder Gate to file the route report."
 	landing
 	non-blocking
 	repeat
@@ -136,7 +136,7 @@ mission "BSG ZK Cylon Separation"
 
 mission "BSG ZK Colonial Other Shore"
 	name "Beyond the Aperture"
-	description "It crosses the Palimpsest Threshold, disembarks two specialists in the Return Beacon and delivers the data in Port Mercy."
+	description "Cross the Palimpsest Aperture, drop off two specialists at Return Beacon, and deliver the data to Port Mercy."
 	landing
 	non-blocking
 	repeat

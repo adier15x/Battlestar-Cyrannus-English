@@ -370,7 +370,7 @@
 	"on" "complete"
 		"payment" "56000"
 		"event" "BSG10 Colonial Open Accounts" "0"
-		"dialog" "Iria: The new circuit is in service. The families of Sagitton can consult the expenses of the dam."
+		"dialog" "Iria: The new circuit is in service. The families of Sagittaron can consult the expenses of the dam."
 
 "event" "BSG10 Colonial Open Accounts"
 	"set" "bsg10 colonial accounts open"

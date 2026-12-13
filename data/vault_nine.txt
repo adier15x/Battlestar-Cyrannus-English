@@ -122,7 +122,7 @@
 		"dialog" "These are coordinates not manufacturing plans. The file is much older than Vault Nine. Your engineers want you to follow the route before someone reseals it."
 		"log" "Cyrannus" "Colonial Vault Nine" "Deliver the Vault Nine fragment. Aim for a deeper file called Palimpsest."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 
 "ship" "Cylon Hel Pathfinder"
 	"swizzle" "0"
@@ -237,4 +237,4 @@
 		"dialog" "These are coordinates not manufacturing plans. The file is much older than Vault Nine. Your engineers want you to follow the route before someone reseals it."
 		"log" "Cyrannus" "Cylon Vault Nine" "Deliver the Vault Nine fragment. Aim for a deeper file called Palimpsest."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."

@@ -465,7 +465,7 @@
 		"Cylon Saturation XL Tube (Shield)" "3"
 		"BSG XL Hull Warhead" "36"
 		"BSG XL Shield Warhead" "36"
-	"description" "The Argos is an aircraft carrier built around three long launch arms and a layered central core. Flight decks and six torpedo tubes allow you to compete for a wide battle space. But its limited nearby defence batteries make an escort screen essential. Your 180 torpedoes charger can withstand a bombardment. The launch arms cannot replace a line of battleships as the enemy approaches."
+	"description" "The Argos is a carrier built around three long launch arms and a layered central core. Flight decks and six torpedo tubes allow you to compete for a wide battle space. But its limited nearby defence batteries make an escort screen essential. Your 180 torpedoes charger can withstand a bombardment. The launch arms cannot replace a line of battleships as the enemy approaches."
 	"explode" "tiny explosion" "14"
 	"explode" "small explosion" "20"
 	"explode" "medium explosion" "20"
@@ -548,8 +548,8 @@
 		"conversation"
 			"scene" "scene/living_ports/scene_lv_colonial_command"
 			`A repair manager places two flight hulls on the instruction table. "A pilot died fighting. The other one was left without usable components at three jumps from the nearest dock. We remember the first name easier. That doesn't make the second death necessary."`
-			`The contour of a service deck illuminates the wall. "Colonial Celestra brings the workshop with us. It can restore two berthed fighters. But it cannot be blocked. Take it through the Armistice. A rescue sign has been collecting our damaged hulls before their crews can recover them."`
-			`"Protect the bidding. Break the ambush. Let the shipyards see if this design brings people home before committing to the next production."`
+			`The outline of a service deck lights up the wall. "The Colonial Celestra takes the workshop with us. It can repair two docked fighters, but it can't fight its way through a blockade. Take it through Armistice. A salvage cartel has been stripping damaged hulls before our crews can recover them."`
+			`"Protect the tender. Break the ambush. Let the shipyards see if this design can bring people home before we commit to the next production run."`
 			"choice"
 				"Confirm the operation."
 					"accept"
@@ -607,11 +607,11 @@
 		"log" "Colonial Military Service" "Doctrine of stagnant logistics"
 			"Completed operation. The purchase authorization and access to production of Colonial Celestra are recorded. Their deployment in joint fleets depends on the status of the Agreement."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "fail"
 		"dialog" "The test bid was lost. The production review remains open. It returns to command for another attempt."
 	"on" "abort"
-		"dialog" "No production certificate or reward has been issued."
+		"dialog" "Operation suspended. No production clearance or reward was issued."
 	"on" "visit"
 		"dialog" "Colonial doctrine: the ships that bring us home: Keep the ship of service alive and destroy the rescue assailants in Armistice. Return to Caprica to obtain 275 000 credits and 12 service marks. Success releases the corresponding production lines of both factions."
 
@@ -635,7 +635,7 @@
 	"on" "offer"
 		"conversation"
 			"scene" "scene/living_ports/scene_lv_colonial_command"
-			`The intercepted manifest lists food/seals and spare bearings. A gun officer signals the mass of the shipment. "That's a set of battleship targets hidden inside a freighter's bill. Someone's been selling shooting solutions on both sides."`
+			`The intercepted manifest lists food, seals, and spare bearings. A weapons officer points to the shipment's mass. "That's a battleship's target package hidden in a freighter's invoice. Someone's been selling firing solutions to both sides."`
 			`"We have the barge in Ragnar. Your Colonial Janus test ship will support the attack. Your torpedo tubes need distance and a constant firing solution. So keep the guards occupied while you save it. Destroy the barge and screen. There will be no delay in boarding while those coordinates are still transmitting."`
 			`"They're not here to prove that missiles can reach a target. They're here to show that this fleet can choose which targets must cease to exist."`
 			"choice"
@@ -682,11 +682,11 @@
 		"log" "Colonial Military Service" "Stacked Missile Doctrine"
 			"Completed operation. The purchase authorization and access to production of Colonial Janus are recorded. Their deployment in joint fleets depends on the status of the Agreement."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "fail"
 		"dialog" "The test operation has failed. The production review remains open. Return to command for another attempt."
 	"on" "abort"
-		"dialog" "No production certificate or reward has been issued."
+		"dialog" "Operation suspended. No production clearance or reward was issued."
 	"on" "visit"
 		"dialog" "Colonial doctrine: the form of a saviour: Destroy the stolen gun control barge and its guards in Ragnar Belt. Return to Caprica to obtain 350 000 credits and 15 service marks. Success releases the corresponding production lines of both factions."
 
@@ -711,7 +711,7 @@
 		"conversation"
 			"scene" "scene/living_ports/scene_lv_colonial_command"
 			`The tactical screen is filled with launch weapons and gun arches. "The poster no longer steals wreckage remains. It is turning them into an army. Its flagship has enough records of archived hulls to reopen a private war on every route we have fought for."`
-			`"Your Colonial Minerva and a missile cruiser will join the attack on Hera Threshold. We are committing a battle group not sending a lone pilot to perform a miracle. Clear the escort screen set the flagship and finish the match before you can disperse your flight groups."`
+			`"Your Colonial Minerva and a missile cruiser will join the attack in Hera Threshold. We're committing a battle group. We aren't sending one pilot to work a miracle. Clear the escort screen, pin down the flagship, and finish the fight before it can scatter your flight groups."`
 			`"The shipyard teams asked what name to put on the production order. I told them to leave the blank space. Bring a result and we will have a fleet worth naming."`
 			"choice"
 				"Confirm the operation."
@@ -772,11 +772,11 @@
 		"log" "Colonial Military Service" "The doctrine of stagnant capital"
 			"Completed operation. The purchase authorization and access to production of Colonial Minerva are registered. Their deployment in joint fleets depends on the status of the Agreement."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "fail"
 		"dialog" "The test operation has failed. The production review remains open. Return to command for another attempt."
 	"on" "abort"
-		"dialog" "No production certificate or reward has been issued."
+		"dialog" "Operation suspended. No production clearance or reward was issued."
 	"on" "visit"
 		"dialog" "Colonial Doctrine: a fleet worth preserving: Break the battle group of the cartel in Hera Threshold and destroy its flagship. Return to Caprica to obtain 600,000 credits and 20 service marks. Success releases the corresponding production lines of both factions."
 
@@ -841,7 +841,7 @@
 			"scene" "scene/living_ports/scene_lv_colonial_command"
 			"The office of logistics confirms the result. Payment: 155,000 credits. Merits of service: +6."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "fail"
 		"dialog" "He lost the bidding service."
 	"on" "visit"
@@ -887,7 +887,7 @@
 			"scene" "scene/living_ports/scene_lv_colonial_command"
 			"The office of logistics confirms the result. Payment: 145,000 credits. Merits of service: +6."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "fail"
 		"dialog" "The strike order has been withdrawn under the Agreement."
 	"on" "visit"
@@ -976,8 +976,8 @@
 		"conversation"
 			"scene" "scene/living_ports/scene_lv_cylon_foundry"
 			`A repair manager places two flight hulls on the instruction table. "A pilot died fighting. The other one was left without usable components at three jumps from the nearest dock. We remember the first name easier. That doesn't make the second death necessary."`
-			`The contour of a service deck illuminates the wall. "The Cylon Hydra brings the workshop with us. It can restore two berthed fighters. But it cannot be broken through a blockade. Take it through the Armistice. A rescue sign has been collecting our damaged hulls before their crews can recover them."`
-			`"Protect the bidding. Break the ambush. Let the shipyards see if this design brings people home before committing to the next production."`
+			`The outline of a service deck lights up the wall. "The Cylon Hydra brings the workshop with us. It can repair two docked fighters, but it can't fight its way past a blockade. Take it through Armistice. A salvage cartel has been taking our damaged hulls before their crews can recover them."`
+			`"Protect the tender. Break the ambush. Let the shipyards see if this design can bring people home before we commit to the next production run."`
 			"choice"
 				"Confirm the operation."
 					"accept"
@@ -1035,11 +1035,11 @@
 		"log" "Cylon Military Service" "Doctrine of stagnant logistics"
 			"Completed operation. The purchase authorization and access to Cylon Hydra production are recorded. Its deployment in joint fleets depends on the status of the Agreement."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "fail"
 		"dialog" "The test bid was lost. The production review remains open. It returns to command for another attempt."
 	"on" "abort"
-		"dialog" "No production certificate or reward has been issued."
+		"dialog" "Operation suspended. No production clearance or reward was issued."
 	"on" "visit"
 		"dialog" "Cylon Doctrine - The ships that bring us home: Keep the ship of service alive and destroy the rescue assailants in Armistice. Return to Cylon Bastion to obtain 275 000 credits and 12 service marks. Success releases the corresponding production lines of both factions."
 
@@ -1063,7 +1063,7 @@
 	"on" "offer"
 		"conversation"
 			"scene" "scene/living_ports/scene_lv_cylon_foundry"
-			`The intercepted manifest lists food/seals and spare bearings. A gun officer signals the mass of the shipment. "That's a set of battleship targets hidden inside a freighter's bill. Someone's been selling shooting solutions on both sides."`
+			`The intercepted manifest lists food, seals, and spare bearings. A weapons officer points to the shipment's mass. "That's a battleship's target package hidden in a freighter's invoice. Someone's been selling firing solutions to both sides."`
 			`"We have the barge in Ragnar. Your test ship Cylon Phobos will support the attack. Your torpedo tubes need distance and a constant firing solution. So keep the guards occupied while you save it. Destroy the barge and screen. There will be no delay in boarding while those coordinates are still transmitting."`
 			`"They're not here to prove that missiles can reach a target. They're here to show that this fleet can choose which targets must cease to exist."`
 			"choice"
@@ -1110,11 +1110,11 @@
 		"log" "Cylon Military Service" "Stacked Missile Doctrine"
 			"Completed operation. The purchase authorization and access to Cylon Phobos production are recorded. Their deployment in joint fleets depends on the status of the Agreement."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "fail"
 		"dialog" "The test operation has failed. The production review remains open. Return to command for another attempt."
 	"on" "abort"
-		"dialog" "No production certificate or reward has been issued."
+		"dialog" "Operation suspended. No production clearance or reward was issued."
 	"on" "visit"
 		"dialog" "Cylon Doctrine - The Shape of a Savage: Destroy the stolen gun control barge and its guards in Ragnar Belt. Return to Cylon Bastion to obtain 350 000 credits and 15 service marks. Success releases the corresponding production lines of both factions."
 
@@ -1202,11 +1202,11 @@
 		"log" "Cylon Military Service" "The doctrine of stagnant capital"
 			"Completed operation. The purchase authorization and access to Cylon Argos production are recorded. Their deployment in joint fleets depends on the status of the Agreement."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "fail"
 		"dialog" "The test operation has failed. The production review remains open. Return to command for another attempt."
 	"on" "abort"
-		"dialog" "No production certificate or reward has been issued."
+		"dialog" "Operation suspended. No production clearance or reward was issued."
 	"on" "visit"
 		"dialog" "Cylon Doctrine: a fleet worth preserving: Break the battle group of the cartel in Hera Threshold and destroy its flagship. Return to Cylon Bastion to obtain 600,000 credits and 20 service marks. Success releases the corresponding production lines of both factions."
 
@@ -1271,7 +1271,7 @@
 			"scene" "scene/living_ports/scene_lv_cylon_foundry"
 			"The office of logistics confirms the result. Payment: 155,000 credits. Merits of service: +6."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "fail"
 		"dialog" "He lost the bidding service."
 	"on" "visit"
@@ -1317,7 +1317,7 @@
 			"scene" "scene/living_ports/scene_lv_cylon_foundry"
 			"The office of logistics confirms the result. Payment: 145,000 credits. Merits of service: +6."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "fail"
 		"dialog" "The strike order has been withdrawn under the Agreement."
 	"on" "visit"

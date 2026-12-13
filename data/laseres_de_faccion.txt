@@ -23,7 +23,7 @@
 		"shield damage" "116.5"
 		"hull damage" "116.5"
 		"phasing"
-	"description" "Double turret Cylon escort."
+	"description" "A twin Cylon escort turret."
 
 outfit "BC col Mining Laser Turret"
 	"display name" "Colonial mining laser"

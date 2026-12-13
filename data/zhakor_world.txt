@@ -65,7 +65,7 @@ event "BSG ZK Corridor Attack"
 	planet "Coldwell Ore Siding"
 		government "BSG The Undertow"
 		remove outfitter "BSG Industrial Equipment"
-		description "The service ring lost pressure during evacuation. A foreign unit remains attached to the transmitter. Coldwell Exchange continues to receive ships with fuel and a practice."
+		description "The service ring lost pressure during the evacuation. An unfamiliar unit is still docked at the transmitter. Fuel and a harbor pilot are still available for ships arriving at Coldwell Exchange."
 	system "Needle Crossing"
 		add fleet "BSG ZK Blockade" 7800
 		trade "Medical" 970
@@ -104,7 +104,7 @@ planet "Baliza de regreso"
 	"display name" "Return Beacon"
 	government "BSG Free Berths"
 	landscape "land/colossus"
-	description "The docking capsule looks at a star that the clock identifies as the Palimpsest's. The chart shows its spectrum next to a home-made measurement. There is a difference between the two that technicians don't know how to date."
+	description "The docking capsule faces a star the clock identifies as Palimpsest's. The chart compares its spectrum with a reading taken back home. Technicians can see the difference but can't tell when it arose."
 	spaceport "The capsule is empty. An emergency deposit feeds the beacon and allows to refuel before returning."
 	port
 		recharges fuel
@@ -166,7 +166,7 @@ event "BSG ZK Expedition Contained"
 		trade "Medical" 990
 	planet "Coldwell Ore Siding"
 		government "BSG Free Berths"
-		description "The rescue airlock has been reopened. The ore workshop is still without machines and the crews sleep near the balance to work again on the first shift."
+		description "The rescue airlock has reopened. The ore workshop is still without machinery. Crews sleep near the scales so they can get back to work at the start of the next shift."
 	system "Needle Crossing"
 		remove fleet "BSG ZK Blockade"
 		trade "Medical" 840

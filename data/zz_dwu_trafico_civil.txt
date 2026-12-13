@@ -1,6 +1,6 @@
 ship "BC DWU granelero"
-	"display name" "Modular winery barn"
-	plural "Modular warehouse barns"
+	"display name" "Modular Bulk Freighter"
+	plural "Modular Bulk Freighters"
 	sprite "ship/bc_dwu_granelero"
 	thumbnail "thumbnail/bc_dwu_granelero"
 	swizzle 0
@@ -27,11 +27,11 @@ ship "BC DWU granelero"
 	engine -9 102
 		zoom 1.1
 	explode "small explosion" 4
-	"description" "The cellars are unloaded in turns so that the cranes of the dock can distribute the ore among several carriers."
+	"description" "Cargo holds are unloaded in turn so the dock cranes can divide the ore among several carriers."
 
 ship "BC DWU paquetero"
-	"display name" "Cabotage packager"
-	plural "Cabotage packers"
+	"display name" "Coastal Packet Ship"
+	plural "Coastal Packet Ships"
 	sprite "ship/bc_dwu_paquetero"
 	thumbnail "thumbnail/bc_dwu_paquetero"
 	swizzle 0
@@ -58,11 +58,11 @@ ship "BC DWU paquetero"
 	engine 0 46
 		zoom 0.7
 	explode "small explosion" 4
-	"description" "Collects mails and small shipments in ports where a large freighter would take days to fill their hold."
+	"description" "Collects mailbags and small shipments from ports where a large freighter would take days to fill its hold."
 
 ship "BC DWU transbordador"
-	"display name" "Line shuttle"
-	plural "Line shuttles"
+	"display name" "Commuter Shuttle"
+	plural "Commuter Shuttles"
 	sprite "ship/bc_dwu_transbordador"
 	thumbnail "thumbnail/bc_dwu_transbordador"
 	swizzle 0
@@ -93,11 +93,11 @@ ship "BC DWU transbordador"
 	engine 12 67
 		zoom 0.7
 	explode "small explosion" 4
-	"description" "At shift shift the ferry seats are filled with operators travelling between the shipyards and the colonies."
+	"description" "At shift change, workers from the shipyards and colonies fill the shuttle."
 
 ship "BC DWU taller"
-	"display name" "Mobile orbital workshop"
-	plural "Mobile orbital workshops"
+	"display name" "Mobile Orbital Workshop"
+	plural "Mobile Orbital Workshops"
 	sprite "ship/bc_dwu_taller"
 	thumbnail "thumbnail/bc_dwu_taller"
 	swizzle 0
@@ -124,11 +124,11 @@ ship "BC DWU taller"
 	engine 0 66
 		zoom 0.7
 	explode "small explosion" 4
-	"description" "The side arms keep the hull sections that the workshop carries from the deposit to the dam stable."
+	"description" "Lateral arms steady the hull sections as the workshop moves them from storage to the dock."
 
 ship "BC DWU cisterna"
-	"display name" "Cylon transfer tank"
-	plural "Cylon transfer cisterns"
+	"display name" "Cylon Transfer Tanker"
+	plural "Cylon Transfer Tankers"
 	sprite "ship/bc_dwu_cisterna"
 	thumbnail "thumbnail/bc_dwu_cisterna"
 	swizzle 0
@@ -157,7 +157,7 @@ ship "BC DWU cisterna"
 	engine 4 86
 		zoom 1.1
 	explode "small explosion" 4
-	"description" "Its aft pipes connect with refining tanks to transfer the product without unloading the tanks."
+	"description" "Aft lines couple to the refinery's tanks so the ship can transfer its cargo without offloading the tanks."
 
 ship "BC DWU enlace"
 	"display name" "Cylon liaison freighter"
@@ -190,21 +190,21 @@ ship "BC DWU enlace"
 	engine 6 72
 		zoom 1.1
 	explode "small explosion" 4
-	"description" "The two cargo modules carry parts classified between Cylon foundries and their assembly centers."
+	"description" "Two cargo modules carry sorted parts between Cylon foundries and assembly centers."
 
 planet "BC DWU intercambio"
-	"display name" "Caprica transhipment terminal"
+	"display name" "Caprica Transfer Terminal"
 	attributes station
 	government "BSG Colonial"
 	landscape "land/space5"
-	"description" "In the transit ring are crossed the passengers that go down to Caprica and the crews that await their connection with Picon."
+	"description" "Passengers heading down to Caprica cross the transit ring alongside crews waiting for their connection to Picon."
 	port
 		recharges all
 		services trading "hire crew"
-		"description" "The platforms announce the last squares while the mail carts arrive."
+		"description" "As the mail carts arrive, the platforms announce the last seats available."
 
 planet "BC DWU mineral"
-	"display name" "Tylium Steps Sorter"
+	"display name" "Tylium Steps Sorting Station"
 	attributes station
 	government "BSG Colonial"
 	landscape "land/space5"
@@ -212,14 +212,14 @@ planet "BC DWU mineral"
 	port
 		recharges all
 		services trading "hire crew"
-		"description" "A weighing board shows that deposits have a load ready to collect."
+		"description" "A weighing board shows which depots have loads ready for pickup."
 
 planet "BC DWU gases"
 	"display name" "Ash Gas Collector"
 	attributes station
 	government "BSG Cylon"
 	landscape "land/space5"
-	"description" "The collectors drive the recovered gas into a row of transfer tanks. Tanks are relieved next to the distributor."
+	"description" "The collectors feed recovered gas into a row of transfer tanks. Tankers take turns at the manifold."
 	port
 		recharges all
 		services trading "hire crew"
@@ -230,11 +230,11 @@ planet "BC DWU escala"
 	attributes station
 	government "BSG Free Berths"
 	landscape "land/space5"
-	description "A carrier cooperative maintains this stopover for ships waiting for cargo back."
+	description "A carriers' cooperative runs this stopover for ships waiting for a return load."
 	port
 		recharges all
 		services trading "hire crew"
-		"description" "Free tickets and small freight charges are announced in the canteen for the next convoy."
+		"description" "The canteen posts spare seats and small cargo jobs for the next convoy."
 
 fleet "BC DWU pasaje"
 	government "BSG Colonial"

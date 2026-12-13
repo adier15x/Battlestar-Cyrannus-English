@@ -8,7 +8,7 @@
 		"BSG Internal Yard Service"
 	"bsg legacy ordnance interface" "1"
 	"bsg light ordnance mounts" "32"
-	"description" "A shipyard interface designed to modernize previous manufacturing hulls. It gives access only to the corresponding missile class without anchoring points shields/energy or additional load for weapons/torrets. Issued through inherited reconditioning service. It is not sold in the normal catalog."
+	"description" "A shipyard interface for upgrading older hulls. It unlocks only the matching missile class and adds no hardpoints, shields, power, cargo capacity, or room for guns or turrets. Available only through the legacy refit service."
 
 "outfit" "BSG Escort Legacy Ordnance Interface"
 	"category" "Systems"
@@ -21,7 +21,7 @@
 	"bsg legacy ordnance interface" "1"
 	"bsg light ordnance mounts" "32"
 	"bsg medium ordnance mounts" "32"
-	"description" "A shipyard interface designed to modernize previous manufacturing hulls. It gives access only to the corresponding missile class without anchoring points shields/energy or additional load for weapons/torrets. Issued through inherited reconditioning service. It is not sold in the normal catalog."
+	"description" "A shipyard interface for upgrading older hulls. It unlocks only the matching missile class and adds no hardpoints, shields, power, cargo capacity, or room for guns or turrets. Available only through the legacy refit service."
 
 "outfit" "BSG Line Legacy Ordnance Interface"
 	"category" "Systems"
@@ -36,7 +36,7 @@
 	"bsg medium ordnance mounts" "32"
 	"bsg heavy ordnance mounts" "32"
 	"bsg nuclear ordnance mounts" "1"
-	"description" "A shipyard interface designed to modernize previous manufacturing hulls. It gives access only to the corresponding missile class without anchoring points shields/energy or additional load for weapons/torrets. Issued through inherited reconditioning service. It is not sold in the normal catalog."
+	"description" "A shipyard interface for upgrading older hulls. It unlocks only the matching missile class and adds no hardpoints, shields, power, cargo capacity, or room for guns or turrets. Available only through the legacy refit service."
 
 "outfit" "BSG Capital Legacy Ordnance Interface"
 	"category" "Systems"
@@ -52,7 +52,7 @@
 	"bsg heavy ordnance mounts" "32"
 	"bsg nuclear ordnance mounts" "2"
 	"bsg xl ordnance mounts" "32"
-	"description" "A shipyard interface designed to modernize previous manufacturing hulls. It gives access only to the corresponding missile class without anchoring points shields/energy or additional load for weapons/torrets. Issued through inherited reconditioning service. It is not sold in the normal catalog."
+	"description" "A shipyard interface for upgrading older hulls. It unlocks only the matching missile class and adds no hardpoints, shields, power, cargo capacity, or room for guns or turrets. Available only through the legacy refit service."
 
 "mission" "BSG Strike Legacy Missile Refit"
 	"name" "Artillery: updating an inherited attack hull"

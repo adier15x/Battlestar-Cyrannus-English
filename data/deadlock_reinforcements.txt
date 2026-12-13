@@ -144,7 +144,7 @@
 
 "mission" "BSG Colonial Deadlock Commission"
 	"name" "Colonial Doctrine - Test of Launch"
-	"description" "It protects the Colonial Berzerk test ship in Ragnar Belt and destroys the opposite group. Return to Caprica to obtain 250,000 credits and 12 service marks. Successful tests release Berzerk and Cerastes production to the front."
+	"description" "Protect the Colonial Berzerk trial ship in Ragnar Belt and destroy the opposing force. Return to Caprica for 250,000 credits and 12 service marks. Passing the trial clears the Berzerk and Cerastes for frontline production."
 	"landing"
 	"non-blocking"
 	"repeat"
@@ -167,9 +167,9 @@
 	"on" "offer"
 		"conversation"
 			"scene" "scene/living_ports/scene_lv_colonial_command"
-			`The captain of the port projects the outline of an aircraft carrier on the table. "Berzerk. An ancient design rebuilt for a fleet that cannot put a battle star on each route. Four bunk beds. Enough weapons to cover a boat. Not enough armor to forgive a bad captain."`
-			`An intelligence officer replaces the outline with a long black crib. "The Cylons has an answer. Cerastes. Their batteries follow a Viper faster than our old escort weapons can follow a Raider. They have the intention to make our pilots pay for every approach."`
-			`"Take Kestrel to Ragnar Belt. Keep the aircraft carrier alive and destroy the interception group. We need a combat report before the shipyards commit to the production. Bring numbers we can trust not a heroic obituary."`
+			`The captain of the port projects the outline of a carrier on the table. "Berzerk. An ancient design rebuilt for a fleet that cannot put a battle star on each route. Four bunk beds. Enough weapons to cover a boat. Not enough armor to forgive a bad captain."`
+			`An intelligence officer replaces the outline with a long black hull. "The Cylons have an answer: the Cerastes. Its batteries track a Viper faster than our old escort guns can track a Raider. They mean to make our pilots pay for every approach."`
+			`"Take Kestrel to Ragnar Belt. Keep the carrier alive and destroy the interception group. We need a combat report before the shipyards commit to the production. Bring numbers we can trust not a heroic obituary."`
 			"choice"
 				"Start the test group."
 					"accept"
@@ -213,7 +213,7 @@
 		"log" "Colonial Military Service" "Doctrine of the dead end"
 			"Combat trials released Colonial Berzerk carriers and Cylon Cerastes screens. Both classes are entering front-line patrol service. Home shipyards accept Line Command purchase authorizations."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "fail"
 		"dialog" "The combat trial has ended without certification. Return to command for another trial or if the Agreement has been signed. Certification of joint combat records."
 	"on" "abort"
@@ -347,7 +347,7 @@
 		"log" "Cylon Military Service" "Doctrine of the dead end"
 			"Combat trials released Colonial Berzerk carriers and Cylon Cerastes screens. Both classes are entering front-line patrol service. Home shipyards accept Line Command purchase authorizations."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "fail"
 		"dialog" "The combat trial has ended without certification. Return to command for another trial or if the Agreement has been signed. Certification of joint combat records."
 	"on" "abort"

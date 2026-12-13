@@ -23,7 +23,7 @@
 	"description" "A pulse of suppression that weakens the shield and lets part of the next fire reach the hull."
 
 "outfit" "Undertow Extraction Turret"
-	"display name" "Extraction tower"
+	"display name" "Extraction Turret"
 	"category" "Turrets"
 	"cost" "1200000"
 	"thumbnail" "outfit/t2 weaponry/r2 laserturret"
@@ -226,7 +226,7 @@
 		"payment" "65000"
 		"dialog" "Port Mercy tracks the shutdown pulse to a machine in Needle Crossing, it's heading on every ship that lights up its reactor."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "visit"
 		"dialog" "Colonial Prelude - Hollow Signal: Inspects a broken freighter in Coldwell and tracks it to be turned off."
 
@@ -272,7 +272,7 @@
 		"dialog" "The link is cut. Sera compares the recovered coordinates to a record of Palimpsest. Same stars. Different stories. The last entry is an order to cross once the other sky gets dark."
 		"log" "Cyrannus" "The Blackout Pattern" "Cut the guidance link and recover your list of active settlements. I was marking extinction targets."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "visit"
 		"dialog" "Colonial prelude: what leaves behind: Disables and boards the ship at Needle Crossing. Cut your orientation link and then return to Port Mercy. Keep the ship intact until you board it. Pays: 135,000 credits."
 
@@ -313,7 +313,7 @@
 		"payment" "65000"
 		"dialog" "Nexus compares the readings with an isolated copy in Port Mercy. The order of shutdown is repeated in Needle Crossing each time a freighter lights up its reactor."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "visit"
 		"dialog" "Cylon Prelude - Hollow Signal: Inspects a broken freighter in Coldwell and tracks that I turn it off."
 
@@ -359,7 +359,7 @@
 		"dialog" "The link is cut. Sera compares the recovered coordinates to a record of Palimpsest. Same stars. Different stories. The last entry is an order to cross once the other sky gets dark."
 		"log" "Cyrannus" "The Blackout Pattern" "Cut the guidance link and recover your list of active settlements. I was marking extinction targets."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "visit"
 		"dialog" "Cylon Prelude: what leaves behind: Disables and boards the ship at Needle Crossing. Cut off your orientation link and then return to Port Mercy. Keep the ship intact until you board it. Pays: 135,000 credits."
 
@@ -404,7 +404,7 @@
 			"action"
 				"clear" "bsg undertow colonial public proof"
 				"set" "bsg undertow colonial scuttled"
-			"The last rescue team is clear, once the hull gets darkened report."
+			"The last salvage crew is clear. Report in once the hull goes dark."
 				"accept"
 	"npc" "scan outfits"
 		"government" "BSG Survey Target"
@@ -432,7 +432,7 @@
 		"payment" "110000"
 		"dialog" "Port Mercy rewrites its emergency procedures. No one agrees on how to call the threat. They agree to keep the port lights on."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "visit"
 		"dialog" "Colonial Prelude - The Last Light: Inspect the captured ship for public evidence or destroy it to silence its transmitter. Return to Port Mercy. Pays: 110,000 credits."
 
@@ -477,7 +477,7 @@
 			"action"
 				"clear" "bsg undertow cylon public proof"
 				"set" "bsg undertow cylon scuttled"
-			"The last rescue team is clear, once the hull gets darkened report."
+			"The last salvage crew is clear. Report in once the hull goes dark."
 				"accept"
 	"npc" "scan outfits"
 		"government" "BSG Survey Target"
@@ -505,7 +505,7 @@
 		"payment" "110000"
 		"dialog" "Port Mercy rewrites its emergency procedures. No one agrees on how to call the threat. They agree to keep the port lights on."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "visit"
 		"dialog" "Cylon Prelude - The Last Light: Inspect the captured ship for public evidence or destroy it to silence its transmitter. Return to Port Mercy. Pays: 110,000 credits."
 

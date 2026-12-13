@@ -1,6 +1,6 @@
 mission "BF Convoy Trace"
 	name "The convoy that never arrived"
-	description "On board Fourth Farol, a drift logger at Alecto Fields. Take the reading to Kestrel Basin Anchorage."
+	description "Board Cuarto Farol, a recorder adrift in Alecto Fields. Take its reading to Kestrel Basin Anchorage."
 	landing
 	minor
 	repeat
@@ -81,7 +81,7 @@ mission "BF Convoy Witness"
 
 mission "BF Echoes Survey"
 	name "Echoes of the First War"
-	description "Land on the former BSG Vigil Stone track in Vigil Narrows. Daria will travel with you to check the shelter's markings."
+	description "Land at the old BSG Vigil Stone landing strip in Vigil Narrows. Daria will come along to check the shelter's markings."
 	landing
 	minor
 	repeat
@@ -139,7 +139,7 @@ mission "BF Echoes Deposit"
 
 mission "BF Dawn Pressure"
 	name "Two shifts of air"
-	description "Find the Salt Threshold tugboat in Pelagos and board to assist it. Take Demeter's engineer with you."
+	description "Find the tug Salt threshold in Pelagos and board it to render assistance. Bring the engineer from Demeter with you."
 	landing
 	minor
 	repeat

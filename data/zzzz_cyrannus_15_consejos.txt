@@ -17,7 +17,7 @@
 	"on" "offer"
 		"conversation"
 			"scene" "scene/living_ports/scene_b31_picon"
-			"The director of the hospital enters the dressing room of the Vigilant with a folded mattress. She puts it on the board table. At Tauron the children of the stevedores sleep in these beds during the double guards."
+			"The hospital director brings a folded mattress into Vigilant's cabin and sets it on the council table. On Tauron, dockworkers' children sleep on beds like this when their parents work double shifts."
 			"Virgon's engineer: I have the metal for a shuttle with bunk beds or for two repair shifts. The pilots already gave their opinion. This order carries your signature."
 			"choice"
 				"Give the turn to the family transport."

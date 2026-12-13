@@ -170,7 +170,7 @@ mission "BF Tauron Settlement"
 		log "Cyrannus - Frontera" "Tauron's debt" "The order of pursuit has been withdrawn after the signing of the agreement."
 
 government "BF Custodia de Eco"
-	"display name" "Custody of Eco"
+	"display name" "Echo Custody"
 	"player reputation" "-20"
 
 mission "BF Echo Origin"
@@ -331,7 +331,7 @@ mission "BF Echo Settlement"
 			label acta
 			action
 				set "bf eco public"
-			"Local custody receives all three copies. Depositaries will control each future transfer and recovery is terminated."
+			"The local custodians receive all three copies. They'll oversee every future transfer. The recovery is complete."
 				decline
 	on decline
 		set "bf eco closed"

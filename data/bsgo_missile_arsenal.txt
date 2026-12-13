@@ -265,7 +265,7 @@
 		"hull damage" "594"
 		"hit force" "28.8"
 		"piercing" "0.2"
-	"description" "The standard body-to-body combat guide balances the speed of rotation and the speed of sustained launch. The hull warheads favor the damage of shielding and partially avoid shields. The shield damage is less. It adapts to a fixed gun port. It carries compatible munition and resupplys in a military supplier."
+	"description" "The standard body-to-body combat guide balances the speed of rotation and the speed of sustained launch. The hull warheads favor the damage of shielding and partially avoid shields. The shield damage is less. It adapts to a fixed gun port. It carries compatible munition and resupply in a military supplier."
 
 "outfit" "Cylon Type B Bereaver Launcher (Shield)"
 	"plural" "Cylon Type B Bereaver Launcher (Shield) Units"
@@ -344,7 +344,7 @@
 		"hull damage" "594"
 		"hit force" "28.8"
 		"piercing" "0.2"
-	"description" "The standard body-to-body combat guide balances the speed of rotation and the speed of sustained launch. The hull warheads favor the damage of shielding and partially avoid shields. The shield damage is less. It adapts to a fixed gun port. It carries compatible munition and resupplys in a military supplier."
+	"description" "The standard body-to-body combat guide balances the speed of rotation and the speed of sustained launch. The hull warheads favor the damage of shielding and partially avoid shields. The shield damage is less. It adapts to a fixed gun port. It carries compatible munition and resupply in a military supplier."
 
 "outfit" "Colonial HD-82 Longbow Launcher (Shield)"
 	"plural" "Colonial HD-82 Longbow Launcher (Shield) Units"
@@ -581,7 +581,7 @@
 		"hull damage" "907.5"
 		"hit force" "44"
 		"piercing" "0.2"
-	"description" "A heavy load of short resistance rewards nearby attack passes. hull warheads favor the damage of shielding and partially avoid shields. Shield damage is smaller. It adapts to a fixed gun port. Bring compatible munition and resupply into a military supplier."
+	"description" "A heavy, short-endurance missile that rewards close attack runs. Hull warheads deal more hull damage and partly bypass shields, at the cost of lower shield damage. Fits a fixed gun port. Load compatible ammunition and resupply at a military outfitter."
 
 "outfit" "Cylon Breach Light Launcher (Shield)"
 	"plural" "Cylon Breach Light Launcher (Shield) Units"
@@ -660,7 +660,7 @@
 		"hull damage" "907.5"
 		"hit force" "44"
 		"piercing" "0.2"
-	"description" "A heavy load of short resistance rewards nearby attack passes. hull warheads favor the damage of shielding and partially avoid shields. Shield damage is smaller. It adapts to a fixed gun port. Bring compatible munition and resupply into a military supplier."
+	"description" "A heavy, short-endurance missile that rewards close attack runs. Hull warheads deal more hull damage and partly bypass shields, at the cost of lower shield damage. Fits a fixed gun port. Load compatible ammunition and resupply at a military outfitter."
 
 "outfit" "Colonial Crossbow Launcher (Shield)"
 	"plural" "Colonial Crossbow Launcher (Shield) Units"
@@ -905,7 +905,7 @@
 		"hull damage" "544.5"
 		"hit force" "26.4"
 		"piercing" "0.2"
-	"description" "Agile guidance helps reconnaissance ships attack evasive targets. hull warheads favor the damage of shielding and partially avoid shields. Shield damage is minor. It adapts to a fixed gun port. Carry compatible munition and resupply into a military supplier."
+	"description" "Agile guidance helps reconnaissance ships engage evasive targets. Hull warheads deal more hull damage and partly bypass shields, at the cost of lower shield damage. Fits a fixed gun port. Load compatible ammunition and resupply at a military outfitter."
 
 "outfit" "Cylon Type-12B Wyvern Launcher (Shield)"
 	"plural" "Cylon Type-12B Wyvern Launcher (Shield) Units"
@@ -984,7 +984,7 @@
 		"hull damage" "544.5"
 		"hit force" "26.4"
 		"piercing" "0.2"
-	"description" "Agile guidance helps reconnaissance ships attack evasive targets. hull warheads favor the damage of shielding and partially avoid shields. Shield damage is minor. It adapts to a fixed gun port. Carry compatible munition and resupply into a military supplier."
+	"description" "Agile guidance helps reconnaissance ships engage evasive targets. Hull warheads deal more hull damage and partly bypass shields, at the cost of lower shield damage. Fits a fixed gun port. Load compatible ammunition and resupply at a military outfitter."
 
 "outfit" "Colonial ASM-A9 Zephyr Launcher (Shield)"
 	"plural" "Colonial ASM-A9 Zephyr Launcher (Shield) Units"
@@ -1063,7 +1063,7 @@
 		"hull damage" "1402.5"
 		"hit force" "68"
 		"piercing" "0.35"
-	"description" "A slower penetration attack missile for attacks on larger hulls. hull warheads favor the damage of shielding and partially avoid shields. Shield damage is smaller. It adapts to a fixed gun port. Bring compatible munition and resupply into a military supplier."
+	"description" "A slower penetrator missile for attacking larger hulls. Hull warheads deal more hull damage and partly bypass shields, at the cost of lower shield damage. Fits a fixed gun port. Load compatible ammunition and resupply at a military outfitter."
 
 "outfit" "Cylon Type-2B Azazel Launcher (Shield)"
 	"plural" "Cylon Type-2B Azazel Launcher (Shield) Units"
@@ -1142,7 +1142,7 @@
 		"hull damage" "1402.5"
 		"hit force" "68"
 		"piercing" "0.35"
-	"description" "A slower penetration attack missile for attacks on larger hulls. hull warheads favor the damage of shielding and partially avoid shields. Shield damage is smaller. It adapts to a fixed gun port. Bring compatible munition and resupply into a military supplier."
+	"description" "A slower penetrator missile for attacking larger hulls. Hull warheads deal more hull damage and partly bypass shields, at the cost of lower shield damage. Fits a fixed gun port. Load compatible ammunition and resupply at a military outfitter."
 
 "outfit" "Colonial DFSR-18 Hornet Launcher (Shield)"
 	"plural" "Colonial DFSR-18 Hornet Launcher (Shield) Units"
@@ -1177,7 +1177,7 @@
 		"shield damage" "123.75"
 		"hull damage" "48.75"
 		"hit force" "6"
-	"description" "88 mm unguided rockets travel in a straight line. They cannot chase a fighter who dodges them. Shield warheads favor the destruction of barriers. The hull damage is smaller. It adapts to a fixed gun port. It carries compatible munition and resupplys in a military supplier."
+	"description" "88 mm unguided rockets travel in a straight line. They cannot chase a fighter who dodges them. Shield warheads favor the destruction of barriers. The hull damage is smaller. It adapts to a fixed gun port. It carries compatible munition and resupply in a military supplier."
 
 "outfit" "Colonial DFSR-18 Hornet Launcher (Hull)"
 	"plural" "Colonial DFSR-18 Hornet Launcher (Hull) Units"
@@ -1248,7 +1248,7 @@
 		"shield damage" "123.75"
 		"hull damage" "48.75"
 		"hit force" "6"
-	"description" "88 mm unguided rockets travel in a straight line. They cannot chase a fighter who dodges them. Shield warheads favor the destruction of barriers. The hull damage is smaller. It adapts to a fixed gun port. It carries compatible munition and resupplys in a military supplier."
+	"description" "88 mm unguided rockets travel in a straight line. They cannot chase a fighter who dodges them. Shield warheads favor the destruction of barriers. The hull damage is smaller. It adapts to a fixed gun port. It carries compatible munition and resupply in a military supplier."
 
 "outfit" "Cylon Type 9RP-C Hydra Launcher (Hull)"
 	"plural" "Cylon Type 9RP-C Hydra Launcher (Hull) Units"
@@ -1690,7 +1690,7 @@
 		"shield damage" "1815"
 		"hull damage" "715"
 		"hit force" "88"
-	"description" "The rapid experimental launches and means press the enemy's timely defense. Shield warheads favor the destruction of barriers. The damage to the hull is smaller. It adapts to a turret support. It carries compatible munition and resupplys in a military supplier."
+	"description" "The rapid experimental launches and means press the enemy's timely defense. Shield warheads favor the destruction of barriers. The damage to the hull is smaller. It adapts to a turret support. It carries compatible munition and resupply in a military supplier."
 
 "outfit" "Colonial Mangonel Tube (Shield)"
 	"plural" "Colonial Mangonel Tube (Shield) Units"
@@ -1733,7 +1733,7 @@
 		"shield damage" "1815"
 		"hull damage" "715"
 		"hit force" "88"
-	"description" "The rapid experimental launches and means press the enemy's timely defense. Shield warheads favor the destruction of barriers. The damage to the hull is minor. It adapts to a fixed gun port. It carries compatible munition and resupply in a military supplier."
+	"description" "Fast experimental medium missiles put pressure on enemy point defenses. Shield warheads are built to break shields and deal less hull damage. Fits a fixed gun port. Load compatible ammunition and resupply at a military outfitter."
 
 "outfit" "Colonial Mangonel Battery (Hull)"
 	"plural" "Colonial Mangonel Battery (Hull) Units"
@@ -1780,7 +1780,7 @@
 		"hull damage" "1815"
 		"hit force" "88"
 		"piercing" "0.2"
-	"description" "Rapid experimental launches and means press the enemy's point defense. hull warheads favor the damage of shielding and partially avoid shields. Shield damage is minor. It adapts to a turret support. Bring compatible munition and resupply into a military supplier."
+	"description" "Fast experimental medium missiles put pressure on enemy point defenses. Hull warheads deal more hull damage and partly bypass shields, at the cost of lower shield damage. Fits a turret mount. Load compatible ammunition and resupply at a military outfitter."
 
 "outfit" "Colonial Mangonel Tube (Hull)"
 	"plural" "Colonial Mangonel Tube (Hull) Units"
@@ -1824,7 +1824,7 @@
 		"hull damage" "1815"
 		"hit force" "88"
 		"piercing" "0.2"
-	"description" "The rapid experimental launches and means press the enemy's timely defense. The hull warheads favor the damage of the shielding and partially avoid the shields. The shield damage is minor. It adapts to a fixed gun port. It carries compatible munition and resupplys in a military supplier."
+	"description" "The rapid experimental launches and means press the enemy's timely defense. The hull warheads favor the damage of the shielding and partially avoid the shields. The shield damage is minor. It adapts to a fixed gun port. It carries compatible munition and resupply in a military supplier."
 
 "outfit" "Cylon Punisher Battery (Shield)"
 	"plural" "Cylon Punisher Battery (Shield) Units"
@@ -1870,7 +1870,7 @@
 		"shield damage" "1815"
 		"hull damage" "715"
 		"hit force" "88"
-	"description" "The rapid experimental launches and means press the enemy's timely defense. Shield warheads favor the destruction of barriers. The damage to the hull is smaller. It adapts to a turret support. It carries compatible munition and resupplys in a military supplier."
+	"description" "The rapid experimental launches and means press the enemy's timely defense. Shield warheads favor the destruction of barriers. The damage to the hull is smaller. It adapts to a turret support. It carries compatible munition and resupply in a military supplier."
 
 "outfit" "Cylon Punisher Tube (Shield)"
 	"plural" "Cylon Punisher Tube (Shield) Units"
@@ -1913,7 +1913,7 @@
 		"shield damage" "1815"
 		"hull damage" "715"
 		"hit force" "88"
-	"description" "The rapid experimental launches and means press the enemy's timely defense. Shield warheads favor the destruction of barriers. The damage to the hull is minor. It adapts to a fixed gun port. It carries compatible munition and resupply in a military supplier."
+	"description" "Fast experimental medium missiles put pressure on enemy point defenses. Shield warheads are built to break shields and deal less hull damage. Fits a fixed gun port. Load compatible ammunition and resupply at a military outfitter."
 
 "outfit" "Cylon Punisher Battery (Hull)"
 	"plural" "Cylon Punisher Battery (Hull) Units"
@@ -1960,7 +1960,7 @@
 		"hull damage" "1815"
 		"hit force" "88"
 		"piercing" "0.2"
-	"description" "Rapid experimental launches and means press the enemy's point defense. hull warheads favor the damage of shielding and partially avoid shields. Shield damage is minor. It adapts to a turret support. Bring compatible munition and resupply into a military supplier."
+	"description" "Fast experimental medium missiles put pressure on enemy point defenses. Hull warheads deal more hull damage and partly bypass shields, at the cost of lower shield damage. Fits a turret mount. Load compatible ammunition and resupply at a military outfitter."
 
 "outfit" "Cylon Punisher Tube (Hull)"
 	"plural" "Cylon Punisher Tube (Hull) Units"
@@ -2004,7 +2004,7 @@
 		"hull damage" "1815"
 		"hit force" "88"
 		"piercing" "0.2"
-	"description" "The rapid experimental launches and means press the enemy's timely defense. The hull warheads favor the damage of the shielding and partially avoid the shields. The shield damage is minor. It adapts to a fixed gun port. It carries compatible munition and resupplys in a military supplier."
+	"description" "The rapid experimental launches and means press the enemy's timely defense. The hull warheads favor the damage of the shielding and partially avoid the shields. The shield damage is minor. It adapts to a fixed gun port. It carries compatible munition and resupply in a military supplier."
 
 "outfit" "Colonial Heavy Missile Battery (Shield)"
 	"plural" "Colonial Heavy Missile Battery (Shield) Units"
@@ -2184,7 +2184,7 @@
 		"hull damage" "4125"
 		"hit force" "200"
 		"piercing" "0.2"
-	"description" "Heavy armoured missiles are slower to turn but harder to intercept. hull warheads favor the damage of armor and partially avoid shields. Shield damage is smaller. It adapts to a fixed gun port. Carry compatible munition and resupply into a military supplier."
+	"description" "Armored heavy missiles turn more slowly but are harder to intercept. Hull warheads deal more hull damage and partly bypass shields, at the cost of lower shield damage. Fits a fixed gun port. Load compatible ammunition and resupply at a military outfitter."
 
 "outfit" "Cylon Heavy Missile Battery (Shield)"
 	"plural" "Cylon Heavy Missile Battery (Shield) Units"
@@ -2364,7 +2364,7 @@
 		"hull damage" "4125"
 		"hit force" "200"
 		"piercing" "0.2"
-	"description" "Heavy armoured missiles are slower to turn but harder to intercept. hull warheads favor the damage of armor and partially avoid shields. Shield damage is smaller. It adapts to a fixed gun port. Carry compatible munition and resupply into a military supplier."
+	"description" "Armored heavy missiles turn more slowly but are harder to intercept. Hull warheads deal more hull damage and partly bypass shields, at the cost of lower shield damage. Fits a fixed gun port. Load compatible ammunition and resupply at a military outfitter."
 
 "outfit" "Colonial Trebuchet Battery (Shield)"
 	"plural" "Colonial Trebuchet Battery (Shield) Units"
@@ -2500,7 +2500,7 @@
 		"hull damage" "5940"
 		"hit force" "288"
 		"piercing" "0.2"
-	"description" "An experimental siege missile exchanges close monitoring for resistance and impact. hull warheads favor the damage of shielding and partially avoid shields. Shield damage is minor. It adapts to a turret support. It carries compatible munition and resupplys in a military supplier."
+	"description" "An experimental siege missile exchanges close monitoring for resistance and impact. hull warheads favor the damage of shielding and partially avoid shields. Shield damage is minor. It adapts to a turret support. It carries compatible munition and resupply in a military supplier."
 
 "outfit" "Colonial Trebuchet Tube (Hull)"
 	"plural" "Colonial Trebuchet Tube (Hull) Units"
@@ -2680,7 +2680,7 @@
 		"hull damage" "5940"
 		"hit force" "288"
 		"piercing" "0.2"
-	"description" "An experimental siege missile exchanges close monitoring for resistance and impact. hull warheads favor the damage of shielding and partially avoid shields. Shield damage is minor. It adapts to a turret support. It carries compatible munition and resupplys in a military supplier."
+	"description" "An experimental siege missile exchanges close monitoring for resistance and impact. hull warheads favor the damage of shielding and partially avoid shields. Shield damage is minor. It adapts to a turret support. It carries compatible munition and resupply in a military supplier."
 
 "outfit" "Cylon Eviscerator Tube (Hull)"
 	"plural" "Cylon Eviscerator Tube (Hull) Units"
@@ -2912,7 +2912,7 @@
 		"hull damage" "3630"
 		"hit force" "176"
 		"piercing" "0.2"
-	"description" "The three-shot slugs share one target and consume one bullet per missile. hull warheads favor the damage of shielding and partially avoid shields. Shield damage is smaller. It adapts to a fixed gun port. Carry compatible munition and resupply into a military supplier."
+	"description" "Staggered salvos of three missiles share a target and consume one round per missile. Hull warheads deal more hull damage and partly bypass shields, at the cost of lower shield damage. Fits a fixed gun port. Load compatible ammunition and resupply at a military outfitter."
 
 "outfit" "Cylon Saturation XL Battery (Shield)"
 	"plural" "Cylon Saturation XL Battery (Shield) Units"
@@ -3100,7 +3100,7 @@
 		"hull damage" "3630"
 		"hit force" "176"
 		"piercing" "0.2"
-	"description" "Four-shot saturation saves share one target and consume one bullet per missile. hull warheads favor shield damage and partially avoid shields. Shield damage is smaller. It adapts to a fixed gun port. Bring compatible munition and resupply into a military supplier."
+	"description" "Four-missile saturation salvos share a target and consume one round per missile. Hull warheads deal more hull damage and partly bypass shields, at the cost of lower shield damage. Fits a fixed gun port. Load compatible ammunition and resupply at a military outfitter."
 
 "outfit" "Colonial Pegasus Battery (Shield)"
 	"plural" "Colonial Pegasus Battery (Shield) Units"
@@ -3242,7 +3242,7 @@
 		"hull damage" "5940"
 		"hit force" "288"
 		"piercing" "0.2"
-	"description" "A precision capital battery throws a two-shot save to the selected target. hull warheads favor shield damage and partially avoid shields. Shield damage is smaller. It adapts to a turret support. Bring compatible munition and resupply into a military supplier."
+	"description" "A precision capital battery fires a two-shot salvo at the selected target. Hull warheads deal more hull damage and partly bypass shields, at the cost of lower shield damage. Fits a turret mount. Load compatible ammunition and resupply at a military outfitter."
 
 "outfit" "Colonial Pegasus Tube (Hull)"
 	"plural" "Colonial Pegasus Tube (Hull) Units"
@@ -3430,7 +3430,7 @@
 		"hull damage" "5940"
 		"hit force" "288"
 		"piercing" "0.2"
-	"description" "A precision capital battery throws a two-shot save to the selected target. hull warheads favor shield damage and partially avoid shields. Shield damage is smaller. It adapts to a turret support. Bring compatible munition and resupply into a military supplier."
+	"description" "A precision capital battery fires a two-shot salvo at the selected target. Hull warheads deal more hull damage and partly bypass shields, at the cost of lower shield damage. Fits a turret mount. Load compatible ammunition and resupply at a military outfitter."
 
 "outfit" "Cylon Basestar Tube (Hull)"
 	"plural" "Cylon Basestar Tube (Hull) Units"
@@ -3563,7 +3563,7 @@
 		"hull damage" "23100"
 		"hit force" "300"
 		"piercing" "0.2"
-	"description" "A slow and interceptable siege torpedo carries a large surface warhead. It never drains energy or fuel. The hull warheads favor the shield damage and partially avoid shields. The shield damage is minor. It adapts to a fixed gun port. It carries compatible munition and resupplys in a military supplier."
+	"description" "A slow and interceptable siege torpedo carries a large surface warhead. It never drains energy or fuel. The hull warheads favor the shield damage and partially avoid shields. The shield damage is minor. It adapts to a fixed gun port. It carries compatible munition and resupply in a military supplier."
 
 "outfit" "Cylon Nuclear Torpedo Launcher (Shield)"
 	"plural" "Cylon Nuclear Torpedo Launcher (Shield) Units"
@@ -3650,7 +3650,7 @@
 		"hull damage" "23100"
 		"hit force" "300"
 		"piercing" "0.2"
-	"description" "A slow and interceptable siege torpedo carries a large surface warhead. It never drains energy or fuel. The hull warheads favor the shield damage and partially avoid shields. The shield damage is minor. It adapts to a fixed gun port. It carries compatible munition and resupplys in a military supplier."
+	"description" "A slow and interceptable siege torpedo carries a large surface warhead. It never drains energy or fuel. The hull warheads favor the shield damage and partially avoid shields. The shield damage is minor. It adapts to a fixed gun port. It carries compatible munition and resupply in a military supplier."
 
 "outfitter" "BSG Colonial Missile Arsenal"
 	"Colonial HD-70 Lightning Launcher (Shield)"

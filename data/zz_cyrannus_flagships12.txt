@@ -694,7 +694,7 @@
 			"Registro naval"
 	"message"
 		"word"
-			"Vigil-6: Axiom has opened a service record at Ferrum Relay. Mnemosyne retains the memories under his own signature."
+			"Vigil-6: Axiom has opened a service record at Ferrum Relay. Mnemosyne holds the memories under its own signature."
 
 "news" "BSG12 Cylon Dispatch Obsidian Works"
 	"location"
@@ -707,7 +707,7 @@
 			"Registro naval"
 	"message"
 		"word"
-			"Vigil-6: Axiom has opened a service record at Obsidian Works. Mnemosyne retains the memories under his own signature."
+			"Vigil-6: Axiom has opened a service record at Obsidian Works. Mnemosyne holds the memories under its own signature."
 
 "news" "BSG12 Cylon Dispatch Sector Cylon"
 	"location"
@@ -729,5 +729,5 @@
 			"Registro naval"
 	"message"
 		"word"
-			"Vigil-6: Axiom has opened a service record in Cylon Sector. Mnemosyne retains the memories under its own signature."
+			"Vigil-6: Axiom has opened a service record in the Cylon Sector. Mnemosyne holds the memories under its own signature."
 

@@ -68,7 +68,7 @@ news "BSG JU Colonial Lead"
 			"Amara Dain"
 	message
 		word
-			"The Sagitton commission has concluded its hearing. The next file compares industrial guarantees. The witnesses of the furnaces can leave their notice in Forgewater."
+			"The Sagittaron commission has concluded its hearing. The next file compares industrial guarantees. The witnesses of the furnaces can leave their notice in Forgewater."
 
 news "BSG JU Cylon Lead"
 	location

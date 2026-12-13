@@ -58,7 +58,7 @@
 			"Caprica Radio"
 	"message"
 		"word"
-			"The co-operative of the coast taxes arrivals to the high port for those waiting on the surface. On Sundays it gives the canal to the families of the crews."
+			"The coastal cooperative records arrivals at the high port for people waiting on the surface. On Sundays it turns the channel over to the crews' families."
 
 "news" "BSG Port Report caprica_transit"
 	"location"
@@ -82,7 +82,7 @@
 			"Boiler mill"
 	"message"
 		"word"
-			"Apprentices compare unions of two hulls of different age. The oldest crew lends a piece of their bench to do so without interrupting repairs."
+			"Apprentices compare welds on two hulls of different ages. The most experienced crew lends them part of its workbench so they can do it without holding up repairs."
 			"The school band can rehearse on the dam when the cranes are anchored; welders go on to collect the scores."
 
 "news" "BSG Port Report picon_surface"
@@ -119,7 +119,7 @@
 			"Table of the quarry"
 	"message"
 		"word"
-			"The miners have again bet on the accuracy of the dock tilt. This month's prize is to choose the first exit of the relay, with the approval of the foreman."
+			"The miners are betting on the accuracy of the dock scales again. This month's winner gets to pick the first departure of the next shift, subject to the foreman's approval."
 
 "news" "BSG Port Report virgon_window"
 	"location"

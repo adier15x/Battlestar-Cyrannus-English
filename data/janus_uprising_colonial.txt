@@ -1,6 +1,6 @@
 mission "BSG JU Colonial Archive"
 	name "The shift without escort"
-	description "He's carrying the Sagittare Book of Relays to Alecto to cross-check the Armistice Guards."
+	description "Take the Sagittaron watch log to Alecto to cross-check the Armistice watches."
 	landing
 	minor
 	repeat
@@ -114,7 +114,7 @@ mission "BSG JU Colonial Evacuation"
 
 mission "BSG JU Colonial Recovery"
 	name "The oven without Admiral"
-	description "It disables the steel strap liaison ship at Sable Mill and lands to deliver the berth to the crews."
+	description "Disable the liaison ship Steel Strap in Sable Mill. Land to turn the berth over to the crews."
 	landing
 	minor
 	repeat
@@ -154,7 +154,7 @@ mission "BSG JU Colonial Recovery"
 
 mission "BSG JU Colonial Settlement"
 	name "The Last Trusters"
-	description "Resupplys at Lantern Anchorage, addresses the Retreat Act at Cold Crucible and presents the documents on Foundry Road."
+	description "Resupply at Lantern Anchorage, board Withdrawal Act in Cold Crucible, and present the documents at Foundry Road."
 	landing
 	minor
 	repeat

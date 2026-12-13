@@ -1,6 +1,6 @@
 "mission" "BSG LW063 Civil Contract 01"
 	"name" "Civil contract: Fresh food"
-	"description" "Delivery 4 tons of fresh food to Sable Mill Anchorage. Reward: 18000 credits."
+	"description" "Deliver 4 tons of fresh food to Sable Mill Anchorage. Reward: 18000 credits."
 	"job"
 	"repeat"
 	"source" "Demeter Reach Anchorage"
@@ -18,7 +18,7 @@
 
 "mission" "BSG LW063 Civil Contract 02"
 	"name" "Civil contract: fishery products"
-	"description" "Delivery 4 tons of fishery products to Harvest Road Anchorage. Reward: 18000 credits."
+	"description" "Deliver 4 tons of fishery products to Harvest Road Anchorage. Reward: 18000 credits."
 	"job"
 	"repeat"
 	"source" "Pelagos Anchorage"
@@ -36,7 +36,7 @@
 
 "mission" "BSG LW063 Civil Contract 03"
 	"name" "Civil contract: Agricultural seeds"
-	"description" "Delivery 4 tons of agricultural seeds to Dimeter Reach Anchorage. Reward: 18000 credits."
+	"description" "Deliver 4 tons of agricultural seeds to Dimeter Reach Anchorage. Reward: 18000 credits."
 	"job"
 	"repeat"
 	"source" "Alecto Fields Anchorage"
@@ -54,7 +54,7 @@
 
 "mission" "BSG LW063 Civil Contract 04"
 	"name" "Civil contract: Workshop tools"
-	"description" "Delivery 4 tons of workshop tools to Forgewater Anchorage. Reward: 18000 credits."
+	"description" "Deliver 4 tons of workshop tools to Forgewater Anchorage. Reward: 18000 credits."
 	"job"
 	"repeat"
 	"source" "Sable Mill Anchorage"
@@ -72,7 +72,7 @@
 
 "mission" "BSG LW063 Civil Contract 05"
 	"name" "Civilian contract: Drinking water"
-	"description" "Delivery 4 tons of drinking water to Dimeter Reach Anchorage. Reward: 18000 credits."
+	"description" "Deliver 4 tons of drinking water to Dimeter Reach Anchorage. Reward: 18000 credits."
 	"job"
 	"repeat"
 	"source" "Tethys Ice Anchorage"
@@ -90,7 +90,7 @@
 
 "mission" "BSG LW063 Civil Contract 06"
 	"name" "Civil contract: Geological samples"
-	"description" "Delivery 4 tons of geologic samples to Asterion Rim Anchorage. Reward: 18000 credits."
+	"description" "Deliver 4 tons of geologic samples to Asterion Rim Anchorage. Reward: 18000 credits."
 	"job"
 	"repeat"
 	"source" "Silent Meridian Anchorage"
@@ -108,7 +108,7 @@
 
 "mission" "BSG LW063 Civil Contract 07"
 	"name" "Civil contract: Commercial funds"
-	"description" "Delivery 4 tons of commercial goods to Pelagos Anchorage. Reward: 18000 credits."
+	"description" "Deliver 4 tons of commercial goods to Pelagos Anchorage. Reward: 18000 credits."
 	"job"
 	"repeat"
 	"source" "Harvest Road Anchorage"
@@ -126,7 +126,7 @@
 
 "mission" "BSG LW063 Civil Contract 08"
 	"name" "Civil contract: Mineral samples"
-	"description" "Delivery 4 tons of mineral samples to Sable Mill Anchorage. Reward: 18000 credits."
+	"description" "Deliver 4 tons of mineral samples to Sable Mill Anchorage. Reward: 18000 credits."
 	"job"
 	"repeat"
 	"source" "Kestrel Basin Anchorage"
@@ -144,7 +144,7 @@
 
 "mission" "BSG LW063 Civil Contract 09"
 	"name" "Civil contract: Refinery filters"
-	"description" "Delivery 4 tons of refining filters to Forgewater Anchorage. Reward: 18000 credits."
+	"description" "Deliver 4 tons of refining filters to Forgewater Anchorage. Reward: 18000 credits."
 	"job"
 	"repeat"
 	"source" "Tylium Steps Anchorage"
@@ -162,7 +162,7 @@
 
 "mission" "BSG LW063 Civil Contract 10"
 	"name" "Civilian contract: civilian spare parts"
-	"description" "Delivery 4 tons of civilian spare parts to tylium Steps Anchorage. Reward: 18000 credits."
+	"description" "Deliver 4 tons of civilian spare parts to Tylium Steps Anchorage. Reward: 18000 credits."
 	"job"
 	"repeat"
 	"source" "Forgewater Anchorage"
@@ -180,7 +180,7 @@
 
 "mission" "BSG LW063 Civil Contract 11"
 	"name" "Civil contract: Scientific instruments"
-	"description" "Delivery 4 tons of scientific instruments to Unlit Archive Anchorage. Reward: 18000 credits."
+	"description" "Deliver 4 tons of scientific instruments to Unlit Archive Anchorage. Reward: 18000 credits."
 	"job"
 	"repeat"
 	"source" "Asterion Rim Anchorage"
@@ -198,7 +198,7 @@
 
 "mission" "BSG LW063 Civil Contract 12"
 	"name" "Civil contract: Copies of files"
-	"description" "Delivers 4 tons of file copies to Asterion Rim Anchorage. Reward: 18000 credits."
+	"description" "Deliver 4 tons of file copies to Asterion Rim Anchorage. Reward: 18000 credits."
 	"job"
 	"repeat"
 	"source" "Unlit Archive Anchorage"
@@ -216,7 +216,7 @@
 
 "mission" "BSG LW063 Civil Contract 13"
 	"name" "Civil contract: Commercial funds"
-	"description" "Delivery 4 tons of commercial goods to Last Lantern Anchorage. Reward: 18000 credits."
+	"description" "Deliver 4 tons of commercial goods to Last Lantern Anchorage. Reward: 18000 credits."
 	"job"
 	"repeat"
 	"source" "Ferrum Relay Anchorage"
@@ -234,7 +234,7 @@
 
 "mission" "BSG LW063 Civil Contract 14"
 	"name" "Civil contract: Maintenance of food"
-	"description" "Delivery of 4 tons of preserved food to Last Lantern Anchorage. Reward: 18000 credits."
+	"description" "Deliver 4 tons of preserved food to Last Lantern Anchorage. Reward: 18000 credits."
 	"job"
 	"repeat"
 	"source" "Red Silo Anchorage"
@@ -252,7 +252,7 @@
 
 "mission" "BSG LW063 Civil Contract 15"
 	"name" "Civil contract: Mineral samples"
-	"description" "Delivery 4 tons of mineral samples to Foundry Road Anchorage. Reward: 18000 credits."
+	"description" "Deliver 4 tons of mineral samples to Foundry Road Anchorage. Reward: 18000 credits."
 	"job"
 	"repeat"
 	"source" "Vector Quarry Anchorage"
@@ -270,7 +270,7 @@
 
 "mission" "BSG LW063 Civil Contract 16"
 	"name" "Civil contract: Industrial filters"
-	"description" "Delivery 4 tons of industrial filters to Foundry Road Anchorage. Reward: 18000 credits."
+	"description" "Deliver 4 tons of industrial filters to Foundry Road Anchorage. Reward: 18000 credits."
 	"job"
 	"repeat"
 	"source" "Ash Refinery Anchorage"
@@ -306,7 +306,7 @@
 
 "mission" "BSG LW063 Civil Contract 18"
 	"name" "Civil contract: Geological samples"
-	"description" "Delivery 4 tons of geologic samples to Foundry Road Anchorage. Reward: 18000 credits."
+	"description" "Deliver 4 tons of geologic samples to Foundry Road Anchorage. Reward: 18000 credits."
 	"job"
 	"repeat"
 	"source" "Nocturne Well Anchorage"
@@ -324,7 +324,7 @@
 
 "mission" "BSG LW063 Civil Contract 19"
 	"name" "Civil Contract: Civil Tools"
-	"description" "Delivery of 4 tons of civilian tools to Obsidian Works Anchorage. Reward: 18000 credits."
+	"description" "Deliver 4 tons of civilian tools to Obsidian Works Anchorage. Reward: 18000 credits."
 	"job"
 	"repeat"
 	"source" "Foundry Road Anchorage"
@@ -342,7 +342,7 @@
 
 "mission" "BSG LW063 Civil Contract 20"
 	"name" "Civilian contract: Drinking water"
-	"description" "Delivery 4 tons of drinking water to Red Silo Anchorage. Reward: 18000 credits."
+	"description" "Deliver 4 tons of drinking water to Red Silo Anchorage. Reward: 18000 credits."
 	"job"
 	"repeat"
 	"source" "Cold Crucible Anchorage"
@@ -360,7 +360,7 @@
 
 "mission" "BSG LW063 Civil Contract 21"
 	"name" "Civil contract: Mineral samples"
-	"description" "Delivery 4 tons of mineral samples to Foundry Road Anchorage. Reward: 18000 credits."
+	"description" "Deliver 4 tons of mineral samples to Foundry Road Anchorage. Reward: 18000 credits."
 	"job"
 	"repeat"
 	"source" "Murmur Shelf Anchorage"
@@ -378,7 +378,7 @@
 
 "mission" "BSG LW063 Civil Contract 22"
 	"name" "Civilian contract: civilian spare parts"
-	"description" "Delivery 4 tons of civilian spare parts to Ash Refinery Anchorage. Reward: 18000 credits."
+	"description" "Deliver 4 tons of civilian spare parts to Ash Refinery Anchorage. Reward: 18000 credits."
 	"job"
 	"repeat"
 	"source" "Obsidian Works Anchorage"
@@ -396,7 +396,7 @@
 
 "mission" "BSG LW063 Civil Contract 23"
 	"name" "Civil contract: Provisions"
-	"description" "Delivery of 4 tons of provisions to Ferrum Relay Anchorage. Reward: 18000 credits."
+	"description" "Deliver 4 tons of provisions to Ferrum Relay Anchorage. Reward: 18000 credits."
 	"job"
 	"repeat"
 	"source" "Last Lantern Anchorage"
@@ -414,7 +414,7 @@
 
 "mission" "BSG LW063 Civil Contract 24"
 	"name" "Civil contract: scientific records"
-	"description" "Delivers 4 tons of scientific records to Broken Halo Anchorage. Rewards: 18000 credits."
+	"description" "Deliver 4 tons of scientific records to Broken Halo Anchorage. Rewards: 18000 credits."
 	"job"
 	"repeat"
 	"source" "Dark Sound Anchorage"
@@ -450,7 +450,7 @@
 
 "mission" "BSG LW063 Civil Contract 26"
 	"name" "Civilian contract: civilian spare parts"
-	"description" "Delivery 4 tons of civilian spare parts to Cyrannus Transfer Terminal. Reward: 18000 credits."
+	"description" "Deliver 4 tons of civilian spare parts to Cyrannus Transfer Terminal. Reward: 18000 credits."
 	"job"
 	"repeat"
 	"source" "Picon Orbital Yards"
@@ -468,7 +468,7 @@
 
 "mission" "BSG LW063 Civil Contract 27"
 	"name" "Civil contract: Cereals"
-	"description" "Delivery 4 tons of cereals to Caprica Highport. Reward: 18000 credits."
+	"description" "Deliver 4 tons of cereals to Caprica Highport. Reward: 18000 credits."
 	"job"
 	"repeat"
 	"source" "Sagittaron Grain Exchange"
@@ -486,7 +486,7 @@
 
 "mission" "BSG LW063 Civil Contract 28"
 	"name" "Civil contract: Commercial funds"
-	"description" "Delivery 4 tons of commercial goods to Virgon Transit Hub. Reward: 18000 credits."
+	"description" "Deliver 4 tons of commercial goods to Virgon Transit Hub. Reward: 18000 credits."
 	"job"
 	"repeat"
 	"source" "Cyrannus Transfer Terminal"
@@ -522,7 +522,7 @@
 
 "mission" "BSG LW063 Civil Contract 30"
 	"name" "Civil contract: Mineral samples"
-	"description" "Delivery 4 tons of mineral samples to Picon Orbital Yards. Reward: 18000 credits."
+	"description" "Deliver 4 tons of mineral samples to Picon Orbital Yards. Reward: 18000 credits."
 	"job"
 	"repeat"
 	"source" "Tauron Ore Exchange"
@@ -540,7 +540,7 @@
 
 "mission" "BSG LW063 Civil Contract 31"
 	"name" "Civil contract: Weather records"
-	"description" "Delivery 4 tons of weather records to Cyrannus Transfer Terminal. Reward: 18000 credits."
+	"description" "Deliver 4 tons of weather records to Cyrannus Transfer Terminal. Reward: 18000 credits."
 	"job"
 	"repeat"
 	"source" "Vigil Listening Post"
@@ -558,7 +558,7 @@
 
 "mission" "BSG LW063 Civil Contract 32"
 	"name" "Civilian contract: Recyclable material"
-	"description" "Delivery 4 tons of recyclable material to Bastion Service Array. Reward: 18000 credits."
+	"description" "Deliver 4 tons of recyclable material to Bastion Service Array. Reward: 18000 credits."
 	"job"
 	"repeat"
 	"source" "Ragnar Salvage Anchorage"
@@ -576,7 +576,7 @@
 
 "mission" "BSG LW063 Civil Contract 33"
 	"name" "Civil contract: Commercial documentation"
-	"description" "Delivery 4 tons of commercial documentation to Nexus Logistics Ring. Reward: 18000 credits."
+	"description" "Deliver 4 tons of commercial documentation to Nexus Logistics Ring. Reward: 18000 credits."
 	"job"
 	"repeat"
 	"source" "Armistice Customs Ring"
@@ -594,7 +594,7 @@
 
 "mission" "BSG LW063 Civil Contract 34"
 	"name" "Civil contract: Food"
-	"description" "Delivery 4 tons of food to Bastion Service Array. Reward: 18000 credits."
+	"description" "Deliver 4 tons of food to Bastion Service Array. Reward: 18000 credits."
 	"job"
 	"repeat"
 	"source" "Hera Convoy Anchorage"
@@ -612,7 +612,7 @@
 
 "mission" "BSG LW063 Civil Contract 35"
 	"name" "Civil Contract: Civil Tools"
-	"description" "Delivery 4 tons of civilian tools to Cinder Repair Platform. Reward: 18000 credits."
+	"description" "Deliver 4 tons of civilian tools to Cinder Repair Platform. Reward: 18000 credits."
 	"job"
 	"repeat"
 	"source" "Bastion Service Array"
@@ -630,7 +630,7 @@
 
 "mission" "BSG LW063 Civil Contract 36"
 	"name" "Civil contract: Commercial funds"
-	"description" "Delivery of 4 tons of commercial goods to Foundry Assembly Dock. Reward: 18000 credits."
+	"description" "Deliver 4 tons of commercial goods to Foundry Assembly Dock. Reward: 18000 credits."
 	"job"
 	"repeat"
 	"source" "Nexus Logistics Ring"
@@ -648,7 +648,7 @@
 
 "mission" "BSG LW063 Civil Contract 37"
 	"name" "Civilian contract: civilian components"
-	"description" "Delivery 4 tons of civilian components to Cinder Repair Platform. Reward: 18000 credits."
+	"description" "Deliver 4 tons of civilian components to Cinder Repair Platform. Reward: 18000 credits."
 	"job"
 	"repeat"
 	"source" "Foundry Assembly Dock"
@@ -666,7 +666,7 @@
 
 "mission" "BSG LW063 Civil Contract 38"
 	"name" "Civilian contract: civilian spare parts"
-	"description" "Delivery 4 tons of civilian spare parts to Bastion Service Array. Reward: 18000 credits."
+	"description" "Deliver 4 tons of civilian spare parts to Bastion Service Array. Reward: 18000 credits."
 	"job"
 	"repeat"
 	"source" "Cinder Repair Platform"
@@ -684,7 +684,7 @@
 
 "mission" "BSG LW063 Civil Contract 39"
 	"name" "Civilian contract: Fuel filters"
-	"description" "Delivery 4 tons of fuel filters to Coldwell Ore Siding. Reward: 18000 credits."
+	"description" "Deliver 4 tons of fuel filters to Coldwell Ore Siding. Reward: 18000 credits."
 	"job"
 	"repeat"
 	"source" "Needle Fuel Exchange"
@@ -702,7 +702,7 @@
 
 "mission" "BSG LW063 Civil Contract 40"
 	"name" "Civilian contract: medical supplies"
-	"description" "Delivery of 4 tons of medical supplies to Needle Fuel Exchange. Reward: 18000 credits."
+	"description" "Deliver 4 tons of medical supplies to Needle Fuel Exchange. Reward: 18000 credits."
 	"job"
 	"repeat"
 	"source" "Mercy Cooperative Dock"
@@ -720,7 +720,7 @@
 
 "mission" "BSG LW063 Civil Contract 41"
 	"name" "Civil contract: Mineral samples"
-	"description" "Delivery of 4 tons of mineral samples to Needle Fuel Exchange. Reward: 18000 credits."
+	"description" "Deliver 4 tons of mineral samples to Needle Fuel Exchange. Reward: 18000 credits."
 	"job"
 	"repeat"
 	"source" "Coldwell Ore Siding"
@@ -738,7 +738,7 @@
 
 "mission" "BSG LW063 Civil Contract 42"
 	"name" "Civil Contract: Copies of Archaeological Records"
-	"description" "Delivery 4 tons of copies of archaeological records to Mercy Cooperative Dock. Reward: 18000 credits."
+	"description" "Deliver 4 tons of copies of archaeological records to Mercy Cooperative Dock. Reward: 18000 credits."
 	"job"
 	"repeat"
 	"source" "Blackglass Inspection Dock"

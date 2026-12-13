@@ -278,7 +278,7 @@
 			"Iria Vale"
 	"message"
 		"word"
-			"Iria Vale: The Vigilant remains with the Forgewater workshops. Their mechanics share the maintenance shift with civilians."
+			"Iria Vale: Vigilant is still berthed near the Forgewater workshops. Her mechanics share the maintenance shift with the civilian crews."
 
 "news" "BSG11 Peregrine Service"
 	"location"
@@ -310,7 +310,7 @@
 			"Port office"
 	"message"
 		"word"
-			"Neris: Peregrine returns to Picon for the relief of his crews. The Vigilant receives the reports of those returning."
+			"Neris: Peregrine is returning to Picon for a crew change. Vigilant is taking reports from the crews coming back."
 
 "news" "BSG11 Peregrine Evacuation"
 	"location"
@@ -464,7 +464,7 @@
 			"Supply office"
 	"message"
 		"word"
-			"Tethys warehouses already receive Hera manifests. Transports share space with families and industrial crews."
+			"The Tethys depots are receiving Hera's manifests again. Transports are sharing space with families and industrial crews."
 
 "news" "BSG11 Ragnar Cylon Depot"
 	"location"

@@ -23,7 +23,7 @@
 		"set" "bsg colonial deposit confirmed"
 		"dialog" "The study confirms valuable mineral. Accept the mining defense contract in this work bag to send the miner."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "visit"
 		"dialog" "Colonial Mining - Ragnar Belt Survey: Scan the Survey asteroid marked Ragnar Belt with a load scanner. Return to base to send a miner."
 
@@ -64,7 +64,7 @@
 		"clear" "bsg colonial deposit confirmed"
 		"dialog" "The miner survived the attack and secured the place of extraction."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "visit"
 		"dialog" "Colonial Minery - Defend the Extraction: Jump to Ragnar Belt keeps the miner alive and eliminates rival assailants. Return to base for 120,000 credits. Merits of service: +4 in case of success."
 
@@ -100,7 +100,7 @@
 		"payment" "95000"
 		"dialog" "The rival extraction operation has been closed."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "visit"
 		"dialog" "Colonial strike: stop the rival minery: Destroy or capture the rival miner in Hera Threshold. Your fighter escort can attack you. Return to base for 95,000 credits. Meritos de servicio: +4 in case of success."
 
@@ -131,7 +131,7 @@
 		"payment" "110000"
 		"dialog" "The freighter has arrived at its destination, supplies are safe."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "visit"
 		"dialog" "The traffic control still awaits the arrival of the freighter to the system."
 
@@ -168,7 +168,7 @@
 		"payment" "135000"
 		"dialog" "The delivery of rival supplies has been intercepted."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "visit"
 		"dialog" "Colonial attack: intercept the convoy: Hunt the rival freighter marked on Tauron Passage. Destroy or capture it and then return to base to obtain 135 000 credits. Merits of service: +5 in case of success."
 
@@ -197,7 +197,7 @@
 		"set" "bsg cylon deposit confirmed"
 		"dialog" "The study confirms valuable mineral. Accept the mining defense contract in this work bag to send the miner."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "visit"
 		"dialog" "Cylon Mining - Hera Threshold Survey: Scan the Survey asteroid marked on Hera Threshold with a load scanner. Return to base to send a miner."
 
@@ -238,7 +238,7 @@
 		"clear" "bsg cylon deposit confirmed"
 		"dialog" "The miner survived the attack and secured the place of extraction."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "visit"
 		"dialog" "Cylon Mining - Defend the extraction: Jump to the Hera Threshold protects the mining ship and eliminates rival attackers. Return to base to receive 120,000 credits. Merits of service: +4 upon completion of the contract."
 
@@ -274,7 +274,7 @@
 		"payment" "95000"
 		"dialog" "The rival extraction operation has been closed."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "visit"
 		"dialog" "Attack Cylon - Stop the rival extraction: Destroy or capture the rival mining ship in Ragnar Belt. Your escort fighters can attack you. Return to the base to receive 95,000 credits. Merits of service: +4 upon completion of the contract."
 
@@ -305,7 +305,7 @@
 		"payment" "110000"
 		"dialog" "The freighter has arrived at its destination, supplies are safe."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "visit"
 		"dialog" "The traffic control still awaits the arrival of the freighter to the system."
 
@@ -342,6 +342,6 @@
 		"payment" "135000"
 		"dialog" "The delivery of rival supplies has been intercepted."
 		"message"
-			"text" "Intendency: Payment registered. <payment>."
+			"text" "Quartermaster: Payment registered. <payment>."
 	"on" "visit"
 		"dialog" "Attack Cylon - Intercept the convoy: Locate the rival freighter signposted in the Virgon Strait. Destroy or capture it and return to the base to receive 135,000 credits. Meritos de servicio: +5 upon completion of the contract."

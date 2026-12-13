@@ -116,7 +116,7 @@ mission "BF Fragments Read"
 
 mission "BF Fragments Route"
 	name "Witnesses of the shutdown"
-	description "Transports to Quilla-17 and two stands to the Last Lantern forum. The unit has asked to be allowed to testify in person."
+	description "Take Quilla-17 and two evidence records to the forum at Last Lantern. The unit has asked to testify in person."
 	landing
 	minor
 	repeat
@@ -162,7 +162,7 @@ mission "BF Fragments Route"
 
 mission "BF Heat Observe"
 	name "The scum that comes back"
-	description "Cross Murmur Shelf with Ash Refinery seal. Deliver it to Obsidian to cross-check the rejected charges."
+	description "Cross Murmur Shelf with the seal from Ash Refinery. Deliver it to Obsidian so the rejected shipments can be cross-checked."
 	landing
 	minor
 	repeat
@@ -192,7 +192,7 @@ mission "BF Heat Observe"
 
 mission "BF Heat Refit"
 	name "The reserve cradle"
-	description "Escort Termica Seven transport from Obsidian to Broken Halo. Keep the crew and land when the transport arrives with you."
+	description "Escort the transport Termica Siete from Obsidian to Broken Halo. Keep its crew safe and land once the transport arrives with you."
 	landing
 	minor
 	repeat

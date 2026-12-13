@@ -1,8 +1,8 @@
 "government" "BSG Survey Target"
-	"display name" "Objective of the survey"
+	"display name" "Survey Target"
 
 "ship" "BSG Survey Asteroid"
-	"display name" "Asteroid study"
+	"display name" "Asteroid Survey"
 	"sprite" "asteroid/large metal/spin"
 	"thumbnail" "asteroid/large metal/spin"
 	"never disabled"

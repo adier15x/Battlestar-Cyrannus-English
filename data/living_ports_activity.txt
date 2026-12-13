@@ -1,6 +1,6 @@
 "mission" "BSG Port Contract tylium_gauges"
 	"name" "Two hands per turn"
-	"description" "It delivers two tons of manometers in Forgewater. The dike laboratory will compare its readings with those of the refinery. Payment: 18,500 credits."
+	"description" "Deliver two tons of pressure gauges to Forgewater. The dock laboratory will compare their readings with the refinery's. Payment: 18,500 credits."
 	"job"
 	"non-blocking"
 	"repeat"
@@ -169,7 +169,7 @@
 			"label" "hear"
 			"action"
 				"set" "bsg port heard forgewater_iria"
-			"Iria: The two can be mounted. Only one will hold a discharge. tylium Steps sends spare hand-mems to the dam; if you go through the refinery, ask for the turn."
+			"Iria: The two can be mounted. Only one will hold a discharge. Tylium Steps sends spare hand-mems to the dam; if you go through the refinery, ask for the turn."
 				"decline"
 
 "mission" "BSG Port Encounter mercy_oren"
